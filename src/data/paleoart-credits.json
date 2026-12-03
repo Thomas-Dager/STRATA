@@ -191,6 +191,870 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jakapil_TD.png",
       "silhouettePath": "/images/silhouettes/jakapil.svg",
       "phylopicUrl": "https://images.phylopic.org/images/9c95e2d1-bac4-4b61-a87f-22a34250acf1/vector.svg"
+    },
+    "carnotaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/2/20/Carnotaurus_DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "DiBgd at English Wikipedia",
+      "license": "CC BY 2.5",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnotaurus_DB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "giganotosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Giganotosaurus_TD.png/1280px-Giganotosaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2026",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "argentinosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Argentinosaurus_digital_clay_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Dinosaur Zoo",
+      "license": "CC BY-SA 3.0",
+      "year": "2011",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_digital_clay_reconstruction.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "iguanodon": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Iguanodon_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/",
+      "license": "CC BY-SA 3.0",
+      "year": "2012",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "baryonyx": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Baryonyx_walkeri_restoration.jpg/1280px-Baryonyx_walkeri_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lineart by Robinson Kunz ( https://teratophoneus.deviantart.com/ ) Color by Rebecca Slater ( https://paleocolour.deviant",
+      "license": "CC BY-SA 3.0",
+      "year": "2018",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baryonyx_walkeri_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "deinonychus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Deinonychus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY 3.0",
+      "year": "2009",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deinonychus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "dilophosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dilophosaurus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura",
+      "license": "CC BY-SA 4.0",
+      "year": "2014",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "pachycephalosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pachycephalosaurus_Reconstruction.jpg/1280px-Pachycephalosaurus_Reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY 4.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "oviraptor": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Oviraptor_Restoration.png/1280px-Oviraptor_Restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "PaleoNeolitic",
+      "license": "CC BY 4.0",
+      "year": "2021",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "styracosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/7/73/Styracosaurus_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Styracosaurus_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "utahraptor": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Utahraptor_Restoration.png/1280px-Utahraptor_Restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "year": "2017",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "carcharodontosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Carcharodontosaurus_TD.png/1280px-Carcharodontosaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "year": "2023",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "gallimimus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Gallimimus_Restoration.png/1280px-Gallimimus_Restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "PaleoNeolitic",
+      "license": "CC BY 4.0",
+      "year": "2024",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "maiasaura": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Maiasaura_TD.png/1280px-Maiasaura_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2024",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maiasaura_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "amargasaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amargasaurus_reconstruction.jpg/1280px-Amargasaurus_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mario Lanzas",
+      "license": "CC BY-SA 4.0",
+      "year": "2021",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amargasaurus_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "protoceratops": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Protoceratops_andrewsi_Restoration.png/1280px-Protoceratops_andrewsi_Restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "PaleoNeolitic",
+      "license": "CC BY 4.0",
+      "year": "2021",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "edmontosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Edmontosaurus_reconstruction.jpg/1280px-Edmontosaurus_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Die Infografen UG (haftungsbeschränkt)",
+      "license": "CC BY-SA 4.0",
+      "year": "2019",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edmontosaurus_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "apatosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Apatosaurus_TD.png/1280px-Apatosaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC0",
+      "year": "2023",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apatosaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "camarasaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Camarasaurus_TD.png/1280px-Camarasaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "year": "2024",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camarasaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "albertosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Albertosaurus_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Mariomassone",
+      "license": "CC BY-SA 4.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albertosaurus_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "acrocanthosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Acrocanthosaurus_reconstruction.jpg/1280px-Acrocanthosaurus_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mariomassone",
+      "license": "CC BY-SA 4.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "daspletosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Daspletosaurus_torDB.jpg/1280px-Daspletosaurus_torDB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "ru:Creator:Dmitry Bogdanov }. The original uploader was ДиБгд at Russian Wikipedia . ( Creator:Dmitry Bogdanov )",
+      "license": "CC BY-SA 3.0",
+      "year": "2008",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_torDB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "tarbosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/5/5e/TarbosaurusDB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Dmitry Bogdanov",
+      "license": "CC BY-SA 3.0",
+      "year": "2006",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TarbosaurusDB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "suchomimus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Suchomimus_Pair_Reconstruction.jpg/1280px-Suchomimus_Pair_Reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "year": "2021",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suchomimus_Pair_Reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "cryolophosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/5/55/CryolophosaurusDB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "ДиБгд at Russian Wikipedia",
+      "license": "Public domain",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CryolophosaurusDB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "minmi": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Minmi_paravertebra_dinosauria.png/1280px-Minmi_paravertebra_dinosauria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mariana Ruiz LadyofHats",
+      "license": "Public domain",
+      "year": "2006",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minmi_paravertebra_dinosauria.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "muttaburrasaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Muttaburrasaurus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "NobuTamura email:nobu.tamura@yahoo.com palaeocritti",
+      "license": "CC BY-SA 3.0",
+      "year": "2011",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "saltasaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Saltasaurus_environment.jpg/1280px-Saltasaurus_environment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "ABelov2014",
+      "license": "CC BY 3.0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saltasaurus_environment.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "sauropelta": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sauropelta_reconstruction.png/1280px-Sauropelta_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Emily Willoughby",
+      "license": "CC BY-SA 3.0",
+      "year": "2014",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauropelta_reconstruction.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "torosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Torosaurus_life_restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Jaime A. Headden",
+      "license": "CC BY 3.0",
+      "year": "2014",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torosaurus_life_restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "troodon": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Prehist._04_Troodon%28dinopark_vy%C5%A1kov_cz.%29.jpg/1280px-Prehist._04_Troodon%28dinopark_vy%C5%A1kov_cz.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "cs:User:Pernak",
+      "license": "CC BY 2.5",
+      "year": "2004",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prehist._04_Troodon(dinopark_vy%C5%A1kov_cz.).jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "ouranosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ouranosaurus_nigeriensis_restoration.png/1280px-Ouranosaurus_nigeriensis_restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Audrey.m.horn",
+      "license": "CC BY-SA 4.0",
+      "year": "2019",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_nigeriensis_restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "majungasaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/5/51/Majungasaurus_DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "The original uploader was ДиБгд at Russian Wikipedia .",
+      "license": "CC BY-SA 3.0",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majungasaurus_DB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "mapusaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/5_giant_carnivores.jpg/1280px-5_giant_carnivores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Oktaytanhu",
+      "license": "CC BY-SA 3.0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:5_giant_carnivores.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "mononykus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mononykus_Restoration.png/1280px-Mononykus_Restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "PaleoNeolitic",
+      "license": "CC BY 4.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mononykus_Restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "corythosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Corythosaurus_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Drawing by John Conway [1]",
+      "license": "CC BY-SA 3.0",
+      "year": "2006",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corythosaurus_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "lambeosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/d/d2/LambeosaurusDB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "ДиБгд at Russian Wikipedia Tail and hands fixed by FunkMonk .",
+      "license": "Public domain",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LambeosaurusDB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "albertaceratops": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/2/23/Albertaceratops_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albertaceratops_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "chasmosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Chasmosaurus_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chasmosaurus_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "centrosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Centrosaurus_dinosaur.png/1280px-Centrosaurus_dinosaur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "LadyofHats",
+      "license": "Public domain",
+      "year": "2006",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centrosaurus_dinosaur.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "pachyrhinosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Pachyrhinosaurus_TD.png/1280px-Pachyrhinosaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2024",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "pentaceratops": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pentaceratops_sternbergii_0482.JPG/1280px-Pentaceratops_sternbergii_0482.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Conty",
+      "license": "CC BY-SA 4.0",
+      "year": "2020+",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pentaceratops_sternbergii_0482.JPG",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "einiosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Einiosaurus_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Einiosaurus_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "euoplocephalus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/8/80/Euoplocephalus_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "edmontonia": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Edmontonia_restoration.jpg/1280px-Edmontonia_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "E.M. Fulda",
+      "license": "Public domain",
+      "year": "1922",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edmontonia_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "nodosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nodosaurus_textilis.jpg/1280px-Nodosaurus_textilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "R. Lull",
+      "license": "Public domain",
+      "year": "1921",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nodosaurus_textilis.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "polacanthus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Polacanthus_foxii_transparent.png/1280px-Polacanthus_foxii_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "FunkMonk, hip armour by Franz Nopcsa von Felső-Szilvás",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polacanthus_foxii_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "tuojiangosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tuojiangosaurus_multispinus_life_restoration.jpg/1280px-Tuojiangosaurus_multispinus_life_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Paleocolour",
+      "license": "CC BY-SA 4.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuojiangosaurus_multispinus_life_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "huayangosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Huayangosaurus_BW_flipped_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huayangosaurus_BW_flipped_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "mamenchisaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mamenchisaurus_TD.png/1280px-Mamenchisaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "year": "2023",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "barosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Barosaurus_lentus_Reconstruction.jpg/1280px-Barosaurus_lentus_Reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barosaurus_lentus_Reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "nigersaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nigersaurus_TD.png/1280px-Nigersaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2025",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nigersaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "rebbachisaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Rebbachisaurus_TD.png/1280px-Rebbachisaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2026",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rebbachisaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "alamosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/f/ff/AlamosaurusDB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "DiBgd at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlamosaurusDB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "isisaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/2/22/Isisaurus_DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "DiBgd at English Wikipedia",
+      "license": "CC BY 2.5",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isisaurus_DB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "megalosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Megalosaurus_bucklundii_restoration.jpg/1280px-Megalosaurus_bucklundii_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Federico benzan",
+      "license": "CC BY-SA 4.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megalosaurus_bucklundii_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "torvosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Torvosaurus_tanneri_Reconstruction.png/1280px-Torvosaurus_tanneri_Reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "year": "2017",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torvosaurus_tanneri_Reconstruction.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "yangchuanosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Yangchuanosaurus_TD.png/1280px-Yangchuanosaurus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2025",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yangchuanosaurus_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "sinraptor": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sinraptor_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY 3.0",
+      "year": "2009",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinraptor_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "metriacanthosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Metriacanthosaurus_life_restauration.png/1280px-Metriacanthosaurus_life_restauration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Gallimimus wikipedista.",
+      "license": "CC BY-SA 4.0",
+      "year": "2021",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metriacanthosaurus_life_restauration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "abelisaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Abelisaurus_comahuensis_jmallon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Jordan Mallon",
+      "license": "CC BY-SA 2.5",
+      "year": "2003",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abelisaurus_comahuensis_jmallon.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "aucasaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Aucasaurus_garridoi_head_reconstruction.jpg/1280px-Aucasaurus_garridoi_head_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Midiaou Diallo ( https://midiaou.deviantart.com/ )",
+      "license": "CC BY 3.0",
+      "year": "2017",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aucasaurus_garridoi_head_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "rugops": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Rugops_restoration.JPG/1280px-Rugops_restoration.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Conty",
+      "license": "Public domain",
+      "year": "2020+",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rugops_restoration.JPG",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "irritator": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Irritator_Life_Reconstruction.jpg/1280px-Irritator_Life_Reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY 3.0",
+      "year": "2016",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irritator_Life_Reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "bambiraptor": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bambiraptor_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( https://spinops.blogspot.com )",
+      "license": "CC BY 3.0",
+      "year": "2009",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bambiraptor_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "dromaeosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dromaeosaurus_life_restoration.JPG/1280px-Dromaeosaurus_life_restoration.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Editor abcdef",
+      "license": "CC0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaeosaurus_life_restoration.JPG",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "saurornithoides": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Saurornithoides_restoration.png/1280px-Saurornithoides_restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Audrey.m.horn",
+      "license": "CC BY-SA 4.0",
+      "year": "2019",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saurornithoides_restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "struthiosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/6/61/Struthiosaurus_Nopsca_1915.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Baron Franz Nopsca (Life time: 1877–1933)",
+      "license": "Public domain",
+      "year": "1915",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthiosaurus_Nopsca_1915.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "ornithomimus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ornithomimus_restoration_made_by_user_cornhead.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Cornhead",
+      "license": "CC BY-SA 3.0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ornithomimus_restoration_made_by_user_cornhead.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "struthiomimus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Struthiomimus_altus_life_restoration.jpg/1280px-Struthiomimus_altus_life_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Anonymous Dinonerd",
+      "license": "CC BY-SA 4.0",
+      "year": "2026",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthiomimus_altus_life_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "citipati": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/1/13/Citipati_IGM_100_971_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Frank Black Noir",
+      "license": "CC BY 2.0",
+      "year": "2010",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citipati_IGM_100_971_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "caudipteryx": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Caudipteryx_zoui_reconstruction.jpg/1280px-Caudipteryx_zoui_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Stanislav Kozlovskiy",
+      "license": "CC BY-SA 4.0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caudipteryx_zoui_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "beipiaosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Beipiaosaurus_reconstruction.jpg/1280px-Beipiaosaurus_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "PaleoEquii",
+      "license": "CC BY-SA 4.0",
+      "year": "2018",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beipiaosaurus_reconstruction.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "hypsilophodon": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hypsilophodon_TD.png/1280px-Hypsilophodon_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "year": "2023",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hypsilophodon_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "tenontosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tenontosaurus_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tenontosaurus_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "dryosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/4/40/Dryosaurus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura (nobu.tamura@yahoo.com)",
+      "license": "CC BY-SA 4.0",
+      "year": "2011",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dryosaurus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "camptosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Camptosaurus_transparent.png/1280px-Camptosaurus_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "FunkMonk",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camptosaurus_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "heterodontosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Heterodontosaurus_restoration.jpg/1280px-Heterodontosaurus_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "FunkMonk",
+      "license": "CC BY-SA 3.0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "lesothosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lesothosaurus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.ca )",
+      "license": "CC BY-SA 4.0",
+      "year": "2014",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "scelidosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Scelidosaurus_harrisonii_flipped_transparent.png/1280px-Scelidosaurus_harrisonii_flipped_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jack Mayer Wood",
+      "license": "CC BY-SA 4.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scelidosaurus_harrisonii_flipped_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "scutellosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Scutellosaurus_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scutellosaurus_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "massospondylus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Massospondylus_reconstruction.png/1280px-Massospondylus_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Emily Willoughby",
+      "license": "CC BY-SA 3.0",
+      "year": "2014",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massospondylus_reconstruction.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "melanorosaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Melanorosaurus_life_restoration_2018.jpg/1280px-Melanorosaurus_life_restoration_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mario Lanzas",
+      "license": "CC BY-SA 4.0",
+      "year": "2019",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melanorosaurus_life_restoration_2018.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "riojasaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Riojasaurus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/",
+      "license": "CC BY-SA 4.0",
+      "year": "2019",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riojasaurus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "mussaurus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mussaurus_patagonicus_life_restoration.png/1280px-Mussaurus_patagonicus_life_restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Sauropodomorph",
+      "license": "CC BY-SA 4.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mussaurus_patagonicus_life_restoration.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "liliensternus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/0/00/Liliensternus_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/",
+      "license": "CC BY-SA 3.0",
+      "year": "2012",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liliensternus_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "procompsognathus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/0/03/Misc-procompsognathus-amoswolfe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "The original uploader was AmosWolfe at English Wikipedia .",
+      "license": "CC BY-SA 2.5",
+      "year": "2006",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misc-procompsognathus-amoswolfe.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "chindesaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Chindesaurus_bryansmalli_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Jeff Martz",
+      "license": "CC0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chindesaurus_bryansmalli_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "staurikosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/4/45/Staurikosaurus_DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "ДиБгд at Russian Wikipedia Hands from Image:Herrerasaurus BW.jpg by User:ArthurWeasley",
+      "license": "Public domain",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Staurikosaurus_DB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "guanlong": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Guanlong_TD.png/1280px-Guanlong_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "year": "2026",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guanlong_TD.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "proceratosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Proceratosaurus_head_reconstruction.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Conty",
+      "license": "CC BY 3.0",
+      "year": "2020+",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proceratosaurus_head_reconstruction.JPG",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "alioramus": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Alioramus_Life_Restoration.jpg/1280px-Alioramus_Life_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Fred Wierum",
+      "license": "CC BY 3.0",
+      "year": "2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alioramus_Life_Restoration.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "gorgosaurus": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GorgosaurusDB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "ДиБгд at Russian Wikipedia",
+      "license": "Public domain",
+      "year": "2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GorgosaurusDB.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "unenlagia": {
+      "paleoartPath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Unenlagia_comahuensis_restoration.JPG/1280px-Unenlagia_comahuensis_restoration.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ghedoghedo",
+      "license": "CC BY-SA 3.0",
+      "year": "2013",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unenlagia_comahuensis_restoration.JPG",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "buitreraptor": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/3/36/Buitreraptor_NT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "year": "2010",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buitreraptor_NT.jpg",
+      "silhouettePath": null,
+      "phylopicUrl": null
+    },
+    "gasparinisaura": {
+      "paleoartPath": "https://upload.wikimedia.org/wikipedia/commons/5/53/Gasparinisaura_BW_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com ) All illustrations on this site are copyrighted to Nobu Tamura. The low resol",
+      "license": "CC BY-SA 3.0",
+      "year": "2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gasparinisaura_BW_transparent.png",
+      "silhouettePath": null,
+      "phylopicUrl": null
     }
   },
   "maps": {

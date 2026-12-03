@@ -26,6 +26,7 @@ export function DinodexGalleryClient({
   const [mastery, setMastery] = useState("all");
   const [onlyRecent, setOnlyRecent] = useState(initialRecent);
   const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(24);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -220,16 +221,37 @@ export function DinodexGalleryClient({
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-          {filtered.map((dino) => (
-            <SpecimenCard
-              key={dino.slug}
-              dino={dino}
-              onExcavated={handleExcavate}
-              onToggleFavorite={handleToggleFavorite}
-            />
-          ))}
-        </div>
+        <>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+            {filtered.slice(0, visibleCount).map((dino) => (
+              <SpecimenCard
+                key={dino.slug}
+                dino={dino}
+                onExcavated={handleExcavate}
+                onToggleFavorite={handleToggleFavorite}
+              />
+            ))}
+          </div>
+
+          {filtered.length > visibleCount && (
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((c) => c + 24)}
+                className="px-5 py-2.5 rounded-xl bg-[#1A2029] hover:bg-[#232c38] border border-[#D99B38]/40 text-xs font-semibold text-[#D99B38] transition-colors"
+              >
+                Cargar 24 especímenes más ({filtered.length - visibleCount} restantes)
+              </button>
+              <button
+                type="button"
+                onClick={() => setVisibleCount(filtered.length)}
+                className="px-4 py-2.5 rounded-xl bg-[#13171E] hover:bg-[#1A2029] border border-[#252D3A] text-xs font-mono text-[#9AA4B2] hover:text-[#F3EFE6] transition-colors"
+              >
+                Mostrar todos ({filtered.length})
+              </button>
+            </div>
+          )}
+        </>
       )}
     </div>
   );

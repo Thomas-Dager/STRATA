@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { Lock } from "lucide-react";
 import creditsData from "@/data/paleoart-credits.json";
 import { cn } from "@/lib/utils";
@@ -26,11 +26,23 @@ type CreditsSpeciesMap = Record<
     paleoartPath: string;
     author: string;
     license: string;
+    year?: string;
     sourceUrl: string;
   }
 >;
 
 const SPECIES_CREDITS = creditsData.species as CreditsSpeciesMap;
+
+const CLADE_SILHOUETTE_FALLBACK: Record<SilhouetteType, string> = {
+  theropod: "/images/silhouettes/tyrannosaurus-rex.svg",
+  sauropod: "/images/silhouettes/diplodocus.svg",
+  ceratopsian: "/images/silhouettes/triceratops.svg",
+  stegosaur: "/images/silhouettes/stegosaurus.svg",
+  ankylosaur: "/images/silhouettes/ankylosaurus.svg",
+  ornithopod: "/images/silhouettes/parasaurolophus.svg",
+  raptor: "/images/silhouettes/velociraptor.svg",
+  spinosaur: "/images/silhouettes/spinosaurus.svg",
+};
 
 function findCreditByPath(paleoartPath: string) {
   return Object.values(SPECIES_CREDITS).find(
@@ -44,23 +56,20 @@ export function PaleoArtwork({
   periodName,
   periodColor,
   paleoartPath,
+  silhouetteType = "theropod",
   masteryLevel,
   lengthMeters,
   className,
   compact = false,
 }: PaleoArtworkProps) {
+  const [imgError, setImgError] = useState(false);
   const isLocked = masteryLevel === 0;
   const credit = findCreditByPath(paleoartPath);
-  const isTransparentPng = paleoartPath.toLowerCase().endsWith(".png");
+  const isTransparentPng = paleoartPath.toLowerCase().includes(".png");
+  const fallbackSvg = CLADE_SILHOUETTE_FALLBACK[silhouetteType];
 
   return (
-    <div
-      className={cn(
-        "relative overflow-hidden bg-[#0B0E14]",
-        className
-      )}
-    >
-      {/* Ambient studio museum spotlight behind specimen */}
+    <div className={cn("relative overflow-hidden bg-[#0B0E14]", className)}>
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
@@ -70,21 +79,38 @@ export function PaleoArtwork({
         }}
       />
 
-      {/* Real Scientific Paleoart Image */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={paleoartPath}
-        alt={`Reconstrucción científica en vida de ${name}`}
-        className={cn(
-          "relative z-10 w-full h-full transition-transform duration-500",
-          isTransparentPng ? "object-contain p-3 sm:p-4" : "object-cover",
-          isLocked
-            ? "brightness-[0.2] contrast-125 grayscale blur-[1.5px] scale-95"
-            : "group-hover:scale-[1.03]"
-        )}
-      />
+      {!imgError ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={paleoartPath}
+          alt={`Reconstrucción científica en vida de ${name}`}
+          loading="lazy"
+          onError={() => setImgError(true)}
+          className={cn(
+            "relative z-10 w-full h-full transition-transform duration-500",
+            isTransparentPng ? "object-contain p-3 sm:p-4" : "object-cover",
+            isLocked
+              ? "brightness-[0.2] contrast-125 grayscale blur-[1.5px] scale-95"
+              : "group-hover:scale-[1.03]"
+          )}
+        />
+      ) : (
+        <div className="relative z-10 w-full h-full flex items-center justify-center p-6">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={fallbackSvg}
+            alt={`Silueta científica de ${name}`}
+            className={cn(
+              "max-h-[70%] max-w-[80%] object-contain",
+              isLocked ? "opacity-25" : "opacity-80"
+            )}
+            style={{
+              filter: "invert(0.82) sepia(0.45) saturate(1.4) hue-rotate(355deg)",
+            }}
+          />
+        </div>
+      )}
 
-      {/* Subtle bottom vignette for museum readability */}
       <div
         className="absolute inset-x-0 bottom-0 h-20 pointer-events-none z-10"
         style={{
@@ -124,10 +150,11 @@ export function PaleoArtwork({
                 href={credit.sourceUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="block text-[10px] font-mono text-[#9AA4B2] hover:text-[#2FA889] transition-colors truncate max-w-[200px]"
-                title={`${credit.author} · ${credit.license}`}
+                className="block text-[10px] font-mono text-[#9AA4B2] hover:text-[#2FA889] transition-colors truncate max-w-[220px]"
+                title={`${credit.author} · ${credit.license}${credit.year ? ` (${credit.year})` : ""}`}
               >
                 {credit.author} · {credit.license}
+                {credit.year ? ` (${credit.year})` : ""}
               </a>
             )}
           </div>

@@ -1,227 +1,242 @@
 [
   {
-    "slug": "amanecer-del-triasico",
-    "title": "El Amanecer del Triásico",
-    "subtitle": "De la Gran Mortandad a los primeros dinosaurios en Pangea",
-    "description": "Descubre cómo un mundo devastado tras la extinción Pérmico-Triásico dio lugar a los primeros dinosaurios ágiles y cómo convivieron con enormes parientes terrestres de los cocodrilos.",
+    "slug": "prologo-amanecer-del-triasico",
+    "title": "I. Prólogo del Tiempo Profundo y el Amanecer del Triásico",
+    "subtitle": "251.9 – 201.4 Ma · De las cenizas de la Gran Mortandad al trono de Pangea",
+    "description": "Viaja al planeta más hostil del Fanerozoico: sobrevive a la extinción Pérmico-Triásico, atraviesa dos millones de años de lluvias torrenciales en el Carniano y observa cómo pequeños arcosaurios de Sudamérica dieron origen a la dinastía más duradera de la Tierra.",
     "difficulty": "Explorador",
-    "estimatedMins": 12,
+    "estimatedMins": 18,
     "accentColor": "#C85A3B",
     "order": 1,
     "lessons": [
       {
-        "slug": "sobrevivir-al-permico-triasico",
-        "title": "Ischigualasto: los primeros pasos en Pangea",
+        "slug": "cenizas-de-siberia-y-carniano",
+        "title": "El planeta en llamas y la lluvia que cambió la historia",
         "order": 1,
-        "xpReward": 100,
+        "xpReward": 120,
         "dinosaurs": [
           { "slug": "eoraptor", "targetMastery": 2 },
+          { "slug": "staurikosaurus", "targetMastery": 2 },
           { "slug": "herrerasaurus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Un planeta en recuperación",
-            "body": "Hace 251.9 millones de años, la extinción Pérmico-Triásico borró la mayoría de las especies de la Tierra. Durante los millones de años siguientes, el supercontinente Pangea fue un escenario extremo de megamonzones y desiertos interiores.",
-            "highlight": "En la cuenca de Ischigualasto (Argentina), hace ~231 millones de años, los dinosaurios aún eran actores secundarios (<10% de la fauna)."
+            "sceneTag": "ESCENA I · 251.9 Ma · LÍMITE PÉRMICO-TRIÁSICO",
+            "title": "El día en que casi se apaga la vida compleja",
+            "eraContext": "Supercontinente Pangea · Atmósfera con O₂ al ~16% y CO₂ extremo (>1,750 ppm) · Sin casquetes polares.",
+            "body": "Imagina un planeta donde un único supercontinente en forma de 'C' —Pangea— se extiende de polo a polo. En lo que hoy es Siberia, fisuras volcánicas gigantescas vomitan lava durante cientos de miles de años. El CO₂ se dispara, los océanos se acidifican y pierden su oxígeno. En menos de un parpadeo geológico, el 81% de la vida marina y el 70% de los vertebrados terrestres desaparecen.\n\nA ese abismo lo llamamos la Gran Mortandad. Pero en biología evolutiva, cada colapso masivo borra el tablero y abre vacíos ecológicos nunca vistos. Sobre esa tierra herida y árida, un linaje de reptiles ágiles —los arcosaurios— comenzó a ensayar una postura nueva: patas metidas verticalmente debajo del cuerpo, listas para correr sin asfixiarse.",
+            "highlight": "Los dinosaurios no nacieron en un paraíso: fueron hijos de la mayor crisis climática de la historia terrestre.",
+            "fossilEvidence": "Anomalías de mercurio e isótopos de carbono en estratos de Meishan (China) y los Alpes italianos confirman pulsos volcánicos sincronizados con la extinción."
           },
           {
             "id": "s2",
-            "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Supremacía instantánea",
-            "body": "La evolución de los dinosaurios no fue una conquista inmediata, sino una paciencia evolutiva.",
-            "mythText": "Apenas aparecieron los primeros dinosaurios, barrieron a todos los demás reptiles por su superioridad biológica.",
-            "scienceText": "Durante más de 30 millones de años convivieron bajo el dominio de grandes pseudosuquios (linaje cocodriliano) y dicinodontes hasta que la extinción Triásico-Jurásico vació los nichos ecológicos."
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 234 Ma · EPISODIO PLUVIAL CARNIANO",
+            "title": "Dos millones de años de lluvia continua",
+            "eraContext": "Erupciones de Wrangellia · Megamonzones globales · Expansión de bosques húmedos y ámbar temprano.",
+            "body": "Durante casi veinte millones de años tras la extinción, el interior de Pangea fue un desierto ardiente dominado por dicinodontes herbívoros y feroces pseudosuquios (parientes terrestres de los cocodrilos). Entonces, hace 234 millones de años, el clima volvió a quebrarse: erupciones submarinas en Wrangellia inyectaron vapor y carbono suficientes para desencadenar el Episodio Pluvial Carniano.\n\nDurante casi dos millones de años, los cielos descargaron lluvias torrenciales sobre lo que antes eran dunas muertas. Los ríos crecieron, nacieron bosques de coníferas modernas y, entre la maleza húmeda de lo que hoy es Argentina y Brasil, una criatura de apenas 10 kilos y 1.3 metros llamada Eoraptor lunensis comenzó a prosperar. Sus dientes delanteros eran curvos para atrapar insectos y lagartijas; los traseros, en forma de hoja para cortar brotes tiernos.",
+            "fossilEvidence": "Paleosuelos húmedos, resinas fósiles y el salto abrupto de huellas dinosaurianas en los Dolomitas y Sudamérica inmediatamente después del Carniano."
           },
           {
             "id": "s3",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA III · AUDITORÍA CIENTÍFICA",
+            "title": "Mito vs. Ciencia Actual: ¿Conquistaron el mundo al instante?",
+            "body": "La cultura popular suele imaginar a los primeros dinosaurios barriendo a todos los demás animales apenas pisaron la Tierra.",
+            "mythText": "Desde su aparición en el Triásico, dinosaurios como Herrerasaurus dominaron de inmediato todos los continentes por su superioridad física.",
+            "scienceText": "En la Formación Ischigualasto (231 Ma), los dinosaurios representaban menos del 10% de los vertebrados. Vivieron más de 30 millones de años como actores secundarios bajo la sombra de pseudosuquios gigantes como Saurosuchus."
+          },
+          {
+            "id": "s4",
             "type": "key_fact",
-            "title": "De 10 kilos a gigantes",
-            "body": "Eoraptor lunensis pesaba apenas ~10 kg y tenía dientes mixtos para comer insectos, pequeños vertebrados y plantas. Análisis recientes lo sitúan en la base de los sauropodomorfos: el humilde origen de los futuros titanes de cuello largo."
+            "sceneTag": "ESCENA IV · ISCHIGUALASTO (VALLE DE LA LUNA)",
+            "title": "El humilde abuelo de los titanes",
+            "body": "En 1991, en el Valle de la Luna (San Juan, Argentina), se halló a Eoraptor lunensis junto al depredador de 4.5 metros Herrerasaurus y al temprano Staurikosaurus de Brasil. Aunque al principio se creyó que Eoraptor era un terópodo carnívoro, análisis detallados de su cráneo y manos demostraron que pertenecía a la base de los sauropodomorfos: ¡de ese pequeño omnívoro ágil de 10 kilos descenderían los colosos de 60 toneladas del Cretácico!",
+            "fossilEvidence": "Dataciones radiométricas U-Pb de alta precisión en cenizas volcánicas de Ischigualasto fijaron estas faunas entre 231.4 y 225.9 Ma."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué porcentaje aproximado de la fauna de vertebrados representaban los dinosaurios en el yacimiento triásico de Ischigualasto?",
+            "prompt": "¿Qué fenómeno climático ocurrido hace ~234 millones de años transformó los desiertos de Pangea e impulsó la expansión de los primeros dinosaurios?",
             "options": [
-              "Menos del 10%, siendo aún minoritarios",
-              "Más del 85%, dominando todos los hábitats",
-              "Exactamente el 50% frente a los mamíferos"
+              "El Episodio Pluvial Carniano, casi dos millones de años de lluvias intensas y bosques húmedos",
+              "Una glaciación global que cubrió el ecuador de hielo sólido",
+              "El impacto del asteroide de Chicxulub"
             ],
             "correctAnswer": 0,
-            "explanation": "Los registros fósiles de Ischigualasto muestran que los dinosaurios tempranos eran escasos (<10%) y convivían con abundantes pseudosuquios y sinápsidos."
+            "explanation": "El Episodio Pluvial Carniano humedeció Pangea, renovó la flora de coníferas y coincidió con la rápida diversificación de los dinosaurios en el registro fósil."
           },
           {
             "id": "q2",
             "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Eoraptor lunensis era un superdepredador gigante de más de 5 toneladas'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
+            "prompt": "Evalúa esta afirmación: 'En el yacimiento triásico de Ischigualasto, los dinosaurios ya eran más del 80% de los vertebrados terrestres'.",
+            "options": ["Mito popular", "Ciencia actual"],
             "correctAnswer": 0,
-            "explanation": "Es un mito: Eoraptor medía ~1.3 m, pesaba unos 10 kg y tenía dieta omnívora."
+            "explanation": "Es un mito: representaban menos del 10% de la fauna; convivían con abundantes dicinodontes y grandes pseudosuquios."
           },
           {
             "id": "q3",
             "type": "chronology",
-            "prompt": "Ordena estos acontecimientos del más antiguo (arriba) al más reciente (abajo):",
+            "prompt": "Ordena los primeros pasos del Mesozoico del más antiguo al más reciente:",
             "options": [
-              "Extinción Pérmico-Triásico (251.9 Ma)",
+              "Extinción Pérmico-Triásico / Gran Mortandad (251.9 Ma)",
               "Episodio Pluvial Carniano (234 Ma)",
-              "Fauna de Ischigualasto con Herrerasaurus (231 Ma)"
+              "Eoraptor y Herrerasaurus en Ischigualasto (231 Ma)"
             ],
             "correctAnswer": [
-              "Extinción Pérmico-Triásico (251.9 Ma)",
+              "Extinción Pérmico-Triásico / Gran Mortandad (251.9 Ma)",
               "Episodio Pluvial Carniano (234 Ma)",
-              "Fauna de Ischigualasto con Herrerasaurus (231 Ma)"
+              "Eoraptor y Herrerasaurus en Ischigualasto (231 Ma)"
             ],
-            "explanation": "Primero ocurrió la Gran Mortandad (251.9 Ma), luego el húmedo Episodio Pluvial Carniano (~234 Ma) y enseguida la radiación documentada en Ischigualasto (~231 Ma)."
+            "explanation": "Primero colapsó el Pérmico (251.9 Ma), luego llovió intensamente en el Carniano (234 Ma) y enseguida afloraron las faunas de Ischigualasto (231 Ma)."
           }
         ]
       },
       {
-        "slug": "cazadores-huesos-huecos",
-        "title": "Huesos huecos y la verdad sobre Coelophysis",
+        "slug": "ingenieria-de-huesos-huecos",
+        "title": "Huesos huecos, manadas en el lodo y el mito de Ghost Ranch",
         "order": 2,
-        "xpReward": 100,
-        "dinosaurs": [
-          { "slug": "coelophysis", "targetMastery": 2 }
-        ],
-        "sections": [
-          {
-            "id": "s1",
-            "type": "editorial",
-            "title": "Arquitectura ligera para correr",
-            "body": "Hacia el final del Triásico (215–203 Ma), terópodos como Coelophysis bauri perfeccionaron una innovación anatómica decisiva: huesos largos huecos con paredes finas y un cuello sinuoso ligero. Con 3 metros de longitud y apenas ~20 kg, era un corredor formidable.",
-            "highlight": "Ghost Ranch (Nuevo México) conserva más de mil esqueletos articulados sepultados por una inundación repentina."
-          },
-          {
-            "id": "s2",
-            "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: El supuesto caníbal",
-            "body": "Un fósil famoso de Ghost Ranch mostraba huesos pequeños dentro del abdomen de un Coelophysis adulto.",
-            "mythText": "Coelophysis devoraba rutinariamente a sus propias crías cuando escaseaba la comida.",
-            "scienceText": "Análisis detallados en 2002 y 2006 probaron que los huesos del estómago pertenecían a Hesperosuchus, un pequeño cocodrilomorfo terrestre, desmintiendo el canibalismo."
-          },
-          {
-            "id": "s3",
-            "type": "key_fact",
-            "title": "Un fósil espacial",
-            "body": "Un cráneo original de Coelophysis del Museo Carnegie viajó al espacio en 1998 a bordo del transbordador espacial Endeavour hacia la estación Mir."
-          }
-        ],
-        "questions": [
-          {
-            "id": "q1",
-            "type": "multiple_choice",
-            "prompt": "¿Qué reveló la revisión científica moderna sobre los huesos pequeños hallados en el estómago de un Coelophysis?",
-            "options": [
-              "Que pertenecían a Hesperosuchus, un pariente terrestre de los cocodrilos",
-              "Que eran restos de peces abisales marinos",
-              "Que eran huevos sin calcificar del propio ejemplar"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Los huesos ingeridos correspondían al arcosaurio Hesperosuchus, refutando la hipótesis clásica del canibalismo en Ghost Ranch."
-          },
-          {
-            "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Coelophysis tenía huesos huecos de paredes delgadas que ahorraban peso corporal'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
-            "correctAnswer": 1,
-            "explanation": "Es ciencia actual: de ahí deriva precisamente su nombre ('forma hueca'), un rasgo compartido con terópodos posteriores y aves."
-          },
-          {
-            "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Cuál fue la masa corporal aproximada de un Coelophysis adulto de 3 metros?",
-            "options": [
-              "Alrededor de 20 kilogramos",
-              "Unos 450 kilogramos",
-              "Más de 2 toneladas"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Gracias a su esqueleto neumático y esbelto, un Coelophysis de 3 metros pesaba cerca de 20 kg."
-          }
-        ]
-      },
-      {
-        "slug": "gigantes-en-dos-patas",
-        "title": "Plateosaurus y el origen del gigantismo herbívoro",
-        "order": 3,
         "xpReward": 120,
         "dinosaurs": [
-          { "slug": "plateosaurus", "targetMastery": 2 }
+          { "slug": "coelophysis", "targetMastery": 2 },
+          { "slug": "liliensternus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Los primeros grandes ramoneadores",
-            "body": "Antes de que existieran Diplodocus o Brachiosaurus, Europa Central estaba habitada por manadas de Plateosaurus engelhardti. Con hasta 8 metros de largo, fue el primer dinosaurio en apostar por un cuerpo voluminoso para digerir grandes cantidades de coníferas y cícadas.",
-            "highlight": "Plateosaurus fue descrito científicamente en 1837, cinco años antes de que se acuñara la palabra 'dinosaurio'."
+            "sceneTag": "ESCENA I · 215 Ma · CAÑONES DE NUEVO MÉXICO",
+            "title": "La ventaja oculta dentro de los huesos",
+            "eraContext": "Triásico Superior · Ríos estacionales de la Formación Chinle · Clima árido con crecidas súbitas.",
+            "body": "Mientras los grandes pseudosuquios dominaban con cuerpos pesados y acorazados, los terópodos tempranos como Coelophysis bauri apostaron por la ligereza extrema. Con 3 metros de longitud desde el hocico hasta la cola, pesaba apenas 20 kilogramos —menos que un perro pastor adulto.\n\nEl secreto estaba en su arquitectura ósea: sus huesos largos eran cilindros huecos de paredes finas, reforzados por dentro como el fuselaje de un avión moderno, y conectados a un sistema respiratorio unidireccional de sacos aéreos. Eso no solo les daba velocidad y resistencia en climas pobres en oxígeno (~16%), sino que inauguraba el diseño esquelético que millones de años después permitiría volar a las aves.",
+            "highlight": "Su propio nombre, Coelophysis, significa 'forma hueca' en referencia directa a esta innovación anatómica.",
+            "fossilEvidence": "Más de 1,000 esqueletos articulados hallados juntos en Ghost Ranch (Nuevo México), sepultados por una inundación repentina."
           },
           {
             "id": "s2",
             "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Postura bípeda vs. cuadrúpeda",
-            "body": "Las láminas antiguas dibujaban a los prosaurópodos caminando a cuatro patas.",
-            "mythText": "Plateosaurus caminaba habitualmente en cuatro patas como un saurópodo pequeño.",
-            "scienceText": "La anatomía de sus muñecas y antebrazos impedía girar las palmas hacia el suelo para soportar peso; era estrictamente bípedo al desplazarse."
+            "sceneTag": "ESCENA II · EL MISTERIO DEL ESTÓMAGO",
+            "title": "Mito vs. Ciencia Actual: ¿Canibalismo en Ghost Ranch?",
+            "body": "Durante medio siglo, los museos exhibieron a Coelophysis como un caníbal despiadado por unos huesecillos hallados en la cavidad abdominal de un adulto.",
+            "mythText": "Los adultos de Coelophysis devoraban sistemáticamente a sus propias crías cuando faltaba comida.",
+            "scienceText": "En 2002 y 2006, reanálisis microscópicos de las extremidades ingeridas demostraron que no eran crías de Coelophysis, sino Hesperosuchus, un pequeño pariente terrestre de los cocodrilos."
           },
           {
             "id": "s3",
             "type": "key_fact",
-            "title": "Crecimiento flexible",
-            "body": "La histología ósea de Trossingen demuestra que individuos adultos de Plateosaurus podían medir entre 4.8 y 10 metros dependiendo de la disponibilidad de alimento en su juventud."
+            "sceneTag": "ESCENA III · DEL DESIERTO AL ESPACIO",
+            "title": "De Liliensternus en Europa a la órbita terrestre",
+            "body": "Al mismo tiempo en Europa vivía Liliensternus, un terópodo ágil de más de 5 metros con posibles crestas craneales. Siglos después de su extinción, en 1998, un cráneo original de Coelophysis bauri del Museo Carnegie despegó a bordo del transbordador espacial Endeavour hacia la estación Mir, convirtiéndose en uno de los primeros dinosaurios en viajar al espacio.",
+            "fossilEvidence": "Registros de la NASA / Carnegie Museum of Natural History (misión STS-89, 1998)."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Por qué sabemos que Plateosaurus caminaba sobre sus dos patas traseras y no en cuatro patas?",
+            "prompt": "¿Qué ventaja fisiológica daban los huesos huecos y sacos aéreos a terópodos triásicos como Coelophysis?",
             "options": [
-              "Sus antebrazos y muñecas no podían pronarse para apoyar el peso hacia delante",
-              "Carecía completamente de extremidades anteriores",
-              "Sus patas delanteras eran más largas que las traseras"
+              "Menor peso corporal y respiración mucho más eficiente en una atmósfera con menos oxígeno",
+              "Capacidad de almacenar agua salada durante años",
+              "Blindaje sólido contra mordidas de cocodrilos gigantes"
             ],
             "correctAnswer": 0,
-            "explanation": "Sus manos estaban orientadas hacia adentro para sujetar ramas o defenderse con su gran garra del pulgar, no para sostener peso en marcha cuadrúpeda."
+            "explanation": "El esqueleto neumatizado aligeraba la masa (~20 kg en 3 metros) y optimizaba el flujo de aire unidireccional."
           },
           {
             "id": "q2",
             "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Todos los ejemplares adultos de Plateosaurus alcanzaban exactamente los mismos 8 metros de longitud'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
+            "prompt": "Evalúa esta afirmación: 'Los huesos pequeños dentro del abdomen del famoso espécimen de Coelophysis en Ghost Ranch eran crías de su propia especie'.",
+            "options": ["Mito popular", "Ciencia actual"],
             "correctAnswer": 0,
-            "explanation": "Es un mito: mostraba una gran plasticidad de desarrollo, con adultos maduros desde menos de 5 m hasta 10 m."
+            "explanation": "Es un mito refutado: pertenecían a Hesperosuchus, un pequeño crocodylomorfo terrestre."
           },
           {
             "id": "q3",
-            "type": "chronology",
-            "prompt": "Ordena cronológicamente los hitos evolutivos:",
+            "type": "multiple_choice",
+            "prompt": "¿Qué otro terópodo ágil de ~5 metros habitó Europa durante el Triásico Superior?",
+            "options": ["Liliensternus", "Tyrannosaurus rex", "Spinosaurus"],
+            "correctAnswer": 0,
+            "explanation": "Liliensternus vivió en Europa Central hace ~210 millones de años, siendo uno de los mayores terópodos del Triásico."
+          }
+        ]
+      },
+      {
+        "slug": "gigantes-bajo-el-golpe-triasico",
+        "title": "Plateosaurus, la gran apuesta herbívora y el golpe de fin del Triásico",
+        "order": 3,
+        "xpReward": 130,
+        "dinosaurs": [
+          { "slug": "plateosaurus", "targetMastery": 2 },
+          { "slug": "riojasaurus", "targetMastery": 2 },
+          { "slug": "mussaurus", "targetMastery": 2 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · 214 Ma · LLANURAS DE TROSSINGEN Y PATAGONIA",
+            "title": "El primer gran experimento de talla corporal",
+            "eraContext": "Triásico Tardío · Bosques de coníferas, ginkgos y helechos · Europa y Sudamérica unidas en Pangea.",
+            "body": "Hasta entonces los dinosaurios eran rápidos y pequeños. Pero en Europa Central (Plateosaurus) y en Argentina (Riojasaurus y Mussaurus), el linaje de los sauropodomorfos descubrió una estrategia revolucionaria: crecer rápido para volverse inalcanzables para la mayoría de depredadores y albergar grandes cámaras digestivas capaces de fermentar helechos y coníferas fibrosas.\n\nLo fascinante de Mussaurus patagonicus es que conservamos toda su biografía: las crías recién nacidas cabían en la palma de una mano y caminaban en cuatro patas; al crecer hasta los 6 metros, su centro de gravedad se desplazaba hacia las caderas y se volvían bípedas, exactamente igual que Plateosaurus.",
+            "highlight": "Plateosaurus fue descrito en 1837, cinco años antes de que Richard Owen inventara la palabra 'Dinosauria'.",
+            "fossilEvidence": "Estudios de huesos de más de 80 individuos de Mussaurus en Santa Cruz (Argentina) muestran nidadas coloniales y manadas segregadas por edad."
+          },
+          {
+            "id": "s2",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA II · BIOMECÁNICA DE LAS MUÑECAS",
+            "title": "Mito vs. Ciencia Actual: ¿Caminaba Plateosaurus en cuatro patas?",
+            "body": "Durante décadas los libros dibujaron a Plateosaurus como un brontosaurio en miniatura apoyado en sus manos.",
+            "mythText": "Plateosaurus caminaba habitualmente en cuatro patas sobre las llanuras europeas.",
+            "scienceText": "El análisis biomecánico de sus antebrazos prueba que sus muñecas no podían rotar (pronarse) hacia el suelo: era estrictamente bípedo y usaba sus enormes garras del pulgar para atraer ramas o defenderse."
+          },
+          {
+            "id": "s3",
+            "type": "editorial",
+            "sceneTag": "ESCENA III · 201.4 Ma · EXTINCIÓN TRIÁSICO-JURÁSICO",
+            "title": "La grieta del Atlántico y el trono vacío",
+            "eraContext": "Provincia Magmática del Atlántico Central (CAMP) · Inicio de la ruptura de Pangea.",
+            "body": "Hace 201.4 millones de años, Pangea comenzó a rasgarse por el centro para dar nacimiento al océano Atlántico. Gigantescas erupciones volcánicas de la provincia magmática CAMP envenenaron el aire con CO₂ y gases sulfurosos, desencadenando oscilaciones extremas de calor y frío.\n\nLos grandes pseudosuquios acorazados y los últimos dicinodontes no resistieron el colapso de las cadenas tróficas. Pero los dinosaurios —ágiles, con metabolismos elevados, sacos aéreos y posible proto-plumaje aislante— sobrevivieron al filtro. Al amanecer del Jurásico, el planeta entero quedó en sus manos.",
+            "fossilEvidence": "Capas de basalto de CAMP sincronizadas con la desaparición súbita de huellas de pseudosuquios en estratos de Norteamérica y Europa."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple_choice",
+            "prompt": "¿Qué cambio de postura sorprendente se documentó en el crecimiento de Mussaurus patagonicus desde cría hasta adulto?",
             "options": [
-              "Primeros sauropodomorfos pequeños como Eoraptor (231 Ma)",
-              "Grandes prosaurópodos bípedos como Plateosaurus (214 Ma)",
-              "Extinción Triásico-Jurásico (201.4 Ma)"
+              "Las crías caminaban en cuatro patas y los adultos pasaban a caminar en dos patas",
+              "Nacían con alas funcionales y perdían los brazos al crecer",
+              "Vivían en el mar de pequeños y salían a tierra al envejecer"
             ],
-            "correctAnswer": [
-              "Primeros sauropodomorfos pequeños como Eoraptor (231 Ma)",
-              "Grandes prosaurópodos bípedos como Plateosaurus (214 Ma)",
-              "Extinción Triásico-Jurásico (201.4 Ma)"
+            "correctAnswer": 0,
+            "explanation": "Tomografías de esqueletos juveniles y adultos de Mussaurus revelaron un desplazamiento del centro de masa hacia la pelvis durante el crecimiento."
+          },
+          {
+            "id": "q2",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Plateosaurus podía apoyar las palmas de sus manos planas en el suelo para caminar en cuatro patas'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 0,
+            "explanation": "Es un mito: las articulaciones del antebrazo y la muñeca en Plateosaurus impedían pronar las palmas hacia abajo."
+          },
+          {
+            "id": "q3",
+            "type": "multiple_choice",
+            "prompt": "¿Qué evento geológico causó la extinción de fin del Triásico (201.4 Ma) que dejó a los dinosaurios como vertebrados terrestres dominantes?",
+            "options": [
+              "El vulcanismo masivo de la Provincia Magmática del Atlántico Central (CAMP) al fracturarse Pangea",
+              "El levantamiento repentino de la cordillera del Himalaya",
+              "Una erupción solar que evaporó todos los océanos"
             ],
-            "explanation": "El linaje comenzó con formas pequeñas (~231 Ma), creció con Plateosaurus (~214 Ma) y se consolidó tras la extinción de fin del Triásico (201.4 Ma)."
+            "correctAnswer": 0,
+            "explanation": "La ruptura inicial de Pangea provocó erupciones de CAMP que eliminaron a los competidores pseudosuquios."
           }
         ]
       }
@@ -229,353 +244,397 @@
   },
   {
     "slug": "era-de-los-titanes-jurasico",
-    "title": "La Era de los Titanes: Jurásico",
-    "subtitle": "Saurópodos colosales, depredadores de Morrison y escudos dorsales",
-    "description": "Explora el Jurásico Superior: descubre cómo los sacos aéreos permitieron cuellos de 12 metros, cómo cazaba Allosaurus y para qué servían realmente las placas de Stegosaurus.",
+    "title": "II. La Era de los Titanes: El Jurásico Verde",
+    "subtitle": "201.4 – 145.0 Ma · Laurasia, Gondwana y la ingeniería imposible del gigantismo",
+    "description": "Tras la caída de sus rivales, los dinosaurios conquistaron bosques húmedos de coníferas y cícadas. Descubre cómo los saurópodos resolvieron los límites de la gravedad, cómo cazaban Allosaurus y Dilophosaurus, y por qué Stegosaurus no tenía dos cerebros.",
     "difficulty": "Explorador",
-    "estimatedMins": 13,
+    "estimatedMins": 18,
     "accentColor": "#2FA889",
     "order": 2,
     "lessons": [
       {
-        "slug": "arquitectura-del-gigantismo",
-        "title": "Ingeniería biológica: Diplodocus y Brachiosaurus",
+        "slug": "ingenieria-del-gigantismo-sauropodo",
+        "title": "Cómo vencer la gravedad: el secreto de los cuellos de 12 metros",
         "order": 1,
-        "xpReward": 110,
+        "xpReward": 130,
         "dinosaurs": [
           { "slug": "diplodocus", "targetMastery": 2 },
-          { "slug": "brachiosaurus", "targetMastery": 2 }
+          { "slug": "brachiosaurus", "targetMastery": 2 },
+          { "slug": "apatosaurus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "El secreto de las vértebras huecas",
-            "body": "¿Cómo podía un animal de 40 toneladas mover un cuello de más de 9 metros sin colapsar? La respuesta está en sus vértebras neumatizadas: un sistema de sacos aéreos conectados a los pulmones ahuecaba los huesos del cuello y espalda como vigas de celosía.",
-            "highlight": "Diplodocus barría vegetación baja en horizontal; Brachiosaurus alzaba su cuello hasta las copas de 12.5 metros."
+            "sceneTag": "ESCENA I · 154 Ma · LLANURAS DE LA FORMACIÓN MORRISON",
+            "title": "Catedrales vivientes en movimiento",
+            "eraContext": "Jurásico Superior · Norteamérica semiárida con ríos estacionales · O₂ ~19.5% y bosques de araucarias.",
+            "body": "Párate en una llanura inundable de lo que hoy es Wyoming hace 154 millones de años. El suelo vibra con un ritmo sordo: una manada mixta de Diplodocus (26 metros de cola en látigo), Apatosaurus (cuello grueso y musculoso) y Brachiosaurus (12.5 metros de altura como un edificio de cuatro pisos) avanza sin prisa.\n\n¿Cómo es físicamente posible que animales de 15 a 40 toneladas no murieran aplastados por su propio esqueleto ni se asfixiaran? La clave fue una triple obra de ingeniería evolutiva: primero, no masticaban —tragaban ramas enteras como rastrillos, evitando tener cabezas pesadas al extremo de una palanca de 10 metros—; segundo, sus vértebras estaban esculpidas por cavidades neumáticas llenas de aire; y tercero, sus crías nacían de huevos pequeños y crecían a ritmos explosivos de varios kilos por día.",
+            "highlight": "Sin masticación oral y con vértebras huecas, los saurópodos rompieron cualquier límite de talla visto en mamíferos terrestres.",
+            "fossilEvidence": "Tomografías computarizadas de vértebras cervicales de Brachiosaurus y Diplodocus muestran hasta un 60% de espacio interno hueco para sacos aéreos."
+          },
+          {
+            "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · PARTICIÓN ECOLÓGICA",
+            "title": "Comer en distintos pisos del bosque",
+            "body": "En un mismo ecosistema coexistían más de cinco especies gigantes de saurópodos sin extinguirse por competencia. La solución era repartirse el menú en vertical: Diplodocus y Apatosaurus mantenían sus cuellos cerca de la horizontal para barrer helechos bajos y arbustos en un arco amplio sin mover las patas; Camarasaurus cortaba ramas medias más duras con dientes en forma de cuchara; y Brachiosaurus, con brazos delanteros más largos que los traseros, alcanzaba las copas más altas de las coníferas.",
+            "fossilEvidence": "Análisis de microdesgaste dental en la Formación Morrison confirman dietas y alturas de ramoneo diferenciadas."
+          },
+          {
+            "id": "s3",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA III · MITOS SUMERGIDOS",
+            "title": "Mito vs. Ciencia Actual: ¿Vivían en lagos y chasqueaban la cola como látigos supersónicos?",
+            "body": "Dos ideas famosas sobre los saurópodos han sido revisadas por la física moderna.",
+            "mythText": "Brachiosaurus vivía sumergido en pantanos usando su cresta nasal como esnórquel, y Diplodocus rompía la barrera del sonido con la punta de su cola.",
+            "scienceText": "Bajo 10 metros de agua, la presión aplastaría los pulmones de Brachiosaurus al instante; caminaba en tierra firme con patas columnares. Y simulaciones de 2022 muestran que la cola de Diplodocus alcanzaba ~120 km/h para defensa, sin llegar al Mach 1."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple_choice",
+            "prompt": "¿Por qué la ausencia de dientes masticadores (muelas) fue esencial para que los saurópodos desarrollaran cuellos de más de 9 metros?",
+            "options": [
+              "Permitió conservar cráneos pequeños y ligeros al extremo del cuello, delegando la digestión al estómago",
+              "Porque se alimentaban exclusivamente de néctar líquido",
+              "Porque cambiaban la cabeza entera cada año"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Un cráneo pesado con grandes músculos masticadores habría hecho imposible sostener un cuello largo; tragar sin masticar mantuvo ligera la cabeza."
+          },
+          {
+            "id": "q2",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Brachiosaurus vivía flotando en lagos profundos porque era demasiado pesado para caminar en tierra'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 0,
+            "explanation": "Es un mito refutado: la presión hidrostática impediría respirar a un animal tan profundo bajo el agua."
+          },
+          {
+            "id": "q3",
+            "type": "multiple_choice",
+            "prompt": "¿Cómo evitaban competir por la misma comida Diplodocus y Brachiosaurus en la Formación Morrison?",
+            "options": [
+              "Ramoneando a diferentes alturas: vegetación baja/media frente a copas de hasta 12.5 metros",
+              "Uno vivía en el polo norte y el otro en el polo sur",
+              "Diplodocus cazaba peces y Brachiosaurus solo insectos"
+            ],
+            "correctAnswer": 0,
+            "explanation": "La partición de nicho vertical les permitía aprovechar distintos estratos vegetales del mismo bosque."
+          }
+        ]
+      },
+      {
+        "slug": "cazadores-del-jurasico-y-antiguo-sur",
+        "title": "De Dilophosaurus al duelo entre Allosaurus y los estegosaurios",
+        "order": 2,
+        "xpReward": 130,
+        "dinosaurs": [
+          { "slug": "dilophosaurus", "targetMastery": 2 },
+          { "slug": "allosaurus", "targetMastery": 2 },
+          { "slug": "ceratosaurus", "targetMastery": 2 },
+          { "slug": "cryolophosaurus", "targetMastery": 2 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · 193 Ma · ARIZONA Y LOS BOSQUES DE LA ANTÁRTIDA",
+            "title": "Los primeros grandes carnívoros con crestas",
+            "eraContext": "Jurásico Inferior · Clima cálido global · Incluso la Antártida estaba cubierta de bosques templados.",
+            "body": "Al comienzo del Jurásico, con los competidores cocodrilianos fuera de escena, los terópodos crecieron rápidamente hasta los 6–7 metros. En Norteamérica apareció Dilophosaurus wetherilli, con dos delgadas crestas óseas paralelas sobre el cráneo. Lejos de medir un metro como en el cine, era un cazador robusto de 7 metros —el mayor depredador terrestre de su época.\n\nAl otro extremo del planeta, en una Antártida verde sin hielo (~190 Ma), acechaba Cryolophosaurus ellioti, apodado 'Elvisaurus' por su cresta transversal en forma de tupé. Sus fósiles prueban que el Jurásico era tan cálido que bosques y grandes dinosaurios prosperaban cerca del círculo polar sur.",
+            "fossilEvidence": "Revisión osteológica de Dilophosaurus (Marsh & Rowe, 2020) confirmó huesos craneales neumatizados por bolsas de aire que sostenían sus crestas sin añadir peso."
+          },
+          {
+            "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 152 Ma · EL REINO DE ALLOSAURUS",
+            "title": "Mandíbulas de hacha y vidas violentas",
+            "body": "Cincuenta millones de años después, en el Jurásico Superior, el rey de las llanuras era Allosaurus fragilis (~9.5 m). Su estrategia no era triturar huesos como haría T. rex mucho después, sino abrir sus mandíbulas casi 90 grados para desgarrar carne con potentes tirones del cuello y sujetar presas con tres garras curvas en cada mano.\n\nEn la misma región, el más compacto Ceratosaurus nasicornis —con su cuerno nasal laminar y cola profunda— evitaba choques frontales cazando presas fluviales como peces pulmonados y tortugas.",
+            "highlight": "El famoso esqueleto 'Big Al' de Allosaurus conserva 19 huesos fracturados y curados en vida: un testimonio médico de lo peligrosa que era la caza.",
+            "fossilEvidence": "En la cantera Cleveland-Lloyd (Utah) se han recuperado más de 46 individuos de Allosaurus acumulados en una trampa de fango."
+          },
+          {
+            "id": "s3",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA III · FICCIÓN VS. REGISTRO ÓSEO",
+            "title": "Mito vs. Ciencia Actual: El 'veneno' y la gorguera de Dilophosaurus",
+            "body": "Pocas especies fueron tan alteradas por el cine de 1993 como Dilophosaurus.",
+            "mythText": "Dilophosaurus medía 1.2 metros, desplegaba un collar retráctil en el cuello como un lagarto australiano y escupía veneno cegador.",
+            "scienceText": "No existe ninguna evidencia de glándulas venenosas ni de gorguera cervical en su esqueleto. Medía unos 7 metros de largo (~400 kg) y sus crestas eran estructuras óseas fijas para exhibición."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Existen pruebas fósiles directas de que Dilophosaurus tenía una gorguera retráctil y escupía veneno'.",
+            "options": ["Mito cinematográfico", "Ciencia actual"],
+            "correctAnswer": 0,
+            "explanation": "Tanto el tamaño diminuto como el veneno y la gorguera fueron invenciones literarias/cinematográficas; en realidad medía ~7 metros."
+          },
+          {
+            "id": "q2",
+            "type": "multiple_choice",
+            "prompt": "¿Qué demuestra el hallazgo de Cryolophosaurus ellioti en el Monte Kirkpatrick?",
+            "options": [
+              "Que durante el Jurásico Inferior la Antártida era templada, boscosa y albergaba grandes dinosaurios",
+              "Que los dinosaurios caminaban sobre glaciares a -40 °C",
+              "Que Cryolophosaurus vivía en el fondo del océano Pacífico"
+            ],
+            "correctAnswer": 0,
+            "explanation": "La flora fósil y los restos de Cryolophosaurus muestran bosques templados en latitudes polares sin casquetes de hielo."
+          },
+          {
+            "id": "q3",
+            "type": "multiple_choice",
+            "prompt": "¿Qué función cumplía el delgado cuerno nasal de Ceratosaurus nasicornis?",
+            "options": [
+              "Señalización visual y cortejo, al ser demasiado frágil para embestir",
+              "Perforar caparazones de piedra",
+              "Servir de antena eléctrica"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Estaba compuesto por láminas nasales finas, inútiles como arma de choque pero llamativas de perfil."
+          }
+        ]
+      },
+      {
+        "slug": "escudos-placas-y-colas-letales",
+        "title": "Placas solares, púas mortales y la verdad del 'segundo cerebro'",
+        "order": 3,
+        "xpReward": 130,
+        "dinosaurs": [
+          { "slug": "stegosaurus", "targetMastery": 2 },
+          { "slug": "kentrosaurus", "targetMastery": 2 },
+          { "slug": "camarasaurus", "targetMastery": 2 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · 152 Ma · NORTEAMÉRICA Y TENDAGURU (TANZANIA)",
+            "title": "Dos estilos de armadura en dos continentes",
+            "eraContext": "Jurásico Superior · Costas tropicales de Tanzania y llanuras de Colorado.",
+            "body": "Frente a depredadores como Allosaurus, los dinosaurios tireóforos ('portadores de escudos') desarrollaron respuestas espectaculares. En Norteamérica, Stegosaurus stenops exhibía dos hileras alternadas de 17 placas óseas anchas a lo largo del lomo, cubiertas en vida por fundas de queratina y surcadas por vasos sanguíneos.\n\nAl mismo tiempo, en las costas de Tanzania (Formación Tendaguru), su primo africano Kentrosaurus aethiopicus —más pequeño y ágil— transformaba esas placas a mitad de la espalda en pares de largas espinas afiladas, además de púas sobresalientes en los flancos.",
+            "highlight": "Las placas de Stegosaurus no estaban soldadas a la columna: flotaban ancladas en la piel gruesa como escudos de exhibición.",
+            "fossilEvidence": "Se han hallado vértebras de Allosaurus con perforaciones cónicas mortales que coinciden exactamente con el diámetro de las 4 púas caudales de Stegosaurus."
           },
           {
             "id": "s2",
             "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Saurópodos en lagos",
-            "body": "A principios del siglo XX se creía que los gigantes necesitaban flotar en el agua.",
-            "mythText": "Brachiosaurus vivía sumergido en pantanos profundos usando su cresta nasal como tubo de respiración.",
-            "scienceText": "La presión del agua a esa profundidad aplastaría sus pulmones impidiéndole respirar. Sus patas columnares y huesos aligerados estaban diseñados para caminar en tierra firme."
+            "sceneTag": "ESCENA II · ANATOMÍA DEL SACRO",
+            "title": "Mito vs. Ciencia Actual: ¿Tenía Stegosaurus un 'segundo cerebro'?",
+            "body": "Desde el siglo XIX se repite una leyenda curiosa por el pequeño tamaño del cráneo de Stegosaurus.",
+            "mythText": "Como su cerebro era del tamaño de una nuez, Stegosaurus necesitaba un segundo cerebro en la cadera para mover sus patas traseras.",
+            "scienceText": "El ensanchamiento del canal vertebral en la pelvis contenía el 'cuerpo glucogénico', una estructura presente hoy en muchas aves para almacenar glucógeno (reserva energética) junto a los nervios de la cola, no tejido cerebral."
           },
           {
             "id": "s3",
             "type": "key_fact",
-            "title": "Cola veloz, pero sin estampido sónico",
-            "body": "Simulaciones de 2022 demostraron que la cola en látigo de Diplodocus alcanzaba unos ~120 km/h para defensa, pero no rompía la barrera del sonido porque la onda de choque habría desgarrado sus tendones."
-          }
-        ],
-        "questions": [
-          {
-            "id": "q1",
-            "type": "multiple_choice",
-            "prompt": "¿Qué adaptación esquelética redujo drásticamente el peso del cuello y torso de los grandes saurópodos?",
-            "options": [
-              "Vértebras neumatizadas llenas de cámaras de aire conectadas a sacos aéreos",
-              "Huesos sólidos macizos de cartílago mineralizado",
-              "Vejigas natatorias llenas de hidrógeno"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Al igual que en las aves modernas, los sacos aéreos invadían las vértebras creando estructuras ligeras pero extremadamente resistentes."
-          },
-          {
-            "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Brachiosaurus pasaba la mayor parte de su vida sumergido en lagos profundos porque no podía soportar su propio peso en tierra'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Es un mito refutado hace décadas: la presión hidrostática impediría la expansión pulmonar bajo el agua."
-          },
-          {
-            "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Cómo coexistían Diplodocus y Brachiosaurus en la misma Formación Morrison sin agotar el mismo alimento?",
-            "options": [
-              "Partición de nicho por altura: Diplodocus ramoneaba bajo/medio y Brachiosaurus copas altas",
-              "Uno era estrictamente carnívoro y el otro herbívoro",
-              "Vivieron separados por 80 millones de años"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Sus distintas proporciones de cuello y extremidades les permitían alimentarse a diferentes alturas de la vegetación jurásica."
-          }
-        ]
-      },
-      {
-        "slug": "depredadores-de-morrison",
-        "title": "Cazadores de Morrison: Allosaurus y Ceratosaurus",
-        "order": 2,
-        "xpReward": 110,
-        "dinosaurs": [
-          { "slug": "allosaurus", "targetMastery": 2 },
-          { "slug": "ceratosaurus", "targetMastery": 2 }
-        ],
-        "sections": [
-          {
-            "id": "s1",
-            "type": "editorial",
-            "title": "Dos estrategias bajo el mismo cielo jurásico",
-            "body": "La Formación Morrison (155–145 Ma) albergaba varios terópodos coexistiendo. Allosaurus fragilis era el depredador dominante de llanuras abiertas, mientras que Ceratosaurus nasicornis, más compacto y con cola profunda, patrullaba márgenes fluviales y lagunas.",
-            "highlight": "Big Al, un esqueleto famoso de Allosaurus, muestra 19 lesiones óseas curadas a lo largo de su vida."
-          },
-          {
-            "id": "s2",
-            "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Mordida vs. Cuerno",
-            "body": "No todos los terópodos grandes mordían igual ni todos los cuernos eran armas.",
-            "mythText": "Allosaurus trituraba huesos como T. rex y Ceratosaurus embestía con su cuerno nasal.",
-            "scienceText": "Allosaurus mordía con menos fuerza pero usaba el cuello para desgarrar carne con dientes aserrados; el cuerno nasal de Ceratosaurus era delgado y servía para exhibición visual."
-          }
-        ],
-        "questions": [
-          {
-            "id": "q1",
-            "type": "multiple_choice",
-            "prompt": "¿Qué función principal atribuye la paleontología moderna al cuerno nasal laminar de Ceratosaurus?",
-            "options": [
-              "Señalización visual, reconocimiento de especie y cortejo",
-              "Perforar la coraza de anquilosaurios en embestidas frontales",
-              "Almacenar veneno para escupir a distancia"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Los huesos nasales del cuerno eran estrechos y frágiles para el combate directo, pero muy visibles de perfil para exhibición."
-          },
-          {
-            "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Allosaurus tenía una fuerza de mordida relativamente moderada comparada con T. rex, compensada por gran apertura bucal y tracción cervical'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
-            "correctAnswer": 1,
-            "explanation": "Es ciencia actual: su cráneo ligero resistía muy bien fuerzas de desgarro vertical con la boca abierta hasta ~80–90 grados."
-          },
-          {
-            "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Qué evidencia fósil directa prueba enfrentamientos mortales entre Allosaurus y Stegosaurus?",
-            "options": [
-              "Vértebras de Allosaurus perforadas exactamente al diámetro de las púas caudales de Stegosaurus",
-              "Pinturas rupestres humanas en Utah",
-              "Caparazones de tortugas grabados"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Se han hallado vértebras de Allosaurus con heridas punzantes cónicas sin signos de curación compatibles con el thagomizer de Stegosaurus."
-          }
-        ]
-      },
-      {
-        "slug": "placas-puas-y-defensa",
-        "title": "Placas, púas y el falso 'segundo cerebro'",
-        "order": 3,
-        "xpReward": 120,
-        "dinosaurs": [
-          { "slug": "stegosaurus", "targetMastery": 2 },
-          { "slug": "kentrosaurus", "targetMastery": 2 }
-        ],
-        "sections": [
-          {
-            "id": "s1",
-            "type": "editorial",
-            "title": "De Norteamérica a Tanzania",
-            "body": "Los estegosaurios fueron un éxito evolutivo global. Mientras Stegosaurus stenops exhibía enormes placas anchas en Norteamérica, su primo africano Kentrosaurus aethiopicus en Tendaguru (Tanzania) combinaba placas frontales con pares de largas espinas afiladas hacia la cola.",
-            "highlight": "Las placas dorsales estaban cubiertas de queratina viva y no soldadas a la columna, sino ancladas en la piel."
-          },
-          {
-            "id": "s2",
-            "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: El 'segundo cerebro'",
-            "body": "Un viejo mito escolar nacido en el siglo XIX sigue repitiéndose.",
-            "mythText": "Stegosaurus era tan torpe que necesitaba un segundo cerebro dentro de la cadera para mover sus patas.",
-            "scienceText": "El ensanchamiento neural en el sacro alojaba el cuerpo glucogénico (una reserva energética común también en las aves modernas), no un segundo cerebro."
+            "sceneTag": "ESCENA III · EL THAGOMIZER",
+            "title": "Cómo un cómic bautizó un término anatómico real",
+            "body": "Mientras las placas dorsales servían sobre todo para reconocimiento entre individuos, cortejo y disipación térmica, la defensa real residía en las cuatro púas horizontales de hasta 90 cm al final de la cola. En 1982, el dibujante Gary Larson publicó una viñeta llamándolas 'thagomizer' en broma; a los paleontólogos les gustó tanto la claridad del término que hoy aparece en artículos científicos formales.",
+            "fossilEvidence": "Modelos biomecánicos de Kentrosaurus y Stegosaurus muestran arcos de barrido caudal de hasta 180°."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Stegosaurus poseía un segundo cerebro en la pelvis para controlar su mitad trasera'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
+            "prompt": "Evalúa esta afirmación: 'Stegosaurus poseía un segundo cerebro en la cadera para controlar sus patas traseras'.",
+            "options": ["Mito popular", "Ciencia actual"],
             "correctAnswer": 0,
-            "explanation": "Es un mito histórico: esa cavidad sacra contenía tejido glucogénico (almacén de energía) igual que en las aves actuales."
+            "explanation": "Es un mito histórico: la cavidad sacra albergaba tejido glucogénico (reserva energética presente también en aves actuales)."
           },
           {
             "id": "q2",
             "type": "multiple_choice",
-            "prompt": "¿En qué continente vivió Kentrosaurus aethiopicus hace 152 millones de años?",
+            "prompt": "¿Cuál era el arma defensiva letal de Stegosaurus y Kentrosaurus contra depredadores como Allosaurus?",
             "options": [
-              "África (actual Tanzania, Formación Tendaguru)",
-              "Antártida",
-              "Norteamérica (Formación Hell Creek)"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Kentrosaurus fue excavado en Tendaguru, Tanzania, demostrando que los estegosaurios prosperaron también en Gondwana."
-          },
-          {
-            "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Qué parte anatómica de Stegosaurus cumplía la función principal de defensa activa contra depredadores?",
-            "options": [
-              "Las cuatro púas óseas de la cola (thagomizer)",
+              "Las largas púas óseas al extremo de la cola (thagomizer)",
               "Las placas del cuello",
-              "Los dientes molares planos"
+              "Garras retráctiles en las patas delanteras"
             ],
             "correctAnswer": 0,
-            "explanation": "Las placas eran demasiado delgadas para combate pesado y servían sobre todo para exhibición; las púas caudales eran armas letales."
+            "explanation": "Las vértebras perforadas de Allosaurus confirman que el golpe lateral de las púas caudales era un arma mortal."
+          },
+          {
+            "id": "q3",
+            "type": "multiple_choice",
+            "prompt": "¿En qué yacimiento africano vivió Kentrosaurus hace ~152 millones de años?",
+            "options": [
+              "Formación Tendaguru (actual Tanzania)",
+              "Formación Hell Creek (Montana)",
+              "Caliza de Solnhofen (Alemania)"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Kentrosaurus fue excavado masivamente en Tendaguru, Tanzania, demostrando el alcance global de los estegosaurios."
           }
         ]
       }
     ]
   },
   {
-    "slug": "plumas-colores-puente-aves",
-    "title": "Plumas, Colores y el Puente hacia las Aves",
-    "subtitle": "Melanosomas fósiles, cuatro alas y el verdadero rostro de los terópodos",
-    "description": "Adéntrate en la revolución paleontológica más importante de las últimas décadas: cómo descubrimos el color real de los dinosaurios y cómo las aves son dinosaurios vivos.",
+    "slug": "revolucion-emplumada-puente-aves",
+    "title": "III. La Revolución Emplumada y el Puente hacia las Aves",
+    "subtitle": "160 – 70 Ma · Melanosomas, colores reales y cómo las plumas conquistaron el cielo",
+    "description": "La mayor transformación de la paleontología moderna: descubre cómo los bosques lacustres de China y las lagunas de Alemania revelaron el color real de los dinosaurios, el planeo biplano de cuatro alas y la verdad detrás de Velociraptor.",
     "difficulty": "Investigador",
-    "estimatedMins": 14,
+    "estimatedMins": 19,
     "accentColor": "#4F86C6",
     "order": 3,
     "lessons": [
       {
-        "slug": "revolucion-emplumada-liaoning",
-        "title": "El color real de Sinosauropteryx",
+        "slug": "colores-reales-sinosauropteryx",
+        "title": "Cenizas de Jehol: el día que descubrimos el color de los dinosaurios",
         "order": 1,
-        "xpReward": 120,
+        "xpReward": 130,
         "dinosaurs": [
           { "slug": "sinosauropteryx", "targetMastery": 2 },
+          { "slug": "beipiaosaurus", "targetMastery": 2 },
           { "slug": "compsognathus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Cenizas volcánicas que congelaron el tiempo",
-            "body": "En 1996, el hallazgo de Sinosauropteryx prima en Liaoning (China) cambió la ciencia para siempre: rodeando sus huesos había un halo nítido de filamentos simples (proto-plumas). En 2010, microscopios electrónicos identificaron melanosomas fosilizados en esos filamentos.",
-            "highlight": "Los melanosomas alargados producen negro/gris; los esféricos, tonos rojizos/naranja jengibre."
+            "sceneTag": "ESCENA I · 125 Ma · LAGOS VOLCÁNICOS DE LIAONING (CHINA)",
+            "title": "El halo que rompió 150 años de dogma",
+            "eraContext": "Cretácico Inferior · Biota de Jehol · Cenizas volcánicas finas sepultando ecosistemas enteros en minutos.",
+            "body": "En 1996, un fósil diminuto de la provincia china de Liaoning sacudió los cimientos de la ciencia. Alrededor de los huesos de Sinosauropteryx prima —un pequeño cazador de lagartijas de apenas 1 metro— no solo había roca: se conservaba un halo nítido de filamentos finos recorriendo su cabeza, espalda y larguísima cola. Era el primer dinosaurio no aviano confirmado con proto-plumas.\n\nPero el golpe maestro llegó en 2010. Usando microscopios electrónicos de barrido, los científicos observaron los filamentos a escala nanométrica y hallaron melanosomas fosilizados intactos: las cápsulas microscópicas que producen el pigmento melanina en aves y mamíferos. Según su forma (salchichas para negro/gris, esferas para tonos rojizos), pudieron reconstruir por primera vez el color real de un dinosaurio.",
+            "highlight": "Sinosauropteryx tenía el lomo marrón-naranja jengibre, vientre claro, antifaz oscuro en los ojos y cola anillada como un lémur o mapache.",
+            "fossilEvidence": "Microscopía de melanosomas (Zhang et al., 2010) y mapeo de patrones de contracoloración (Smithwick et al., 2017)."
           },
           {
             "id": "s2",
-            "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Dinosaurios grises o de color inventado",
-            "body": "Hasta 2010 se daba por imposible conocer el color de un dinosaurio extinto.",
-            "mythText": "Nunca podremos saber de qué color eran los dinosaurios; cualquier tono es pura imaginación artística.",
-            "scienceText": "Hoy sabemos que Sinosauropteryx tenía dorso naranja rojizo, vientre claro, antifaz oscuro en los ojos y cola anillada en blanco y naranja."
+            "type": "editorial",
+            "sceneTag": "ESCENA II · EL GIGANTE EMPLUMADO",
+            "title": "Yutyrannus: plumas de 9 metros contra el frío",
+            "body": "Quizá pienses que las plumas eran cosa de dinosaurios diminutos. Pero en esa misma región de China, hace 125 millones de años, el clima era templado y fresco (~10 °C de media anual). Allí vivió Yutyrannus huali, un pariente temprano de T. rex de 9 metros de largo y 1.4 toneladas.\n\nTres esqueletos completos de Yutyrannus conservaron parches extensos de plumas filamentosas de hasta 20 centímetros de longitud en cola, cuello, brazos y espalda. Fue la prueba definitiva de que incluso depredadores gigantes usaban plumaje como abrigo térmico mucho antes de que las plumas sirvieran para volar.",
+            "fossilEvidence": "Tres especímenes articulados descritos por Xu Xing et al. (2012) en la Formación Yixian."
           },
           {
             "id": "s3",
-            "type": "key_fact",
-            "title": "El efecto en Compsognathus",
-            "body": "Aunque los dos fósiles de Compsognathus en calizas marinas no conservaron plumas, todos sus parientes cercanos de la familia Compsognathidae sí las tenían, sugiriendo fuertemente un cuerpo cubierto de filamentos."
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA III · FUNCIÓN ORIGINAL DE LA PLUMA",
+            "title": "Mito vs. Ciencia Actual: ¿Evolucionaron las plumas para volar?",
+            "body": "Durante mucho tiempo se asumió que cualquier animal con plumas estaba diseñado para el vuelo.",
+            "mythText": "Las plumas aparecieron en las primeras aves directamente para generar sustentación en el aire, y el color de los dinosaurios nunca podrá saberse.",
+            "scienceText": "Las primeras proto-plumas surgieron millones de años antes del vuelo como aislante térmico, camuflaje y exhibición sexual. Además, el análisis de melanosomas permite hoy determinar colores y brillos iridiscentes reales."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué microestructuras fósiles permitieron determinar el patrón de color naranja y blanco de Sinosauropteryx?",
+            "prompt": "¿Qué microestructuras conservadas en los filamentos de Sinosauropteryx revelaron su color naranja jengibre y su cola rayada?",
             "options": [
-              "Melanosomas (orgánulos portadores de pigmento melanina)",
-              "Cloroplastos vegetales absorbidos",
-              "Cristales de amatista"
+              "Melanosomas (orgánulos portadores de melanina cuya geometría indica el color)",
+              "Cloroplastos vegetales",
+              "Minerales de lapislázuli"
             ],
             "correctAnswer": 0,
-            "explanation": "La forma y densidad de los melanosomas preservados permiten inferir pigmentación negra, marrón, rojiza o iridiscente."
+            "explanation": "Los melanosomas esféricos (feomelanina) producen tonos rojizos/naranja, mientras que los alargados producen negro/gris."
           },
           {
             "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Las primeras plumas evolucionaron específicamente para volar'.",
+            "type": "multiple_choice",
+            "prompt": "¿Qué demostró en 2012 el hallazgo de Yutyrannus huali (9 metros, 1.4 toneladas)?",
             "options": [
-              "Mito popular",
-              "Ciencia actual"
+              "Que incluso grandes tiranosauroideos de más de una tonelada poseían un denso abrigo de plumas filamentosas",
+              "Que los tiranosauroideos volaban sobre los océanos",
+              "Que solo los dinosaurios herbívoros tenían plumas"
             ],
             "correctAnswer": 0,
-            "explanation": "Es un mito: las proto-plumas filamentosas de Sinosauropteryx no servían para volar, sino para aislamiento térmico y camuflaje/exhibición."
+            "explanation": "Yutyrannus probó que las plumas cumplían funciones de termorregulación en dinosaurios gigantes."
           },
           {
             "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Qué patrón facial de camuflaje se identificó en Sinosauropteryx en 2017?",
-            "options": [
-              "Un antifaz oscuro alrededor de los ojos y contracoloración dorsal-ventral",
-              "Franjas fluorescentes bioluminiscentes",
-              "Una cresta azul neón retráctil"
-            ],
-            "correctAnswer": 0,
-            "explanation": "El antifaz oscuro reducía el deslumbramiento y rompía la silueta del ojo, tal como ocurre en aves y mamíferos actuales."
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Las primeras plumas evolucionaron para mantener el calor corporal y el camuflaje antes de ser aprovechadas para el vuelo'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 1,
+            "explanation": "Es ciencia actual: es un ejemplo clásico de exaptación evolutiva."
           }
         ]
       },
       {
-        "slug": "cuatro-alas-e-iridiscencia",
-        "title": "Cuatro alas e iridiscencia: Microraptor y Archaeopteryx",
+        "slug": "cuatro-alas-y-lagunas-de-solnhofen",
+        "title": "El vuelo biplano de Microraptor y la transición de Archaeopteryx",
         "order": 2,
-        "xpReward": 130,
+        "xpReward": 140,
         "dinosaurs": [
-          { "slug": "microraptor", "targetMastery": 2 },
-          { "slug": "archaeopteryx", "targetMastery": 3 }
+          { "slug": "archaeopteryx", "targetMastery": 3 },
+          { "slug": "microraptor", "targetMastery": 3 },
+          { "slug": "caudipteryx", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "El experimento biplano de Microraptor",
-            "body": "Mucho después de Archaeopteryx (150 Ma), en el Cretácico Inferior de China (120 Ma) vivió Microraptor gui: un dromeosáurido de apenas 1 kg con largas plumas asimétricas tanto en sus brazos como en sus patas traseras, formando cuatro superficies aerodinámicas.",
-            "highlight": "Sus melanosomas planos apilados prueban que su plumaje era negro con brillo metálico iridiscente azulado, como un cuervo."
+            "sceneTag": "ESCENA I · 150 Ma · ARCHIPIÉLAGO TROPICAL DE SOLNHOFEN",
+            "title": "Ni del todo reptil antiguo, ni todavía ave moderna",
+            "eraContext": "Jurásico Superior · Lagunas hipersalinas de Baviera (Alemania) · Preservación milimétrica en caliza litográfica.",
+            "body": "En 1861, apenas dos años después de que Charles Darwin publicara 'El origen de las especies', unos canteros alemanes abrieron una laja de piedra caliza y encontraron una criatura que parecía sacada de un sueño evolutivo: Archaeopteryx lithographica.\n\nTenía alas amplias con plumas asimétricas idénticas a las de un pájaro moderno para generar sustentación. Pero al mirar el esqueleto bajo la lupa, seguía siendo inconfundiblemente un dinosaurio: mandíbulas llenas de dientes afilados, tres dedos libres con garras en cada ala, una larga cola ósea y hasta la famosa garra curva hiperextensible en el segundo dedo del pie.",
+            "highlight": "Archaeopteryx no fue un 'monstruo híbrido' aislado: fue parte de toda una familia de manirraptores explorando el cielo jurásico.",
+            "fossilEvidence": "Estudios de sincrotrón y luz UV en el espécimen de Berlín y Thermopolis muestran melanosomas oscuros en las puntas de las alas para mayor resistencia al desgaste."
           },
           {
             "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 120 Ma · BOSQUES DE JIUFOTANG",
+            "title": "Microraptor: el cazador iridiscente de cuatro alas",
+            "body": "Treinta millones de años después de Archaeopteryx, los bosques chinos albergaban un experimento aerodinámico asombroso: Microraptor gui. Pesaba cerca de 1 kilogramo —como un halcón— y no tenía dos alas, sino cuatro: largas plumas de vuelo asimétricas tanto en los brazos como en las patas traseras, rematadas por un abanico en la punta de la cola.\n\nEn 2012, el análisis de sus melanosomas reveló que era completamente negro brillante con reflejos metálicos azulados-verdosos, igual que un cuervo moderno. Y su dieta quedó literalmente congelada en sus estómagos fósiles: peces, lagartijas, aves primitivas y pequeños mamíferos.",
+            "fossilEvidence": "Contenido estomacal directo preservado en múltiples esqueletos de Microraptor y microscopía electrónica de melanosomas planos (Li et al., 2012)."
+          },
+          {
+            "id": "s3",
             "type": "key_fact",
-            "title": "Archaeopteryx bajo luz UV",
-            "body": "Lejos de ser un ave moderna, Archaeopteryx conservaba dientes cónicos, tres dedos con garras en las alas, cola ósea larga y la garra hiperextensible en el segundo dedo del pie típica de los raptores."
+            "sceneTag": "ESCENA III · EL PARIENTE CORREDOR",
+            "title": "Caudipteryx: alas para exhibir, no para volar",
+            "body": "También en China vivió Caudipteryx, un oviraptorosaurio corredor del tamaño de un pavo que poseía abanicos de plumas simétricas en brazos y cola pese a no poder volar. Demuestra que las plumas penáceas con raquis rígido también servían como abanicos de cortejo, sombra para los nidos o estabilizadores al correr.",
+            "fossilEvidence": "Múltiples esqueletos articulados de la Formación Yixian con plumas de contorno simétricas."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué característica extraordinaria hacía único el diseño aerodinámico de Microraptor gui?",
+            "prompt": "¿Qué combinación anatómica convierte a Archaeopteryx en un fósil de transición icónico entre dinosaurios no avianos y aves?",
             "options": [
-              "Poseía largas plumas de vuelo tanto en los brazos como en las patas traseras (cuatro alas)",
-              "Tenía membranas de cuero como un murciélago sin plumas",
-              "Pesaba 500 kilogramos y planeaba sobre océanos"
+              "Plumas asimétricas de vuelo junto con dientes, garras en las alas y cola ósea larga",
+              "Caparazón de tortuga y pico de pato sin plumas",
+              "Cuatro cuernos frontales y mazo en la cola"
             ],
             "correctAnswer": 0,
-            "explanation": "Microraptor exhibe un arreglo de cuatro alas emplumadas además de un abanico caudal estabilizador."
+            "explanation": "Archaeopteryx combina caracteres aviarios (plumas asimétricas, fúrcula) con rasgos ancestrales de terópodo manirraptor."
           },
           {
             "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Las aves actuales son literalmente dinosaurios terópodos manirraptores sobrevivientes'.",
+            "type": "multiple_choice",
+            "prompt": "¿De qué color era el plumaje de Microraptor gui según el análisis de sus melanosomas (2012)?",
             "options": [
-              "Mito popular",
-              "Ciencia actual"
+              "Negro brillante con iridiscencia azulada metálica, similar a un cuervo",
+              "Blanco puro albino",
+              "Verde neón fosforescente"
             ],
-            "correctAnswer": 1,
-            "explanation": "Es consenso científico absoluto: dentro de la cladística evolutiva, Aves forma parte del clado Dinosauria."
+            "correctAnswer": 0,
+            "explanation": "Los melanosomas estrechos y apilados en capas producían interferencia óptica iridiscente sobre pigmento negro."
           },
           {
             "id": "q3",
             "type": "chronology",
-            "prompt": "Ordena del más antiguo al más reciente:",
+            "prompt": "Ordena estas especies emplumadas de la más antigua a la más reciente:",
             "options": [
-              "Archaeopteryx en las lagunas de Solnhofen (150 Ma)",
+              "Archaeopteryx en Solnhofen (150 Ma)",
               "Sinosauropteryx en Yixian (125 Ma)",
               "Microraptor en Jiufotang (120 Ma)"
             ],
             "correctAnswer": [
-              "Archaeopteryx en las lagunas de Solnhofen (150 Ma)",
+              "Archaeopteryx en Solnhofen (150 Ma)",
               "Sinosauropteryx en Yixian (125 Ma)",
               "Microraptor en Jiufotang (120 Ma)"
             ],
@@ -584,477 +643,784 @@
         ]
       },
       {
-        "slug": "verdadero-velociraptor-y-therizinosaurus",
-        "title": "El verdadero Velociraptor y el gigante de las garras herbívoro",
+        "slug": "verdadero-rostro-raptores-y-therizinosaurus",
+        "title": "El verdadero Velociraptor, Deinonychus y el herbívoro de las guadañas",
         "order": 3,
-        "xpReward": 130,
+        "xpReward": 140,
         "dinosaurs": [
           { "slug": "velociraptor", "targetMastery": 3 },
+          { "slug": "deinonychus", "targetMastery": 2 },
+          { "slug": "utahraptor", "targetMastery": 2 },
           { "slug": "therizinosaurus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Anatomía real de un dromeosáurido del Gobi",
-            "body": "Velociraptor mongoliensis medía ~55 cm de altura a la cadera y pesaba ~18 kg. En 2007 se documentaron protuberancias de cañón ('quill knobs') en su antebrazo, demostrando físicamente el anclaje de plumas de ala largas y rígidas.",
-            "highlight": "Sus alas le daban estabilidad mientras sujetaba con sus garras del pie a presas como Protoceratops."
+            "sceneTag": "ESCENA I · 75 Ma · DUNAS DEL DESIERTO DE GOBI",
+            "title": "El tamaño real de una leyenda",
+            "eraContext": "Cretácico Superior · Dunas áridas y tormentas de arena en Mongolia (Formación Djadochta).",
+            "body": "Olvida por un momento a los monstruos escamosos de dos metros que abren puertas de cocina. En las dunas del desierto de Gobi hace 75 millones de años, Velociraptor mongoliensis te llegaría apenas a la rodilla: medía ~55 centímetros de altura a la cadera y pesaba unos 18 kilos, similar a un coyote o un pavo grande, con un hocico largo y estrecho cubierto de plumas complejas.\n\nSu primo norteamericano Deinonychus antirrhopus (~3.4 m) —descrito por John Ostrom en 1969, el descubrimiento que inició el 'Renacimiento de los Dinosaurios' al probar que eran ágiles y de sangre caliente— inspiró en realidad el tamaño del raptor del cine, mientras que el gigantesco Utahraptor (~6.5 m) demostró que sí existieron dromeosáuridos enormes.",
+            "highlight": "En 2007 se identificaron 'protuberancias de cañón' (quill knobs) en el cúbito de Velociraptor: puntos óseos donde se anclaban largas plumas de ala.",
+            "fossilEvidence": "El célebre fósil de los 'Dinosaurios Combatientes' de Mongolia conserva a un Velociraptor y un Protoceratops atrapados por un derrumbe de arena en pleno combate."
           },
           {
             "id": "s2",
             "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Garras de 1 metro",
-            "body": "No todo terópodo con garras enormes comía carne.",
-            "mythText": "Therizinosaurus usaba sus garras de un metro para rebanar otros dinosaurios como un asesino gigante.",
-            "scienceText": "Therizinosaurus era un terópodo herbívoro de vientre ancho y pico desdentado; modelos mecánicos de 2023 muestran que sus garras eran frágiles para combates duros y servían para exhibición y atraer ramas."
+            "sceneTag": "ESCENA II · GARRAS EN HOZ",
+            "title": "Mito vs. Ciencia Actual: ¿Cómo usaban la garra curva del pie?",
+            "body": "La gran garra en hoz del segundo dedo ha sido interpretada de formas muy distintas.",
+            "mythText": "Los raptores usaban su garra como cuchillo para destripar de un tajo el vientre de presas gigantes, igual que un abrelatas.",
+            "scienceText": "El borde interno de la garra era redondeado, no afilado como bisturí. El modelo 'Raptor Prey Restraint' propone que saltaban sobre presas medianas, las clavaban con el peso corporal usando las garras como crampones y batían sus alas emplumadas para mantener el equilibrio mientras picoteaban o mordían."
+          },
+          {
+            "id": "s3",
+            "type": "editorial",
+            "sceneTag": "ESCENA III · 70 Ma · EL GIGANTE PACÍFICO DE MONGOLIA",
+            "title": "Therizinosaurus: el terópodo que dejó la carne",
+            "body": "Si un viajero del tiempo viera a Therizinosaurus cheloniformis de lejos, juraría que es un asesino de pesadilla: medía 10 metros de largo, caminaba erguido y portaba las garras más largas de toda la historia animal, de casi 1 metro contando su funda de queratina.\n\nSin embargo, al examinar su cráneo y pelvis ocurre una sorpresa evolutiva fascinante: tenía pico desdentado, dientes en forma de hoja y un abdomen voluminoso como un barril para fermentar plantas. Modelos mecánicos de 2023 mostraron que sus enormes garras eran relativamente frágiles frente a golpes duros; eran herramientas visuales para intimidar depredadores como Tarbosaurus y atraer ramas altas hacia la boca.",
+            "fossilEvidence": "Simulaciones de elementos finitos (Qin et al., 2023) sobre la resistencia mecánica de las garras de terizinosáuridos."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué evidencia ósea directa encontrada en 2007 confirma que Velociraptor tenía plumas grandes en los brazos?",
+            "prompt": "¿Qué rasgo anatómico hallado en 2007 en el antebrazo de Velociraptor confirma físicamente que tenía plumas de ala?",
             "options": [
-              "Protuberancias de cañón (quill knobs) alineadas en su hueso cúbito",
-              "Escamas fosforescentes en el cráneo",
-              "Una membrana coriácea entre los dedos"
+              "Protuberancias de cañón (quill knobs) alineadas en el hueso cúbito",
+              "Restos de piel escamosa sin folículos",
+              "Una membrana cartilaginosa como la de un murciélago"
             ],
             "correctAnswer": 0,
-            "explanation": "Los quill knobs son los puntos de inserción de los ligamentos de grandes plumas secundarias, presentes también en aves actuales."
+            "explanation": "Los quill knobs son inserciones óseas donde se fijan los ligamentos de grandes plumas secundarias, iguales a las de aves voladoras."
           },
           {
             "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Therizinosaurus pertenecía al linaje de los terópodos pero evolucionó hacia una dieta herbívora'.",
+            "type": "multiple_choice",
+            "prompt": "¿Para qué usaban principalmente los dromeosáuridos como Deinonychus y Velociraptor su garra curva y sus alas emplumadas según el modelo RPR?",
             "options": [
-              "Mito popular",
-              "Ciencia actual"
+              "Para sujetar e inmovilizar a la presa con su peso mientras equilibraban el cuerpo batiendo las alas",
+              "Para excavar túneles subterráneos profundos",
+              "Para cortar árboles y construir presas en los ríos"
             ],
-            "correctAnswer": 1,
-            "explanation": "Es ciencia actual: sus dientes en forma de hoja, pico y amplia caja torácica confirman que era un terópodo herbívoro especializado."
+            "correctAnswer": 0,
+            "explanation": "El modelo Raptor Prey Restraint (Fowler et al., 2011) explica la anatomía combinada de pies prensiles, garras curvas y alas estabilizadoras."
           },
           {
             "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Cuál era la altura aproximada real de Velociraptor mongoliensis comparado con un humano adulto?",
-            "options": [
-              "Aproximadamente a la altura de la rodilla (~50–55 cm)",
-              "Más alto que una puerta (2.2 metros)",
-              "Como un autobús escolar (3.5 metros)"
-            ],
-            "correctAnswer": 0,
-            "explanation": "El raptor de las películas se inspiró en el tamaño de Deinonychus (norteamericano), mientras que el verdadero Velociraptor pesaba unos 18 kg."
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Therizinosaurus pertenecía al grupo de los terópodos pero evolucionó hasta convertirse en un herbívoro especializado'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 1,
+            "explanation": "Es ciencia actual: sus caderas anchas, vientre voluminoso y dentición indican una dieta herbívora."
           }
         ]
       }
     ]
   },
   {
-    "slug": "cretacico-extremo-nuevos-hallazgos",
-    "title": "Cretácico Extremo y Nuevos Descubrimientos",
-    "subtitle": "Debates vivos, momias 3D, titanes patagónicos y hallazgos 2017–2024",
-    "description": "Descubre cómo la paleontología actual reescribe la historia del Cretácico: desde la cola acuática de Spinosaurus hasta el diminuto Jakapil descubierto en 2022.",
+    "slug": "cretacico-flores-mares-y-monstruos-sur",
+    "title": "IV. Cretácico: Flores, Mares Interiores y Monstruos del Sur",
+    "subtitle": "145.0 – 66.0 Ma · La explosión de las angiospermas, África fluvial y la Patagonia extrema",
+    "description": "El capítulo más diverso de la era mesozoica. Explora la revolución vegetal de las flores, los cazadores de peces gigantes de África, la momia 3D de Borealopelta y los colosos insuperables de Sudamérica.",
     "difficulty": "Investigador",
-    "estimatedMins": 15,
+    "estimatedMins": 20,
     "accentColor": "#D99B38",
     "order": 4,
     "lessons": [
       {
-        "slug": "el-enigma-del-spinosaurus",
-        "title": "Spinosaurus: ciencia viva y debate semiacuático",
+        "slug": "revolucion-floral-y-monstruos-de-africa",
+        "title": "El mundo con flores y el enigma fluvial de Spinosaurus",
         "order": 1,
-        "xpReward": 130,
+        "xpReward": 140,
         "dinosaurs": [
-          { "slug": "spinosaurus", "targetMastery": 3 }
+          { "slug": "spinosaurus", "targetMastery": 3 },
+          { "slug": "carcharodontosaurus", "targetMastery": 2 },
+          { "slug": "baryonyx", "targetMastery": 2 },
+          { "slug": "iguanodon", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Un terópodo reinventado tres veces",
-            "body": "Spinosaurus aegyptiacus (~14.5 m) en los sistemas fluviales del Norte de África (Kem Kem) es el ejemplo perfecto de cómo avanza la ciencia. El hallazgo en 2020 de vértebras caudales con espinas altísimas reveló una cola en forma de aleta propulsora, acompañada de patas traseras sorprendentemente cortas.",
-            "highlight": "Dientes cónicos lisos y sensores de presión en la punta del hocico indican especialización en peces gigantes como Onchopristis."
+            "sceneTag": "ESCENA I · 125 – 95 Ma · LA REVOLUCIÓN TERRESTRE DEL CRETÁCICO",
+            "title": "Cuando el mundo se llenó de flores",
+            "eraContext": "Cretácico · Niveles del mar más altos que nunca · Explosión de las angiospermas y abejas/polinizadores.",
+            "body": "Durante el Triásico y el Jurásico, los paisajes terrestres eran monocromos: bosques interminables de coníferas, helechos y cícadas verdes o marrones. Pero hace unos 125 millones de años estalló una innovación botánica silenciosa: las angiospermas (plantas con flor). Crecían más rápido, colonizaban suelos perturbados y ofrecían frutos y hojas nutritivas.\n\nEsta revolución impulsó la evolución de grandes herbívoros con baterías dentales capaces de masticar eficientemente, como Iguanodon bernissartensis en Europa (famoso por sus pulgares en púa y manadas enteras en Bélgica) y posteriormente hadrosaurios como Parasaurolophus.",
+            "fossilEvidence": "Polen fósil, inclusiones en ámbar y coprolitos con restos de angiospermas documentan esta transición vegetal global."
           },
           {
             "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 98 Ma · LOS RÍOS DE KEM KEM (MARRUECOS)",
+            "title": "El lugar más peligroso de la historia terrestre",
+            "body": "En los inmensos deltas fluviales del Norte de África hace 98 millones de años convivían varios superdepredadores gigantes. Por las llanuras secas patrullaba Carcharodontosaurus saharicus (~12.5 m), armado con dientes planos y aserrados como cuchillos de tiburón. Pero en el agua reinaba un ser único: Spinosaurus aegyptiacus (~14.5 m).\n\nJunto a su pariente temprano Baryonyx (en cuyo estómago se hallaron escamas de pez y huesos de Iguanodon juvenil), Spinosaurus llevó la vida semiacuática al extremo: hocico largo lleno de sensores de presión como un cocodrilo, dientes cónicos sin sierra para sujetar peces sierra gigantes (Onchopristis), patas traseras sorprendentemente cortas y una vela dorsal de 1.8 metros.",
+            "highlight": "En 2020 se descubrió que su cola tenía espinas neurales larguísimas formando una enorme aleta vertical propulsora.",
+            "fossilEvidence": "Esqueleto caudal articulado de Kem Kem (Ibrahim et al., 2020) y estudios de densidad ósea de costillas y fémures (Fabbri et al., 2022)."
+          },
+          {
+            "id": "s3",
             "type": "myth_vs_science",
-            "title": "Mito vs. Debate Científico Actual",
-            "body": "La ciencia distingue entre hechos confirmados e hipótesis activas.",
-            "mythText": "Spinosaurus era un superdepredador terrestre idéntico a T. rex que corría tras presas grandes en tierra.",
-            "scienceText": "Está confirmado que tenía hábitos ligados al agua y cola alta; el debate actual (2022–2024) analiza si buceaba sumergido gracias a huesos densos o vadeaba ríos como una garza colosal."
+            "sceneTag": "ESCENA III · CIENCIA VIVA EN DEBATE",
+            "title": "Mito vs. Debate Actual: ¿Nadador sumergido o garza gigante?",
+            "body": "La paleontología actual es una ciencia viva donde nuevas pruebas cambian nuestra imagen de un animal.",
+            "mythText": "Spinosaurus era un cazador terrestre idéntico a T. rex que corría por la selva y está 100% demostrado que buceaba a gran profundidad.",
+            "scienceText": "Está confirmado que dependía de ecosistemas fluviales y tenía cola en forma de remo; sin embargo, estudios entre 2022 y 2024 debaten activamente si sus huesos densos le permitían bucear activamente o si cazaba vadeando orillas como una garza colosal."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué descubrimiento fósil publicado en 2020 transformó radicalmente la reconstrucción de Spinosaurus?",
+            "prompt": "¿Qué descubrimiento publicado en 2020 cambió radicalmente nuestra visión de Spinosaurus aegyptiacus?",
             "options": [
-              "Una cola alta y flexible en forma de aleta propulsora en Marruecos",
-              "Un par de alas emplumadas completas",
-              "Un mazo óseo sólido al final de la cola"
+              "Una cola alta y flexible en forma de aleta propulsora hallada en Marruecos",
+              "Un par de alas emplumadas funcionales",
+              "Cuernos frontales idénticos a los de Triceratops"
             ],
             "correctAnswer": 0,
-            "explanation": "Las vértebras caudales articuladas de Kem Kem mostraron largas espinas neurales y arcos hemales formando una gran aleta vertical."
+            "explanation": "Las vértebras caudales de la Formación Kem Kem revelaron una cola alta en forma de remo adaptada a medios acuáticos."
           },
           {
             "id": "q2",
             "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Hoy está completamente cerrado y demostrado sin debate si Spinosaurus buceaba en mar abierto o solo vadeaba ríos'.",
-            "options": [
-              "Mito popular (sigue siendo un debate activo)",
-              "Ciencia cerrada"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Es uno de los debates más apasionantes de la paleontología contemporánea: estudios recientes contrastan densidad ósea para inmersión frente a biomecánica de vadeo."
-          },
-          {
-            "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Qué tipo de dentición presentaba Spinosaurus aegyptiacus?",
-            "options": [
-              "Dientes cónicos rectos ideales para atrapar peces resbaladizos",
-              "Dientes gruesos con forma de plátano para triturar huesos como T. rex",
-              "Pico totalmente desdentado"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Sus dientes cónicos sin sierra marcada están especializados en sujetar presas acuáticas resbaladizas."
-          }
-        ]
-      },
-      {
-        "slug": "titanes-y-acorazados-gondwana",
-        "title": "Gondwana extrema: Patagotitan y Jakapil (2022)",
-        "order": 2,
-        "xpReward": 130,
-        "dinosaurs": [
-          { "slug": "patagotitan", "targetMastery": 2 },
-          { "slug": "jakapil", "targetMastery": 2 }
-        ],
-        "sections": [
-          {
-            "id": "s1",
-            "type": "editorial",
-            "title": "Los extremos opuestos de la Patagonia cretácica",
-            "body": "El aislamiento de Gondwana produjo extremos evolutivos asombrosos. En Chubut vivió Patagotitan mayorum (~37 m, ~62 toneladas), cuyo fémur mide 2.4 metros. En contraste, en Río Negro se describió en 2022 a Jakapil kaniukura: un dinosaurio acorazado bípedo de apenas 6 kilogramos.",
-            "highlight": "Jakapil probó que un linaje primitivo de tireóforos ligeros sobrevivió en Sudamérica casi 100 millones de años más de lo que se creía."
-          },
-          {
-            "id": "s2",
-            "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Acorazados del Cretácico",
-            "body": "Jakapil kaniukura obligó a actualizar los libros de texto en 2022.",
-            "mythText": "En el Cretácico Superior todos los dinosaurios acorazados (tireóforos) eran enormes cuadrúpedos pesados.",
-            "scienceText": "Jakapil caminaba en dos patas, medía ~1.5 m y poseía una mandíbula robusta para plantas duras de zonas áridas patagónicas."
-          }
-        ],
-        "questions": [
-          {
-            "id": "q1",
-            "type": "multiple_choice",
-            "prompt": "¿Por qué fue tan sorprendente la descripción de Jakapil kaniukura en 2022?",
-            "options": [
-              "Es un tireóforo (acorazado) pequeño y bípedo que sobrevivió hasta el Cretácico Superior en Gondwana",
-              "Es el saurópodo más pesado del Triásico",
-              "Poseía cuatro pares de cuernos frontales"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Se creía que los tireóforos basales bípedos se habían extinguido en el Jurásico, hasta que Jakapil apareció en estratos de ~97–94 Ma en Argentina."
-          },
-          {
-            "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Los titanosaurios gigantes del Cretácico como Patagotitan superaron en masa a los mayores saurópodos del Jurásico'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
+            "prompt": "Evalúa esta afirmación: 'Los científicos aún debaten activamente si Spinosaurus buceaba completamente sumergido o vadeaba ríos como una garza gigante'.",
+            "options": ["Mito popular", "Ciencia actual (debate abierto)"],
             "correctAnswer": 1,
-            "explanation": "Es ciencia actual: aunque Brachiosaurus y Diplodocus fueron enormes, titanosaurios como Patagotitan (~62 t) representan la cima de la masa terrestre."
+            "explanation": "Es un debate científico activo muy saludable basado en análisis de densidad ósea e hidrodinámica."
           },
           {
             "id": "q3",
             "type": "multiple_choice",
-            "prompt": "¿Cuánto medía un solo hueso del muslo (fémur) de Patagotitan mayorum?",
+            "prompt": "¿Qué grupo vegetal se diversificó en el Cretácico transformando las dietas de los dinosaurios herbívoros?",
             "options": [
-              "Aproximadamente 2.4 metros",
-              "Aproximadamente 65 centímetros",
-              "Más de 8 metros"
+              "Las angiospermas (plantas con flor)",
+              "Los hongos gigantes del Silúrico",
+              "El pasto de pradera moderno únicamente"
             ],
             "correctAnswer": 0,
-            "explanation": "Su fémur de 2.4 metros supera la estatura de cualquier persona adulta."
+            "explanation": "Las plantas con flor (angiospermas) colonizaron el planeta desde el Cretácico Inferior, coevolucionando con polinizadores y herbívoros."
           }
         ]
       },
       {
-        "slug": "momias-fosiles-y-voces-del-cretacico",
-        "title": "Borealopelta en 3D y la acústica de Parasaurolophus",
+        "slug": "gondwana-patagonia-titanes-y-carnotaurus",
+        "title": "Gondwana aislada: titanosaurios colosales, Carnotaurus y Jakapil",
+        "order": 2,
+        "xpReward": 140,
+        "dinosaurs": [
+          { "slug": "patagotitan", "targetMastery": 3 },
+          { "slug": "argentinosaurus", "targetMastery": 2 },
+          { "slug": "giganotosaurus", "targetMastery": 2 },
+          { "slug": "carnotaurus", "targetMastery": 2 },
+          { "slug": "jakapil", "targetMastery": 3 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · 101 – 95 Ma · EL LABORATORIO EVOLUTIVO DE LA PATAGONIA",
+            "title": "Los animales terrestres más pesados de todos los tiempos",
+            "eraContext": "Cretácico Superior · Sudamérica separada de África · Llanuras aluviales patagónicas.",
+            "body": "Al separarse definitivamente de África, Sudamérica se convirtió en un continente isla donde la evolución rompió todos los récords. Aquí prosperaron los titanosaurios: gigantes como Argentinosaurus huinculensis y Patagotitan mayorum (~37 metros de largo y ~62 toneladas de masa; un solo fémur de 2.4 metros supera la estatura de cualquier persona).\n\nPara cazar crías o juveniles en esas llanuras surgieron megaterópodos carcarodontosáuridos como Giganotosaurus carolinii (~13 m), rivales en tamaño de T. rex pero con cráneos más estrechos especializados en desangrar presas gigantes.",
+            "highlight": "Mientras los dinosaurios jurásicos ya eran grandes, el récord absoluto de masa terrestre pertenece al Cretácico sudamericano.",
+            "fossilEvidence": "Más de 150 huesos de al menos 6 individuos adultos de Patagotitan excavados en la estancia La Flecha (Chubut, Argentina)."
+          },
+          {
+            "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 70 Ma · EL TORO CORREDOR",
+            "title": "Carnotaurus sastrei: velocidad pura y brazos vestigiales",
+            "body": "Hacia el final del Cretácico patagónico apareció uno de los terópodos más inconfundibles de la historia: Carnotaurus sastrei ('toro carnívoro'). Tenía dos gruesos cuernos sobre los ojos, un cráneo corto y alto, piel con hileras de escamas cónicas preservadas directamente en la roca y brazos aún más diminutos que los de T. rex.\n\nTodo en su cuerpo estaba optimizado para la carrera explosiva: un músculo caudal enorme (caudofemoral) conectaba su cola rígida directamente a los fémures, impulsándolo como un velocista de 8 metros.",
+            "fossilEvidence": "El holotipo de Chubut conserva extensas impresiones de piel escamosa sin plumas a lo largo de costados, cuello y cola."
+          },
+          {
+            "id": "s3",
+            "type": "key_fact",
+            "sceneTag": "ESCENA III · DESCUBRIMIENTO DE 2022",
+            "title": "Jakapil kaniukura: el sobreviviente oculto de 6 kilos",
+            "body": "En agosto de 2022, paleontólogos argentinos y españoles sorprendieron al mundo describiendo a Jakapil kaniukura en Río Negro (~97 Ma). Mientras todos pensaban que los tireóforos acorazados del Cretácico eran enormes tanques cuadrúpedos, Jakapil medía apenas 1.5 metros, pesaba ~6 kilos (como un gato grande), corría sobre dos patas y tenía hileras de discos óseos defensivos y una mandíbula robusta para plantas duras del desierto.",
+            "fossilEvidence": "Descrito en Scientific Reports (Riguetti, Apesteguía & Pereda-Suberbiola, 2022) en la Formación Candeleros."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple_choice",
+            "prompt": "¿Por qué sorprendió tanto a la comunidad científica la publicación de Jakapil kaniukura en 2022?",
+            "options": [
+              "Demostró que un linaje primitivo de dinosaurios acorazados pequeños y bípedos sobrevivió en Sudamérica hasta el Cretácico Superior",
+              "Fue el primer dinosaurio hallado en la Luna",
+              "Pesaba más de 100 toneladas y volaba"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Se creía que los tireóforos basales bípedos se habían extinguido en el Jurásico, casi 100 millones de años antes."
+          },
+          {
+            "id": "q2",
+            "type": "multiple_choice",
+            "prompt": "¿Qué rasgo muscular hacía de Carnotaurus sastrei un corredor excepcional entre los grandes terópodos?",
+            "options": [
+              "Un músculo caudofemoral masivo anclado a una cola rígida que tiraba de sus patas traseras",
+              "Brazos gigantescos que usaba como muletas",
+              "Cuatro pares de alas en las caderas"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Estudios de la musculatura caudal (Persons & Currie) mostraron adaptaciones extremas para la aceleración en línea recta."
+          },
+          {
+            "id": "q3",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Los titanosaurios sudamericanos como Patagotitan y Argentinosaurus superaron en masa a todos los saurópodos del Jurásico'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 1,
+            "explanation": "Es ciencia actual: superaron las 55–70 toneladas en tierra firme."
+          }
+        ]
+      },
+      {
+        "slug": "momias-3d-y-coros-del-cretacico",
+        "title": "La momia 3D de Borealopelta y las trompetas de Parasaurolophus",
         "order": 3,
-        "xpReward": 130,
+        "xpReward": 140,
         "dinosaurs": [
           { "slug": "borealopelta", "targetMastery": 3 },
-          { "slug": "parasaurolophus", "targetMastery": 2 }
+          { "slug": "parasaurolophus", "targetMastery": 2 },
+          { "slug": "maiasaura", "targetMastery": 2 },
+          { "slug": "pachycephalosaurus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Tejidos blandos y sonidos prehistóricos",
-            "body": "La paleontología moderna va mucho más allá de los huesos aislados. La momia fósil de Borealopelta markmitchelli (Canadá, 2017) conserva en 3D sus fundas de queratina, contenido estomacal de helechos y contracoloración marrón-rojiza. Mientras tanto, tomografías en Parasaurolophus reconstruyeron la cámara resonante de su cresta de 1.8 m.",
-            "highlight": "Borealopelta pesaba 1.3 toneladas, pero igualmente usaba camuflaje de contracoloración para esconderse de grandes depredadores."
+            "sceneTag": "ESCENA I · 110 Ma · UN MAR ANTIGUO EN ALBERTA (CANADÁ)",
+            "title": "El fósil que parece dormido en piedra",
+            "eraContext": "Cretácico Inferior · Llanuras costeras canadienses y lecho marino anóxico.",
+            "body": "En 2011, una excavadora en Alberta golpeó una roca inusual. Tras casi seis años de paciente preparación manual (más de 7,000 horas de trabajo de Mark Mitchell), emergió Borealopelta markmitchelli: no un esqueleto plano, sino una 'momia de dinosaurio' tridimensional.\n\nUn río crecido había arrastrado el cadáver de este nodosaurio de 1.3 toneladas al fondo marino sin oxígeno, preservando en 3D sus placas óseas recubiertas por fundas reales de queratina (25% más largas que el hueso), su piel, su última comida de helechos quemados de un incendio reciente e incluso su pigmentación original: lomo marrón-rojizo y vientre claro (contracoloración).",
+            "highlight": "Que un tanque acorazado de 1,300 kilos necesitara camuflaje prueba lo letales que eran los depredadores de su tiempo.",
+            "fossilEvidence": "Espectrometría de masas en el espécimen del Museo Royal Tyrrell detectando feomelanina en las escamas dorsales."
           },
           {
             "id": "s2",
-            "type": "key_fact",
-            "title": "Su última comida registrada",
-            "body": "Dentro del estómago de Borealopelta se hallaron restos de helechos quemados junto a carbón vegetal, indicando que pastaba en una zona en rebrote tras un incendio forestal hace 110 millones de años."
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 76 Ma · VOCES DEL CRETÁCICO",
+            "title": "Trombones vivientes y madres dedicadas",
+            "body": "Avanzando hacia el Cretácico Superior de Norteamérica, enormes manadas de hadrosaurios ('pico de pato') poblaban las costas. Parasaurolophus walkeri portaba una cresta tubular hueca de hasta 1.8 metros que conectaba sus fosas nasales en un circuito en U hasta la garganta: tomografías y modelos acústicos probaron que resonaba como un trombón grave audible a kilómetros para coordinar manadas.\n\nCerca de allí, colonias de Maiasaura peeblesorum ('lagarto buena madre') revelaron algo revolucionario en 1978: nidos cuidadosamente espaciados con cáscaras pisoteadas y crías con huesos inmaduros, demostrando que muchos dinosaurios cuidaban y alimentaban a sus polluelos en el nido como las aves.",
+            "fossilEvidence": "Tomografías de cráneos de Parasaurolophus (Sandia Labs / New Mexico Museum) y nidos coloniales de Egg Mountain (Montana)."
+          },
+          {
+            "id": "s3",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA III · CÚPULAS ÓSEAS",
+            "title": "Mito vs. Ciencia Actual: ¿Usaba Parasaurolophus su cresta como esnórquel y Pachycephalosaurus embestía a toda velocidad?",
+            "body": "Dos interpretaciones clásicas de herbívoros cretácicos fueron corregidas por la anatomía comparada.",
+            "mythText": "Parasaurolophus respiraba bajo el agua con su cresta abierta y Pachycephalosaurus chocaba cabeza contra cabeza a 40 km/h como carneros.",
+            "scienceText": "La cresta de Parasaurolophus estaba cerrada en la punta y era una cámara de resonancia vocal. Y aunque las cúpulas de 25 cm de Pachycephalosaurus muestran marcas de impactos y lesiones por combates entre rivales, la forma redondeada sugiere empujones o golpes laterales más que choques frontales directos de alta velocidad."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué patrón de coloración defensiva reveló el análisis químico de la momia fósil de Borealopelta?",
+            "prompt": "¿Qué hallazgo extraordinario se preservó dentro del estómago de la momia fósil de Borealopelta markmitchelli?",
             "options": [
-              "Contracoloración: dorso marrón rojizo y vientre más claro para reducir la sombra",
-              "Color blanco puro ártico",
-              "Rayas amarillas y negras de advertencia"
+              "Hojas de helechos y restos de carbón vegetal consumidos tras un incendio forestal reciente",
+              "Huesos de mamíferos marinos",
+              "Semillas de palmeras modernas"
             ],
             "correctAnswer": 0,
-            "explanation": "La contracoloración prueba que incluso herbívoros acorazados de 1.3 toneladas sufrían fuerte presión de depredación."
+            "explanation": "El bolo alimenticio fósil (cololito) mostró 85% de helechos leptosporangiados junto a carbón de un incendio reciente."
           },
           {
             "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'La cresta hueca de Parasaurolophus funcionaba como un tubo de snorkel para respirar bajo el agua'.",
+            "type": "multiple_choice",
+            "prompt": "¿Qué demostró el descubrimiento de las colonias de nidos de Maiasaura en Montana?",
             "options": [
-              "Mito popular",
-              "Ciencia actual"
+              "Que muchos dinosaurios cuidaban, protegían y alimentaban a sus crías en el nido tras la eclosión",
+              "Que ponían huevos en mar abierto sin cuidarlos",
+              "Que nacían con tamaño adulto completo"
             ],
             "correctAnswer": 0,
-            "explanation": "Es un mito antiguo: la cresta estaba cerrada en su extremo y servía como cámara de resonancia acústica y señal visual."
+            "explanation": "Las crías de Maiasaura tenían articulaciones aún blandas y dientes ya desgastados dentro del nido, prueba de alimentación parental."
           },
           {
             "id": "q3",
-            "type": "multiple_choice",
-            "prompt": "¿Por qué las espinas de los hombros de Borealopelta eran en vida ~25% más largas que el hueso fósil normal?",
-            "options": [
-              "Porque el fósil preservó las fundas externas de queratina intactas sobre el núcleo óseo",
-              "Porque se estiraron durante el movimiento tectónico",
-              "Porque estaban hechas de cartílago elástico"
-            ],
-            "correctAnswer": 0,
-            "explanation": "Al igual que los cuernos de toros o garras de aves, la queratina extendía notablemente la longitud real de las placas y espinas."
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'La cresta tubular hueca de Parasaurolophus servía como resonador acústico y señal visual de especie'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 1,
+            "explanation": "Es ciencia actual confirmada mediante reconstrucción digital de sus cavidades nasales internas."
           }
         ]
       }
     ]
   },
   {
-    "slug": "mitos-hollywood-extincion-kpg",
-    "title": "Mitos de Hollywood y la Extinción K–Pg",
-    "subtitle": "Hell Creek, los mitos desmontados y el asteroide de hace 66 Ma",
-    "description": "El examen final de curador: confronta cara a cara el duelo entre T. rex y Triceratops, desmonta mitos icónicos del cine y sigue las horas posteriores al impacto de Chicxulub.",
+    "slug": "ultimo-dia-mesozoico-y-supervivientes",
+    "title": "V. El Último Día del Mesozoico (Límite K–Pg) y los Sobrevivientes",
+    "subtitle": "66.0 Ma – Actualidad · Hell Creek, la mañana de Chicxulub y los dinosaurios que aún vuelan",
+    "description": "Vive el acto final de la era de los dinosaurios no avianos: el ecosistema real de T. rex, Triceratops y Ankylosaurus, el impacto del asteroide minuto a minuto en Tanis, y cómo un pequeño linaje emplumado heredó el planeta.",
     "difficulty": "Paleontólogo",
-    "estimatedMins": 15,
+    "estimatedMins": 20,
     "accentColor": "#C85A3B",
     "order": 5,
     "lessons": [
       {
-        "slug": "duelo-final-en-hell-creek",
-        "title": "Hell Creek: T. rex, Triceratops y Ankylosaurus",
+        "slug": "hell-creek-rey-triceratops-ankylosaurus",
+        "title": "Hell Creek: el verdadero Tyrannosaurus rex y sus rivales blindados",
         "order": 1,
-        "xpReward": 140,
+        "xpReward": 150,
         "dinosaurs": [
           { "slug": "tyrannosaurus-rex", "targetMastery": 3 },
-          { "slug": "triceratops", "targetMastery": 2 },
-          { "slug": "ankylosaurus", "targetMastery": 2 }
+          { "slug": "triceratops", "targetMastery": 3 },
+          { "slug": "ankylosaurus", "targetMastery": 3 },
+          { "slug": "edmontosaurus", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "El último gran ecosistema norteamericano",
-            "body": "Hace 68–66 millones de años, en las llanuras costeras de la Formación Hell Creek convivieron tres titanes. Tyrannosaurus rex (~8.8 t) ejercía la mordida más potente entre animales terrestres, pero sus presas distaban de ser indefensas: Triceratops (~9 t) portaba cuernos de un metro y Ankylosaurus (~6 t) blandía un mazo caudal capaz de fracturar tibias.",
-            "highlight": "Estudios de 2023 sobre desgaste dental sugieren que los dientes de T. rex estaban cubiertos en reposo por labios escamosos."
+            "sceneTag": "ESCENA I · 66.5 Ma · LLANURAS DE MONTANA (HELL CREEK)",
+            "title": "El ecosistema justo antes del impacto",
+            "eraContext": "Maastrichtiense Final · Bosques subtropicales húmedos junto al mar interior occidental · O₂ ~23%.",
+            "body": "La Formación Hell Creek es la última fotografía de la Era Mesozoica antes del fin. Aquí, Tyrannosaurus rex (~12.5 m, ~8.8 toneladas) no era un monstruo torpe ni un carroñero indefenso, sino un superdepredador sensorial de precisión: visión estereoscópica superior a la de un águila, bulbos olfativos gigantescos y una mordida de hasta 57,000 newtons capaz de pulverizar huesos sólidos.\n\nPero frente a él no había presas fáciles. Manadas de Edmontosaurus (~12 m) vigilaban en grupo; Triceratops horridus (~9 t) oponía un escudo craneal macizo de 2.5 metros y dos cuernos frontales de un metro; y Ankylosaurus magniventris (~6 t) blandía una maza caudal ósea sólida capaz de astillar la tibia de cualquier atacante.",
+            "highlight": "Se han hallado vértebras y golas de Triceratops con marcas de dientes de T. rex completamente cicatrizadas, prueba de combates reales donde la presa sobrevivió.",
+            "fossilEvidence": "Estudios de desgaste del esmalte dental (Cullen et al., 2023) respaldan que T. rex poseía labios escamosos cubriendo sus dientes en reposo."
           },
           {
             "id": "s2",
             "type": "myth_vs_science",
-            "title": "Mito vs. Ciencia Actual: Visión y velocidad del Rey",
-            "body": "El cine inmortalizó reglas falsas sobre T. rex.",
-            "mythText": "T. rex solo veía lo que se movía y corría a 60 km/h persiguiendo vehículos.",
-            "scienceText": "Poseía visión binocular aguda (mejor que la de un águila) y un olfato extraordinario. Biomecánicamente caminaba rápido a ~18–25 km/h para no quebrar sus extremidades bajo casi 9 toneladas."
+            "sceneTag": "ESCENA II · DESMONTANDO AL REY DEL CINE",
+            "title": "Mito vs. Ciencia Actual: Visión, velocidad y rugidos de T. rex",
+            "body": "Casi todo lo que el público cree saber de T. rex proviene de licencias dramáticas de 1993.",
+            "mythText": "T. rex solo detectaba presas en movimiento, corría a 60 km/h persiguiendo autos y rugía con la boca abierta como un león gigante.",
+            "scienceText": "Si te quedabas quieto frente a T. rex te vería y olería al instante. Por su masa de ~9 toneladas, su velocidad máxima era una caminata rápida de ~18–25 km/h. Y sin laringe de mamífero, probablemente emitía graves retumbos de baja frecuencia con la boca cerrada."
+          },
+          {
+            "id": "s3",
+            "type": "key_fact",
+            "sceneTag": "ESCENA III · FISIOLOGÍA DE UN TANQUE",
+            "title": "El aire acondicionado nasal de Ankylosaurus",
+            "body": "Ankylosaurus estaba blindado incluso en los párpados con placas óseas móviles. Además, tomografías de su cráneo (2018) revelaron que sus vías nasales formaban largas espirales enrolladas que actuaban como un intercambiador de calor y humedad para evitar que su cerebro se sobrecalentara bajo el sol cretácico.",
+            "fossilEvidence": "Tomografías de cráneos de Euoplocephalus y Ankylosaurus (Bourke et al., 2018)."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Si permanecías completamente quieto frente a un T. rex, no podía detectarte'.",
-            "options": [
-              "Mito de película",
-              "Ciencia actual"
-            ],
+            "prompt": "Evalúa esta afirmación: 'Tyrannosaurus rex tenía una visión deficiente que dependía de que la presa se moviera'.",
+            "options": ["Mito de película", "Ciencia actual"],
             "correctAnswer": 0,
-            "explanation": "Es pura ficción: T. rex tenía ojos grandes orientados al frente (visión estereoscópica) y bulbos olfativos gigantescos."
+            "explanation": "Es un mito absoluto: poseía ojos grandes orientados al frente con visión binocular excelente."
           },
           {
             "id": "q2",
             "type": "multiple_choice",
-            "prompt": "¿Qué característica sorprendente reveló un estudio de 2018 sobre los conductos nasales en espiral de Ankylosaurus?",
+            "prompt": "¿Por qué los modelos biomecánicos limitan la velocidad máxima de un T. rex adulto a ~18–25 km/h?",
             "options": [
-              "Actuaban como intercambiadores térmicos eficientes para enfriar la sangre hacia el cerebro",
-              "Almacenaban fuego o gases inflamables",
-              "Servían como branquias subacuáticas"
+              "A 60 km/h las fuerzas de impacto al correr habrían fracturado los huesos de sus patas bajo casi 9 toneladas",
+              "Porque sus patas estaban soldadas sin rodillas",
+              "Porque se desplazaba saltando como un canguro"
             ],
             "correctAnswer": 0,
-            "explanation": "Las largas vías nasales enrolladas transferían calor y humedad evitando el sobrecalentamiento cerebral en un animal tan masivo."
+            "explanation": "A diferencia de los juveniles esbeltos y veloces, los adultos de ~9 toneladas caminaban rápido con al menos un pie en contacto o baja suspensión."
           },
           {
             "id": "q3",
             "type": "multiple_choice",
-            "prompt": "¿Cómo cambiaban los cuernos frontales de Triceratops desde juvenil hasta adulto?",
+            "prompt": "¿Qué revela el estudio de 2023 sobre el esmalte dental de terópodos terrestres como T. rex?",
             "options": [
-              "En los juveniles se curvaban hacia atrás y al madurar se proyectaban hacia delante",
-              "Los perdían cada invierno como los ciervos",
-              "Nacían rectos y desaparecían en la adultez"
+              "Que sus dientes permanecían hidratados y cubiertos en reposo por labios escamosos, no expuestos como en cocodrilos",
+              "Que tenían dientes de goma blanda",
+              "Que carecían de dientes en la mandíbula inferior"
             ],
             "correctAnswer": 0,
-            "explanation": "La serie ontogenética de Hell Creek muestra una drástica reorientación de los cuernos y el borde de la gola durante el crecimiento."
+            "explanation": "A diferencia de los cocodrilos acuáticos, sus dientes no presentan erosión externa por desecación."
           }
         ]
       },
       {
-        "slug": "mitos-cine-vs-evidencia",
-        "title": "Auditoría científica al cine de dinosaurios",
+        "slug": "chicxulub-minuto-a-minuto-tanis",
+        "title": "Chicxulub (66.0 Ma): la mañana en que cayó el cielo",
         "order": 2,
-        "xpReward": 140,
+        "xpReward": 150,
         "dinosaurs": [
-          { "slug": "velociraptor", "targetMastery": 3 },
-          { "slug": "tyrannosaurus-rex", "targetMastery": 3 },
-          { "slug": "spinosaurus", "targetMastery": 3 }
+          { "slug": "triceratops", "targetMastery": 3 },
+          { "slug": "tyrannosaurus-rex", "targetMastery": 3 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "Separar espectáculo de paleontología",
-            "body": "El cine despertó la vocación de miles de paleontólogos, pero congeló ideas de los años 80 o licencias dramáticas: raptores sin plumas de 2 metros, tiranosaurios con dientes expuestos como cocodrilos y espinosaurios luchando como boxeadores en tierra.",
-            "highlight": "Los dinosaurios no rugían como leones ni mamíferos: sin cuerdas vocales iguales, probablemente emitían graves vocalizaciones con el pico cerrado como casuarios, avestruces y cocodrilos."
+            "sceneTag": "ESCENA I · 66.0 Ma · PENÍNSULA DE YUCATÁN",
+            "title": "Un asteroide del tamaño del Everest a 72,000 km/h",
+            "eraContext": "Primavera boreal en el hemisferio norte · Límite Cretácico-Paleógeno (K–Pg).",
+            "body": "Una mañana de primavera hace exactamente 66.0 millones de años, un asteroide de entre 10 y 12 kilómetros de diámetro atravesó la atmósfera en segundos e impactó en aguas someras ricas en yeso y azufre en Chicxulub (actual Yucatán, México). La energía liberada equivalió a miles de millones de bombas atómicas.\n\nEn minutos se excavó un cráter de ~180 kilómetros, terremotos de magnitud >11 sacudieron el planeta y una cortina de roca fundida salió disparada al espacio suborbital para volver a caer en todo el globo como una lluvia incandescente de esférulas de vidrio.",
+            "highlight": "El impacto vaporizó estratos de roca rica en azufre, inyectando aerosoles que bloquearon la luz solar durante meses o años.",
+            "fossilEvidence": "Capa global de arcilla rica en iridio extraterrestre (Alvarez et al., 1980) y núcleos de perforación del anillo de picos del cráter de Chicxulub."
           },
           {
             "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · 3,000 KM AL NORTE · YACIMIENTO DE TANIS",
+            "title": "Una cápsula del tiempo de los primeros 60 minutos",
+            "body": "En Dakota del Norte, en un lugar llamado Tanis, los paleontólogos hallaron algo casi milagroso: un depósito fluvial generado por una ola gigante (seiche) provocada por las ondas sísmicas apenas 15–45 minutos después del choque.\n\nLos peces esturiones y espátula que nadaban en ese río quedaron sepultados con esférulas de vidrio microscópicas aún alojadas en sus branquias: las respiraron mientras caían del cielo. La vida mesozoica se detuvo en una sola tarde.",
+            "fossilEvidence": "Isótopos y anillos de crecimiento óseo en peces de Tanis (DePalma et al., 2019; During et al., 2022) que precisan el impacto en primavera boreal."
+          },
+          {
+            "id": "s3",
             "type": "key_fact",
-            "title": "Labios en terópodos",
-            "body": "El esmalte de los dientes de terópodos terrestres carece de las microfisuras por desecación que tienen los cocodrilos acuáticos, lo que respalda la presencia de labios escamosos protectores."
+            "sceneTag": "ESCENA III · EL INVIERNO DE IMPACTO",
+            "title": "Por qué cayó el 75% de las especies",
+            "body": "No fue solo el calor inicial lo que extinguió a los dinosaurios no avianos, pterosaurios, mosasaurios y amonites: fue la oscuridad posterior. Sin luz solar, la fotosíntesis se detuvo, los bosques colapsaron, las temperaturas cayeron drásticamente y cualquier animal grande que necesitara decenas de kilos de alimento fresco diario murió de hambre en cuestión de meses.",
+            "fossilEvidence": "Pico abrupto de esporas de helechos ('fern spike') justo encima de la capa K–Pg, señal de paisajes arrasados recolonizados por pioneras."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué argumento anatómico respalda que terópodos como T. rex tenían labios cubriendo los dientes en reposo?",
+            "prompt": "¿Qué evidencia asombrosa preserva el yacimiento de Tanis (Dakota del Norte) sobre los minutos posteriores al impacto de Chicxulub?",
             "options": [
-              "Su esmalte dental no muestra desgaste por desecación ni la textura rugosa externa propia de cocodrilos sin labios",
-              "Se encontraron bigotes de mamífero junto a los dientes",
-              "Carecían de dientes en la mandíbula superior"
+              "Peces fósiles con esférulas de vidrio de impacto alojadas en sus branquias, sepultados por olas sísmicas minutos después del choque",
+              "Huellas de astronautas humanos",
+              "Esqueletos de mamuts lanudos congelados"
             ],
             "correctAnswer": 0,
-            "explanation": "El estudio comparativo del grosor y preservación del esmalte (2023) indica que los dientes quedaban hidratados tras tejidos labiales escamosos."
+            "explanation": "Los peces de Tanis inhalaron esférulas vítreas eyectadas desde Yucatán antes de quedar enterrados por la onda sísmica."
           },
           {
             "id": "q2",
-            "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Los grandes dinosaurios rugían abriendo la boca exactamente como leones y osos'.",
+            "type": "multiple_choice",
+            "prompt": "¿Cuál fue la causa principal del colapso prolongado de las cadenas tróficas tras el choque del asteroide?",
             "options": [
-              "Mito cinematográfico",
-              "Ciencia actual"
+              "El bloqueo de la luz solar por polvo, hollín y aerosoles de azufre que detuvo la fotosíntesis (invierno de impacto)",
+              "La pérdida total de la gravedad terrestre",
+              "La congelación permanente del núcleo del planeta"
             ],
             "correctAnswer": 0,
-            "explanation": "Los arcosaurios (aves y cocodrilos) carecen de laringe de mamífero; producen sonidos graves de baja frecuencia o vocalizaciones siringeas/laríngeas distintas."
+            "explanation": "La oscuridad y enfriamiento global colapsaron primero las plantas verdes y luego a herbívoros y grandes carnívoros."
           },
           {
             "id": "q3",
             "type": "multiple_choice",
-            "prompt": "¿Qué especie real sirvió de base de tamaño para los 'Velociraptor' gigantes del cine de 1993?",
-            "options": [
-              "Deinonychus antirrhopus (y posteriormente Utahraptor), mucho mayor que Velociraptor",
-              "Compsognathus",
-              "Microraptor"
-            ],
+            "prompt": "¿Qué elemento químico raro en la corteza terrestre pero abundante en asteroides marca el límite K–Pg de hace 66 Ma en todo el planeta?",
+            "options": ["Iridio", "Helio líquido", "Plutonio artificial"],
             "correctAnswer": 0,
-            "explanation": "Michael Crichton adoptó la taxonomía minoritaria de Gregory S. Paul de la época, que incluía a Deinonychus dentro del género Velociraptor."
+            "explanation": "La anomalía global de iridio descubierta por Luis y Walter Alvarez en 1980 fue la pista inicial del asteroide."
           }
         ]
       },
       {
-        "slug": "chicxulub-y-aves-sobrevivientes",
-        "title": "Chicxulub (66 Ma) y los dinosaurios que aún vuelan",
+        "slug": "aves-dinosaurios-que-heredaron-la-tierra",
+        "title": "El secreto de los sobrevivientes: los dinosaurios que aún cantan hoy",
         "order": 3,
         "xpReward": 160,
         "dinosaurs": [
-          { "slug": "triceratops", "targetMastery": 3 },
-          { "slug": "archaeopteryx", "targetMastery": 3 }
+          { "slug": "archaeopteryx", "targetMastery": 3 },
+          { "slug": "gallimimus", "targetMastery": 2 },
+          { "slug": "oviraptor", "targetMastery": 2 }
         ],
         "sections": [
           {
             "id": "s1",
             "type": "editorial",
-            "title": "El día en que terminó la Era Mesozoica",
-            "body": "Hace 66.0 millones de años, un asteroide de ~10–12 km impactó en Chicxulub (Yucatán), excavando un cráter de más de 180 km. La roca vaporizada rica en azufre y hollín de incendios globales sumió al planeta en oscuridad y frío extremos, colapsando la fotosíntesis.",
-            "highlight": "El sitio de Tanis (Dakota del Norte) conserva peces con esférulas de impacto alojadas en sus branquias depositados minutos u horas después de la colisión."
+            "sceneTag": "ESCENA I · 65.5 Ma · EL NUEVO AMANECER",
+            "title": "Quiénes lograron cruzar la noche más larga",
+            "eraContext": "Paleoceno Temprano · Bosques en rebrote de helechos · Bancos de semillas bajo cenizas.",
+            "body": "Cuando los bosques murieron tras Chicxulub, un recurso permaneció oculto y nutritivo en el suelo: millones de semillas resistentes. Mientras los dinosaurios grandes con dientes perecían, un pequeño subgrupo de terópodos manirraptores que habían perdido los dientes y desarrollado un pico córneo —las aves modernas tempranas (Neornithes)— podía partir esas semillas y volar largas distancias buscando refugios.\n\nSu tamaño diminuto requería pocas calorías al día y su capacidad de excavar o anidar en el suelo las protegió del calor inicial. Con todos sus parientes gigantes desaparecidos, estas sobrevivientes se diversificaron explosivamente.",
+            "highlight": "Hoy viven más de 10,000 especies de dinosaurios avianos en cada continente del planeta —casi el doble de especies que los mamíferos.",
+            "fossilEvidence": "Fósiles como Asteriornis maastrichtensis ('Wonderchicken', 66.7 Ma) prueban que las aves modernas ya existían antes del asteroide."
           },
           {
             "id": "s2",
             "type": "myth_vs_science",
+            "sceneTag": "ESCENA II · LA REGLA CLADÍSTICA",
             "title": "Mito vs. Ciencia Actual: ¿Se extinguieron todos los dinosaurios?",
-            "body": "La respuesta cambia por completo la forma de mirar al cielo hoy.",
-            "mythText": "Todos los dinosaurios desaparecieron por completo hace 66 millones de años.",
-            "scienceText": "Los dinosaurios no avianos se extinguieron, pero un linaje de terópodos pequeños con pico y capacidad de comer semillas sobrevivió: hoy existen más de 10,000 especies de dinosaurios avianos (las aves)."
+            "body": "La pregunta más famosa de la paleontología tiene una respuesta precisa en biología evolutiva.",
+            "mythText": "Los dinosaurios se extinguieron por completo hace 66 millones de años y las aves son un grupo aparte sin relación directa.",
+            "scienceText": "Los dinosaurios NO avianos se extinguieron, pero las aves pertenecen literalmente al clado Dinosauria (son terópodos manirraptores vivos). Cada halcón, pingüino, colibrí o gorrión es un dinosaurio actual."
+          },
+          {
+            "id": "s3",
+            "type": "key_fact",
+            "sceneTag": "ESCENA III · HUELLAS EN TU PROPIA CASA",
+            "title": "Rasgos dinosaurianos que ves todos los días",
+            "body": "Mira las patas de un ave cualquiera: escamas en los dedos, postura digitígrada, tres dedos hacia delante, huevos calcificados puestos en nidos (como Oviraptor, cuyo nombre 'ladrón de huevos' fue injusto: murió incubando su propio nido), huesos huecos y sacos aéreos. La Era de los Dinosaurios nunca terminó del todo.",
+            "fossilEvidence": "Múltiples esqueletos de Oviraptor y Citipati hallados sentados en posición de incubación sobre sus propios huevos."
           }
         ],
         "questions": [
           {
             "id": "q1",
             "type": "multiple_choice",
-            "prompt": "¿Qué rasgo clave ayudó a las aves tempranas a sobrevivir al invierno de impacto tras Chicxulub mientras morían otros dinosaurios?",
+            "prompt": "¿Qué combinación de rasgos permitió a las aves tempranas sobrevivir al invierno de impacto tras Chicxulub?",
             "options": [
-              "Tamaño pequeño, vuelo para desplazarse y pico capaz de aprovechar semillas resistentes en el suelo",
-              "Capacidad de hibernar 100 años bajo lava",
-              "Alimentarse exclusivamente de dinosaurios saurópodos"
+              "Tamaño corporal pequeño, vuelo y pico desdentado capaz de aprovechar bancos de semillas en el suelo",
+              "Capacidad de vivir bajo lava fundida",
+              "Tamaño mayor a 30 toneladas para resistir el frío"
             ],
             "correctAnswer": 0,
-            "explanation": "Cuando colapsaron las hojas y cadenas tróficas, los bancos de semillas en el suelo sostuvieron a las aves granívoras pequeñas."
+            "explanation": "Las semillas resistentes sostuvieron a las aves granívoras pequeñas cuando desaparecieron las hojas verdes."
           },
           {
             "id": "q2",
             "type": "myth_or_science",
-            "prompt": "Evalúa esta afirmación: 'Cada colibrí, águila o gorrión actual es evolutivamente un dinosaurio'.",
-            "options": [
-              "Mito popular",
-              "Ciencia actual"
-            ],
+            "prompt": "Evalúa esta afirmación: 'Evolutivamente, las aves modernas forman parte del clado Dinosauria'.",
+            "options": ["Mito popular", "Ciencia actual"],
             "correctAnswer": 1,
-            "explanation": "Es ciencia actual: las aves descienden directamente de dinosaurios terópodos manirraptores y pertenecen al grupo Dinosauria."
+            "explanation": "Es consenso científico absoluto: las aves son dinosaurios terópodos avianos."
           },
           {
             "id": "q3",
             "type": "chronology",
-            "prompt": "Ordena la historia completa de los dinosaurios de inicio a presente:",
+            "prompt": "Ordena toda la historia mesozoica de principio a fin:",
             "options": [
-              "Primeros dinosaurios en Gondwana (~231 Ma)",
-              "Auge de grandes saurópodos en el Jurásico (~154 Ma)",
-              "Impacto de Chicxulub y extinción no aviana (66.0 Ma)",
-              "Radiación de más de 10,000 especies de dinosaurios avianos (Actualidad)"
+              "Gran Mortandad Pérmico-Triásico (251.9 Ma)",
+              "Auge de saurópodos y estegosaurios en el Jurásico (~154 Ma)",
+              "Explosión de angiospermas y titanosaurios en el Cretácico (~125–95 Ma)",
+              "Impacto de Chicxulub (66.0 Ma) y radiación de las aves modernas"
             ],
             "correctAnswer": [
-              "Primeros dinosaurios en Gondwana (~231 Ma)",
-              "Auge de grandes saurópodos en el Jurásico (~154 Ma)",
-              "Impacto de Chicxulub y extinción no aviana (66.0 Ma)",
-              "Radiación de más de 10,000 especies de dinosaurios avianos (Actualidad)"
+              "Gran Mortandad Pérmico-Triásico (251.9 Ma)",
+              "Auge de saurópodos y estegosaurios en el Jurásico (~154 Ma)",
+              "Explosión de angiospermas y titanosaurios en el Cretácico (~125–95 Ma)",
+              "Impacto de Chicxulub (66.0 Ma) y radiación de las aves modernas"
             ],
-            "explanation": "Desde sus orígenes en el Triásico hasta el límite K–Pg y la supervivencia de las aves modernas, el linaje dinosauriano abarca más de 230 millones de años."
+            "explanation": "Este arco de 252 millones de años resume la historia evolutiva completa de los dinosaurios."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "oficio-del-paleontologo-metodos-modernos",
+    "title": "VI. El Oficio del Paleontólogo: Cómo Leemos la Piedra",
+    "subtitle": "Métodos del siglo XXI · Relojes de uranio-plomo, sincrotrones y osteohistología",
+    "description": "¿Cómo sabemos que un fósil tiene exactamente 97 millones de años, cuánto crecía al año o de qué color era? Descubre las herramientas modernas que convirtieron la paleontología en ciencia forense del tiempo profundo.",
+    "difficulty": "Paleontólogo",
+    "estimatedMins": 16,
+    "accentColor": "#2FA889",
+    "order": 6,
+    "lessons": [
+      {
+        "slug": "relojes-atomicos-y-anillos-de-hueso",
+        "title": "Relojes de uranio en la ceniza y anillos de crecimiento en el hueso",
+        "order": 1,
+        "xpReward": 140,
+        "dinosaurs": [
+          { "slug": "tyrannosaurus-rex", "targetMastery": 3 },
+          { "slug": "plateosaurus", "targetMastery": 3 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · EL LABORATORIO DE GEOCRONOLOGÍA",
+            "title": "Cómo sabemos la edad exacta de un estrato",
+            "eraContext": "Cristales microscópicos de circón · Decaimiento radiactivo uranio-plomo (U–Pb).",
+            "body": "¿Cómo podemos afirmar que Ischigualasto tiene 231.4 millones de años y no 200 o 300? No datamos el hueso directamente (el carbono-14 solo sirve hasta ~50,000 años, un suspiro frente al Mesozoico), sino las capas de ceniza volcánica que quedaron atrapadas arriba y abajo del estrato donde yace el fósil.\n\nDentro de esa ceniza hay cristales diminutos de circón que al formarse incorporan átomos de uranio, pero rechazan el plomo. Con el paso de millones de años, ese uranio se desintegra en plomo a un ritmo físico constante e inalterable. Midiendo esa proporción en un espectrómetro de masas leemos un reloj atómico con precisión inferior al 0.1%.",
+            "highlight": "El carbono-14 NO sirve para dinosaurios no avianos; para ellos se usan isótopos de vida media larga como uranio-plomo (U–Pb) o argón-argón.",
+            "fossilEvidence": "Dataciones U–Pb en circones de cenizas intercaladas en Hell Creek, Morrison e Ischigualasto."
+          },
+          {
+            "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · OSTEOHISTOLOGÍA",
+            "title": "Contar los cumpleaños de un dinosaurio en sus huesos",
+            "body": "Al cortar una lámina ultradelgada de un fémur fósil y mirarla bajo luz polarizada, aparece la historia íntima de la vida del animal: igual que los troncos de los árboles, los huesos de dinosaurio forman líneas de crecimiento detenido (LAGs) cada año durante la estación difícil.\n\nContando esos anillos descubrimos que T. rex alcanzaba su tamaño adulto en ~20 años pasando por un estirón adolescente en el que ganaba más de 2 kilos al día, y que rara vez vivía más de 28–30 años. ¡Vivían rápido y morían jóvenes!",
+            "fossilEvidence": "Secciones histológicas de fémures de Tyrannosaurus ('Sue' tenía ~28 años) y Plateosaurus."
+          },
+          {
+            "id": "s3",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA III · MITO DE DATACIÓN",
+            "title": "Mito vs. Ciencia Actual: ¿Se usa Carbono-14 para datar dinosaurios?",
+            "body": "Una confusión muy común sobre cómo calculan los científicos la antigüedad de un fósil.",
+            "mythText": "Los paleontólogos miden el carbono-14 del hueso del T. rex para saber que tiene 66 millones de años.",
+            "scienceText": "Tras unos ~50,000–60,000 años ya no queda carbono-14 medible. Para el Mesozoico se datan minerales volcánicos (circón/sanidina) en las capas de roca que rodean el fósil usando uranio-plomo o potasio-argón."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple_choice",
+            "prompt": "¿Por qué NO se utiliza el método del Carbono-14 para datar fósiles de dinosaurios del Mesozoico?",
+            "options": [
+              "Su vida media es corta (~5,730 años) y tras ~50,000–60,000 años no queda cantidad medible; se usa uranio-plomo en rocas volcánicas",
+              "Porque los dinosaurios no tenían carbono en sus cuerpos",
+              "Porque el carbono-14 solo funciona bajo el mar"
+            ],
+            "correctAnswer": 0,
+            "explanation": "El U–Pb y Ar–Ar en cenizas volcánicas asociadas permiten medir decenas o cientos de millones de años con gran exactitud."
+          },
+          {
+            "id": "q2",
+            "type": "multiple_choice",
+            "prompt": "¿Qué nos permiten calcular las líneas de crecimiento detenido (LAGs) visibles al microscopio en huesos fósiles?",
+            "options": [
+              "La edad aproximada del individuo al morir y su tasa anual de crecimiento",
+              "El número de huevos que pondrían sus descendientes",
+              "La dirección del viento en ese año"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Funcionan de manera análoga a los anillos anuales de un árbol, revelando edad y velocidad de crecimiento."
+          },
+          {
+            "id": "q3",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Tyrannosaurus rex tardaba unos 20 años en alcanzar su talla adulta mediante un rápido estirón adolescente'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 1,
+            "explanation": "Es ciencia actual comprobada por osteohistología en múltiples especímenes de distintas edades."
+          }
+        ]
+      },
+      {
+        "slug": "sincrotron-isotopos-y-tejidos-blandos",
+        "title": "Rayos X de sincrotrón, isótopos y el mapa del comportamiento",
+        "order": 2,
+        "xpReward": 150,
+        "dinosaurs": [
+          { "slug": "sinosauropteryx", "targetMastery": 3 },
+          { "slug": "borealopelta", "targetMastery": 3 },
+          { "slug": "parasaurolophus", "targetMastery": 3 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · VER DENTRO DE LA PIEDRA SIN ROMPERLA",
+            "title": "Tomografías médicas y aceleradores de partículas",
+            "eraContext": "Paleontología digital no destructiva · Imágenes 3D de endocráneos y oídos internos.",
+            "body": "Antiguamente, para ver el interior de un cráneo fósil había que cortarlo con sierra y destruirlo. Hoy introducimos los fósiles en tomógrafos industriales o aceleradores de sincrotrón. Así podemos reconstruir en 3D la forma exacta del cerebro (endocráneo), los canales semicirculares del oído interno —que nos indican la postura habitual de la cabeza y si el animal era ágil o lento— y las cavidades nasales resonantes de hadrosaurios como Parasaurolophus.",
+            "fossilEvidence": "Estudios de oído interno y bulbos olfativos en decenas de especies mediante micro-CT."
+          },
+          {
+            "id": "s2",
+            "type": "editorial",
+            "sceneTag": "ESCENA II · QUÍMICA DE LA DIETA Y LA TEMPERATURA",
+            "title": "Eres lo que comes (y lo que bebes), incluso 100 millones de años después",
+            "body": "El esmalte dental conserva la firma química de los isótopos estables de carbono y oxígeno del agua y el alimento consumidos en vida. Analizando isótopos de oxígeno en dientes de Spinosaurus frente a terópodos terrestres del mismo estrato, se detectó que Spinosaurus pasaba muchísimo más tiempo en el agua.\n\nDel mismo modo, la paleotermometría de isótopos agrupados ('clumped isotopes') en cáscaras de huevo fósiles mide directamente la temperatura corporal de la madre al formar el huevo (~36–40 °C en muchos dinosaurios), confirmando metabolismos activos.",
+            "fossilEvidence": "Análisis isotópicos de esmalte dental en Kem Kem (Amiot et al., 2010) y cáscaras de huevo (Eagle et al., 2015)."
+          },
+          {
+            "id": "s3",
+            "type": "key_fact",
+            "sceneTag": "ESCENA III · EL FIN DE LA CIENCIA ESTÁTICA",
+            "title": "Por qué las reconstrucciones cambian cada década",
+            "body": "Cuando veas que un dinosaurio cambia de aspecto respecto a los libros de tu infancia —como Spinosaurus ganando una cola acuática o Velociraptor cubriéndose de plumas— no es que la ciencia 'no se ponga de acuerdo': es la señal exacta de que el método científico funciona, corrigiéndose con cada nuevo fósil y tecnología.",
+            "highlight": "La mejor reconstrucción siempre es la que refleja la evidencia más reciente y reconoce con honestidad lo que aún está en debate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple_choice",
+            "prompt": "¿Qué información biológica clave revela la tomografía 3D de los canales semicirculares del oído interno de un dinosaurio?",
+            "options": [
+              "Su sentido del equilibrio, agilidad y la postura natural en la que mantenía la cabeza",
+              "El color exacto de sus ojos",
+              "La cantidad de crías que tuvo en toda su vida"
+            ],
+            "correctAnswer": 0,
+            "explanation": "La geometría del oído interno está directamente ligada al equilibrio y la orientación cefálica habitual."
+          },
+          {
+            "id": "q2",
+            "type": "multiple_choice",
+            "prompt": "¿Qué técnica química permitió medir la temperatura corporal aproximada de los dinosaurios a partir de sus cáscaras de huevo?",
+            "options": [
+              "Paleotermometría de isótopos agrupados (clumped isotopes)",
+              "Prueba de flotabilidad en agua salada",
+              "Conteo de escamas en la cola"
+            ],
+            "correctAnswer": 0,
+            "explanation": "La agrupación de isótopos pesados de carbono y oxígeno en el carbonato de la cáscara depende de la temperatura interna al formarse."
+          },
+          {
+            "id": "q3",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Hoy es posible estudiar el cerebro, los senos nasales y el oído interno de un fósil en 3D sin dañarlo ni cortarlo'.",
+            "options": ["Mito popular", "Ciencia actual"],
+            "correctAnswer": 1,
+            "explanation": "Es ciencia actual gracias a la tomografía computarizada industrial y los rayos X de sincrotrón."
+          }
+        ]
+      },
+      {
+        "slug": "auditoria-definitiva-mitos-paleontologicos",
+        "title": "Auditoría final: el archivo completo de mitos vs. evidencia",
+        "order": 3,
+        "xpReward": 160,
+        "dinosaurs": [
+          { "slug": "troodon", "targetMastery": 2 },
+          { "slug": "deinonychus", "targetMastery": 3 },
+          { "slug": "velociraptor", "targetMastery": 3 }
+        ],
+        "sections": [
+          {
+            "id": "s1",
+            "type": "editorial",
+            "sceneTag": "ESCENA I · LA FRONTERA TAXONÓMICA",
+            "title": "Qué ES y qué NO ES un dinosaurio",
+            "eraContext": "Taxonomía estricta · Arcosaurios del Mesozoico · Tierra firme frente a aire y océano.",
+            "body": "Antes de cerrar tu formación como curador jefe, hay una distinción fundamental que casi todo el mundo confunde: NO todo reptil gigante prehistórico era un dinosaurio.\n\nLos pterosaurios voladores (como Pteranodon o Quetzalcoatlus) eran primos cercanos de los dinosaurios dentro de Ornithodira, pero NO eran dinosaurios. Y los reptiles marinos (plesiosaurios, ictiosaurios y mosasaurios) ni siquiera estaban estrechamente emparentados con ellos. Los dinosaurios se definen por su linaje evolutivo y su anatomía terrestre: extremidades erectas insertadas en una cadera perforada (acetábulo abierto).",
+            "highlight": "Ningún dinosaurio no aviano fue puramente marino ni tuvo alas de membrana de piel; en cambio, TODAS las aves sí son dinosaurios.",
+            "fossilEvidence": "Análisis cladísticos de arcosaurios (Nesbitt, 2011) mostrando las sinapomorfías exclusivas de Dinosauria."
+          },
+          {
+            "id": "s2",
+            "type": "myth_vs_science",
+            "sceneTag": "ESCENA II · EL ÚLTIMO MITO",
+            "title": "Mito vs. Ciencia Actual: ¿Eran todos los dinosaurios enormes, lentos y de sangre fría?",
+            "body": "El siglo XIX nos dejó la palabra 'lagarto terrible', pero la biología moderna reveló otra historia.",
+            "mythText": "Los dinosaurios eran reptiles lentos, de sangre fría e inteligencia mínima que vivían arrastrando la cola por el suelo.",
+            "scienceText": "La mayoría eran ágiles, llevaban la cola horizontal en el aire como contrapeso dinámico, tenían metabolismos activos (mesotermia/endotermia), crecían rápido y cuidaban de sus nidos. ¡Y sus descendientes actuales —las aves— están entre los animales más inteligentes del planeta!"
+          },
+          {
+            "id": "s3",
+            "type": "key_fact",
+            "sceneTag": "ESCENA III · TU ARCHIVO EN STRATA",
+            "title": "El Museo DinoDex está en tus manos",
+            "body": "Has recorrido más de 185 millones de años de historia mesozoica: desde la Gran Mortandad y las lluvias del Carniano hasta las llanuras de Hell Creek, el impacto de Chicxulub y el vuelo de las aves modernas. Ahora cuentas con 120 especímenes documentados en el DinoDex para explorar sus yacimientos reales, comparar sus escalas y consultar al Paleontólogo IA sobre cualquier detalle.",
+            "fossilEvidence": "120 fichas taxonómicas verificadas con NHM Dino Directory, Wikipedia Paleontología, Wikimedia Commons y PhyloPic."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple_choice",
+            "prompt": "¿Cuál de estos animales prehistóricos NO pertenece científicamente al grupo de los dinosaurios?",
+            "options": [
+              "Los plesiosaurios marinos y los pterosaurios voladores",
+              "El Velociraptor emplumado",
+              "Un águila real o un gorrión actual"
+            ],
+            "correctAnswer": 0,
+            "explanation": "Ni los reptiles marinos (plesiosaurios, mosasaurios) ni los pterosaurios alados pertenecen al clado Dinosauria."
+          },
+          {
+            "id": "q2",
+            "type": "myth_or_science",
+            "prompt": "Evalúa esta afirmación: 'Los grandes terópodos y saurópodos caminaban arrastrando la cola por el suelo como un trípode lento'.",
+            "options": ["Mito obsoleto", "Ciencia actual"],
+            "correctAnswer": 0,
+            "explanation": "Es un mito obsoleto del siglo XIX/XX: la cola se mantenía elevada y horizontal como contrapeso dinámico."
+          },
+          {
+            "id": "q3",
+            "type": "multiple_choice",
+            "prompt": "¿Qué rasgo esquelético de la cadera distingue a los dinosaurios verdaderos de otros reptiles antiguos?",
+            "options": [
+              "Un acetábulo (cavidad de la cadera) perforado que permite una postura con patas verticales bajo el cuerpo",
+              "Aletas óseas laterales",
+              "Caparazón ventral fusionado"
+            ],
+            "correctAnswer": 0,
+            "explanation": "La articulación perforada de la cadera permitió a los dinosaurios sostener su peso verticalmente con eficiencia."
           }
         ]
       }

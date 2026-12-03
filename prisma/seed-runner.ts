@@ -173,6 +173,17 @@ export async function seedDatabase(prisma: PrismaClient) {
   }
 
   // 5. Rutas de expedición, lecciones y vínculos LessonDinosaur
+  const validPathSlugs = pathsData.map((p) => p.slug);
+  const validLessonSlugs = pathsData.flatMap((p) =>
+    p.lessons.map((l) => l.slug)
+  );
+  await prisma.lesson.deleteMany({
+    where: { slug: { notIn: validLessonSlugs } },
+  });
+  await prisma.learningPath.deleteMany({
+    where: { slug: { notIn: validPathSlugs } },
+  });
+
   for (const pathItem of pathsData) {
     const savedPath = await prisma.learningPath.upsert({
       where: { slug: pathItem.slug },

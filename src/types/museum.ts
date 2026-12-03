@@ -96,6 +96,9 @@ export interface LessonEditorialSection {
   type: "editorial" | "myth_vs_science" | "key_fact";
   title: string;
   body: string;
+  sceneTag?: string;
+  eraContext?: string;
+  fossilEvidence?: string;
   highlight?: string;
   mythText?: string;
   scienceText?: string;

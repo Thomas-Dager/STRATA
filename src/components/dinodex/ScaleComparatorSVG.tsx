@@ -37,7 +37,22 @@ type CreditsSpeciesMap = Record<
 
 const SPECIES_CREDITS = creditsData.species as CreditsSpeciesMap;
 
-function findSilhouettePath(slug: string | undefined, name: string): string {
+const CLADE_PHYLOPIC_FALLBACK: Record<SilhouetteType, string> = {
+  theropod: "/images/silhouettes/tyrannosaurus-rex.svg",
+  sauropod: "/images/silhouettes/diplodocus.svg",
+  ceratopsian: "/images/silhouettes/triceratops.svg",
+  stegosaur: "/images/silhouettes/stegosaurus.svg",
+  ankylosaur: "/images/silhouettes/ankylosaurus.svg",
+  ornithopod: "/images/silhouettes/parasaurolophus.svg",
+  raptor: "/images/silhouettes/velociraptor.svg",
+  spinosaur: "/images/silhouettes/spinosaurus.svg",
+};
+
+function findSilhouettePath(
+  slug: string | undefined,
+  name: string,
+  silhouetteType?: SilhouetteType
+): string {
   if (slug && SPECIES_CREDITS[slug]?.silhouettePath) {
     return SPECIES_CREDITS[slug].silhouettePath!;
   }
@@ -45,7 +60,13 @@ function findSilhouettePath(slug: string | undefined, name: string): string {
   const matched = Object.entries(SPECIES_CREDITS).find(([k]) =>
     k.startsWith(firstWord)
   );
-  return matched?.[1]?.silhouettePath ?? "/images/silhouettes/tyrannosaurus-rex.svg";
+  if (matched?.[1]?.silhouettePath) {
+    return matched[1].silhouettePath;
+  }
+  if (silhouetteType && CLADE_PHYLOPIC_FALLBACK[silhouetteType]) {
+    return CLADE_PHYLOPIC_FALLBACK[silhouetteType];
+  }
+  return "/images/silhouettes/tyrannosaurus-rex.svg";
 }
 
 export function ScaleComparatorSVG({
@@ -54,11 +75,12 @@ export function ScaleComparatorSVG({
   lengthMeters,
   heightMeters,
   weightKg,
+  silhouetteType,
   periodColor,
 }: ScaleComparatorSVGProps) {
   const [reference, setReference] = useState<ReferenceOption>("human");
   const refSpec = REFERENCES[reference];
-  const dinoSvgUrl = findSilhouettePath(slug, name);
+  const dinoSvgUrl = findSilhouettePath(slug, name, silhouetteType);
 
   // World units in meters
   const maxL = Math.max(lengthMeters + refSpec.lengthM + 2.2, 5.2);
