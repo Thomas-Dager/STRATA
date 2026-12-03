@@ -330,6 +330,7 @@ export function SpecimenDetailClient({
         />
 
         <ScaleComparatorSVG
+          slug={dino.slug}
           name={dino.name}
           lengthMeters={dino.lengthMeters}
           heightMeters={dino.heightMeters}

@@ -1,0 +1,219 @@
+{
+  "species": {
+    "herrerasaurus": {
+      "paleoartPath": "/images/paleoart/herrerasaurus.jpg",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg",
+      "silhouettePath": "/images/silhouettes/herrerasaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/02991935-372f-47ee-9236-53b5aa300418/vector.svg"
+    },
+    "coelophysis": {
+      "paleoartPath": "/images/paleoart/coelophysis.png",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelophysis_TD.png",
+      "silhouettePath": "/images/silhouettes/coelophysis.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/4bbb9887-c271-4f75-8246-dd78446e0f05/vector.svg"
+    },
+    "plateosaurus": {
+      "paleoartPath": "/images/paleoart/plateosaurus.jpg",
+      "author": "Anonymous Dinonerd",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_Plateosaurus_trossingensis.jpg",
+      "silhouettePath": "/images/silhouettes/plateosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/bc86babf-9c57-4da5-8771-4e9c04ab08bd/vector.svg"
+    },
+    "eoraptor": {
+      "paleoartPath": "/images/paleoart/eoraptor.jpg",
+      "author": "Rjcastillo",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eoraptor_Lunensis_20250105.jpg",
+      "silhouettePath": "/images/silhouettes/eoraptor.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/de0d7efc-6c63-41ff-8335-20da5a346569/vector.svg"
+    },
+    "allosaurus": {
+      "paleoartPath": "/images/paleoart/allosaurus.jpg",
+      "author": "MakairodonX",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allosaurus_anax_illustration.jpg",
+      "silhouettePath": "/images/silhouettes/allosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/77061207-c2e3-4c0c-bcba-9e78cde9807d/vector.svg"
+    },
+    "stegosaurus": {
+      "paleoartPath": "/images/paleoart/stegosaurus.png",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_TD.png",
+      "silhouettePath": "/images/silhouettes/stegosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/8c4e6e33-bf09-465a-b46d-fdf85fdd7728/vector.svg"
+    },
+    "diplodocus": {
+      "paleoartPath": "/images/paleoart/diplodocus.png",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diplodocus_TD.png",
+      "silhouettePath": "/images/silhouettes/diplodocus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/72f60e5d-9337-4252-a536-8c37f1739541/vector.svg"
+    },
+    "brachiosaurus": {
+      "paleoartPath": "/images/paleoart/brachiosaurus.jpg",
+      "author": "Dmitry Bogdanov",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg",
+      "silhouettePath": "/images/silhouettes/brachiosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/2003b4f6-7b8d-4c98-9797-1aca028dc2ac/vector.svg"
+    },
+    "archaeopteryx": {
+      "paleoartPath": "/images/paleoart/archaeopteryx.jpg",
+      "author": "NobuTamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_NT.jpg",
+      "silhouettePath": "/images/silhouettes/archaeopteryx.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/0df51444-e988-4b71-851e-d48d0b177f9c/vector.svg"
+    },
+    "ceratosaurus": {
+      "paleoartPath": "/images/paleoart/ceratosaurus.png",
+      "author": "Connor Ashbridge",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Ceratosaurus_nasicornis.png",
+      "silhouettePath": "/images/silhouettes/ceratosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/021a9423-2c69-4c4b-b888-de540a11a928/vector.svg"
+    },
+    "kentrosaurus": {
+      "paleoartPath": "/images/paleoart/kentrosaurus.png",
+      "author": "Connor Ashbridge",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_aethiopicus.png",
+      "silhouettePath": "/images/silhouettes/kentrosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/a20bb86f-abef-4062-8c71-00a9241afc82/vector.svg"
+    },
+    "compsognathus": {
+      "paleoartPath": "/images/paleoart/compsognathus.png",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png",
+      "silhouettePath": "/images/silhouettes/compsognathus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/b778f21e-0415-4990-b7be-27dc3ce21405/vector.svg"
+    },
+    "tyrannosaurus-rex": {
+      "paleoartPath": "/images/paleoart/tyrannosaurus-rex.png",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_TD.png",
+      "silhouettePath": "/images/silhouettes/tyrannosaurus-rex.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/832a47bd-0cd4-4b0e-af7b-db9d7ff81867/vector.svg"
+    },
+    "velociraptor": {
+      "paleoartPath": "/images/paleoart/velociraptor.png",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+      "silhouettePath": "/images/silhouettes/velociraptor.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/8d1c194f-3bf7-4114-a32e-5b895167a017/vector.svg"
+    },
+    "spinosaurus": {
+      "paleoartPath": "/images/paleoart/spinosaurus.jpg",
+      "author": "Artwork by Joschua Knüppe. Article by Jamale Ijouiher. Edits by Otodusm .",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spinosaurus_by_Joschua_Kn%C3%BCppe_2020.jpg",
+      "silhouettePath": "/images/silhouettes/spinosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/b8db44e0-1c99-4256-8c35-61e914af848b/vector.svg"
+    },
+    "triceratops": {
+      "paleoartPath": "/images/paleoart/triceratops.png",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triceratops_TD.png",
+      "silhouettePath": "/images/silhouettes/triceratops.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/075de9e2-1b71-49d3-8d22-9eb2a78248e4/vector.svg"
+    },
+    "ankylosaurus": {
+      "paleoartPath": "/images/paleoart/ankylosaurus.png",
+      "author": "TotalDino",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_TD.png",
+      "silhouettePath": "/images/silhouettes/ankylosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/27b3da7c-e651-485a-97cd-b3bf8eebcd26/vector.svg"
+    },
+    "sinosauropteryx": {
+      "paleoartPath": "/images/paleoart/sinosauropteryx.jpg",
+      "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_NT.jpg",
+      "silhouettePath": "/images/silhouettes/sinosauropteryx.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/d3ae8c0d-107d-45de-992e-177c551e079d/vector.svg"
+    },
+    "borealopelta": {
+      "paleoartPath": "/images/paleoart/borealopelta.png",
+      "author": "Connor Ashbridge",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borealopelta_markmitchelli.png",
+      "silhouettePath": "/images/silhouettes/borealopelta.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/80592c68-b4ff-4909-b1b4-a9831303232b/vector.svg"
+    },
+    "patagotitan": {
+      "paleoartPath": "/images/paleoart/patagotitan.png",
+      "author": "UnexpectedDinoLesson",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patagotitan_TD.png",
+      "silhouettePath": "/images/silhouettes/patagotitan.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/72f60e5d-9337-4252-a536-8c37f1739541/vector.svg"
+    },
+    "therizinosaurus": {
+      "paleoartPath": "/images/paleoart/therizinosaurus.jpg",
+      "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_NT.jpg",
+      "silhouettePath": "/images/silhouettes/therizinosaurus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/2f4b561d-d659-4195-8933-d4ba0203c61c/vector.svg"
+    },
+    "parasaurolophus": {
+      "paleoartPath": "/images/paleoart/parasaurolophus.png",
+      "author": "Connor Ashbridge",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Parasaurolophus_walkeri.png",
+      "silhouettePath": "/images/silhouettes/parasaurolophus.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/ef954cac-604a-4e1f-9b8d-bd92bf3cc3f6/vector.svg"
+    },
+    "microraptor": {
+      "paleoartPath": "/images/paleoart/microraptor.png",
+      "author": "Fred Wierum",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microraptor_Restoration.png",
+      "silhouettePath": "/images/silhouettes/microraptor.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/90bf7ae5-8653-4dbf-ae36-8854ac711dab/vector.svg"
+    },
+    "jakapil": {
+      "paleoartPath": "/images/paleoart/jakapil.png",
+      "author": "TotalDino",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jakapil_TD.png",
+      "silhouettePath": "/images/silhouettes/jakapil.svg",
+      "phylopicUrl": "https://images.phylopic.org/images/9c95e2d1-bac4-4b61-a87f-22a34250acf1/vector.svg"
+    }
+  },
+  "maps": {
+    "triasico": {
+      "mapPath": "/images/maps/triasico.png",
+      "label": "Triásico Superior (~220 Ma · Noriense)",
+      "author": "Scotese, Christopher R.; Vérard, Christian; Burgener, Landon; Elling, Reece P.; Kocsis, Ádám T.",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_220_Ma_(Norian_Age).png"
+    },
+    "jurasico": {
+      "mapPath": "/images/maps/jurasico.png",
+      "label": "Jurásico Medio (~170 Ma · Bajociense)",
+      "author": "Scotese, Christopher R.; Vérard, Christian; Burgener, Landon; Elling, Reece P.; Kocsis, Ádám T.",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_170_Ma_(Bajocian_Age).png"
+    },
+    "cretacico": {
+      "mapPath": "/images/maps/cretacico.png",
+      "label": "Cretácico (~105 Ma · Albiense)",
+      "author": "Scotese, Christopher R.; Vérard, Christian; Burgener, Landon; Elling, Reece P.; Kocsis, Ádám T.",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_105_Ma_(Albian_Age).png"
+    }
+  }
+}

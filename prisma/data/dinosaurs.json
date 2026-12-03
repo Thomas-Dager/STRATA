@@ -28,7 +28,7 @@
       "Contaba con una articulación intramandibular deslizante en la quijada inferior, algo común en lagartos pero rarísimo en dinosaurios.",
       "Pese a su tamaño de 4.5 metros, era superado por Saurosuchus, un pariente terrestre de los cocodrilos de hasta 7 metros en el mismo ecosistema."
     ],
-    "paleoartPath": "/images/paleoart/herrerasaurus.webp",
+    "paleoartPath": "/images/paleoart/herrerasaurus.jpg",
     "silhouetteType": "theropod",
     "wikimediaQuery": "Herrerasaurus skeleton fossil museum"
   },
@@ -41,7 +41,7 @@
     "epochLabel": "Triásico Superior (215–203 Ma)",
     "clade": "Theropoda (Coelophysoidea)",
     "diet": "Carnívoro",
-    "lengthMeters": 3.0,
+    "lengthMeters": 3,
     "heightMeters": 0.9,
     "weightKg": 20,
     "regionName": "Estados Unidos (Nuevo México)",
@@ -61,7 +61,7 @@
       "Más de mil esqueletos articulados fueron hallados en un solo lecho de huesos en Ghost Ranch, Nuevo México.",
       "Fue uno de los primeros fósiles de dinosaurio en viajar al espacio a bordo del transbordador Endeavour en 1998."
     ],
-    "paleoartPath": "/images/paleoart/coelophysis.webp",
+    "paleoartPath": "/images/paleoart/coelophysis.png",
     "silhouetteType": "theropod",
     "wikimediaQuery": "Coelophysis skeleton fossil"
   },
@@ -74,7 +74,7 @@
     "epochLabel": "Triásico Superior (214–204 Ma)",
     "clade": "Sauropodomorpha",
     "diet": "Herbívoro",
-    "lengthMeters": 8.0,
+    "lengthMeters": 8,
     "heightMeters": 2.6,
     "weightKg": 3500,
     "regionName": "Europa Central (Alemania y Suiza)",
@@ -94,7 +94,7 @@
       "Su tamaño adulto final dependía fuertemente de las condiciones ambientales, un rasgo más cercano a reptiles modernos que a mamíferos.",
       "En Frick (Suiza) y Trossingen (Alemania) se han excavado verdaderos cementerios fósiles atrapados en lodo arcilloso."
     ],
-    "paleoartPath": "/images/paleoart/plateosaurus.webp",
+    "paleoartPath": "/images/paleoart/plateosaurus.jpg",
     "silhouetteType": "ornithopod",
     "wikimediaQuery": "Plateosaurus skeleton museum"
   },
@@ -127,7 +127,7 @@
       "Sus manos conservaban cinco dedos, dos de ellos reducidos, mostrando la transición temprana de la mano dinosauriana.",
       "Sus dientes heterodontos demuestran que la dieta de los primeros sauropodomorfos incluyó carne antes de especializarse en plantas."
     ],
-    "paleoartPath": "/images/paleoart/eoraptor.webp",
+    "paleoartPath": "/images/paleoart/eoraptor.jpg",
     "silhouetteType": "raptor",
     "wikimediaQuery": "Eoraptor skeleton fossil"
   },
@@ -141,7 +141,7 @@
     "clade": "Theropoda (Allosauroidea)",
     "diet": "Carnívoro",
     "lengthMeters": 9.5,
-    "heightMeters": 3.0,
+    "heightMeters": 3,
     "weightKg": 2100,
     "regionName": "Oeste de Norteamérica y Portugal",
     "latitude": 40.44,
@@ -160,7 +160,7 @@
       "El término 'fragilis' no significa que fuera débil, sino que sus vértebras estaban profundamente ahuecadas para ahorrar peso.",
       "También habitó Portugal (Allosaurus europaeus), confirmando la cercanía entre Norteamérica y Europa en el Jurásico."
     ],
-    "paleoartPath": "/images/paleoart/allosaurus.webp",
+    "paleoartPath": "/images/paleoart/allosaurus.jpg",
     "silhouetteType": "theropod",
     "wikimediaQuery": "Allosaurus fragilis skeleton museum"
   },
@@ -174,7 +174,7 @@
     "clade": "Thyreophora (Stegosauria)",
     "diet": "Herbívoro",
     "lengthMeters": 8.5,
-    "heightMeters": 4.0,
+    "heightMeters": 4,
     "weightKg": 5000,
     "regionName": "Estados Unidos (Colorado, Wyoming, Utah)",
     "latitude": 38.89,
@@ -193,7 +193,7 @@
       "Se han hallado vértebras de Allosaurus perforadas exactamente al diámetro de las púas caudales de Stegosaurus.",
       "El nombre informal 'thagomizer' para las púas de su cola nació en una viñeta de cómic de Gary Larson en 1982 y hoy lo usan los paleontólogos."
     ],
-    "paleoartPath": "/images/paleoart/stegosaurus.webp",
+    "paleoartPath": "/images/paleoart/stegosaurus.png",
     "silhouetteType": "stegosaur",
     "wikimediaQuery": "Stegosaurus stenops skeleton museum"
   },
@@ -206,7 +206,7 @@
     "epochLabel": "Jurásico Superior (154–152 Ma)",
     "clade": "Sauropoda (Diplodocoidea)",
     "diet": "Herbívoro",
-    "lengthMeters": 26.0,
+    "lengthMeters": 26,
     "heightMeters": 4.5,
     "weightKg": 15000,
     "regionName": "Estados Unidos (Wyoming, Montana)",
@@ -226,7 +226,7 @@
       "Reemplazaba sus dientes desgastados cada 35 días aproximadamente.",
       "Impresiones de piel fosilizada revelan crestas de espinas triangulares queratinosas recorriendo su espalda y cola."
     ],
-    "paleoartPath": "/images/paleoart/diplodocus.webp",
+    "paleoartPath": "/images/paleoart/diplodocus.png",
     "silhouetteType": "sauropod",
     "wikimediaQuery": "Diplodocus carnegii skeleton"
   },
@@ -239,7 +239,7 @@
     "epochLabel": "Jurásico Superior (154–150 Ma)",
     "clade": "Sauropoda (Macronaria)",
     "diet": "Herbívoro",
-    "lengthMeters": 22.0,
+    "lengthMeters": 22,
     "heightMeters": 12.5,
     "weightKg": 40000,
     "regionName": "Estados Unidos (Colorado, Utah)",
@@ -259,7 +259,7 @@
       "Un corazón de cientos de kilos y válvulas arteriales especializadas mantenían la presión sanguínea hasta su cerebro a 12 metros de altura.",
       "Coexistió en Morrison con Diplodocus, Camarasaurus y Apatosaurus gracias a la partición de nichos alimenticios por altura."
     ],
-    "paleoartPath": "/images/paleoart/brachiosaurus.webp",
+    "paleoartPath": "/images/paleoart/brachiosaurus.jpg",
     "silhouetteType": "sauropod",
     "wikimediaQuery": "Brachiosaurus Giraffatitan skeleton museum"
   },
@@ -277,7 +277,7 @@
     "weightKg": 0.9,
     "regionName": "Alemania (Baviera)",
     "latitude": 48.89,
-    "longitude": 11.0,
+    "longitude": 11,
     "formation": "Caliza de Solnhofen",
     "discoveryYear": 1861,
     "isRecentDiscovery": false,
@@ -292,7 +292,7 @@
       "Solo se conocen 13 especímenes esqueléticos y una pluma aislada en todo el mundo.",
       "Conservaba la característica 'garra asesina' hiperextensible en el segundo dedo del pie, igual que Velociraptor."
     ],
-    "paleoartPath": "/images/paleoart/archaeopteryx.webp",
+    "paleoartPath": "/images/paleoart/archaeopteryx.jpg",
     "silhouetteType": "raptor",
     "wikimediaQuery": "Archaeopteryx lithographica Berlin specimen fossil"
   },
@@ -325,7 +325,7 @@
       "Fue uno de los pocos terópodos no acorazados que desarrolló pequeños osteodermos óseos a lo largo de la línea media de la espalda.",
       "Sus manos conservaban cuatro dedos funcionales, un rasgo más primitivo que los tres dedos de Allosaurus o los dos de T. rex."
     ],
-    "paleoartPath": "/images/paleoart/ceratosaurus.webp",
+    "paleoartPath": "/images/paleoart/ceratosaurus.png",
     "silhouetteType": "theropod",
     "wikimediaQuery": "Ceratosaurus nasicornis skeleton"
   },
@@ -358,7 +358,7 @@
       "Podía erguirse brevemente sobre sus patas traseras apoyándose en la cola para alcanzar ramas más altas.",
       "Compartía la costa tropical de Tendaguru con el saurópodo gigante Giraffatitan."
     ],
-    "paleoartPath": "/images/paleoart/kentrosaurus.webp",
+    "paleoartPath": "/images/paleoart/kentrosaurus.png",
     "silhouetteType": "stegosaur",
     "wikimediaQuery": "Kentrosaurus aethiopicus skeleton Berlin"
   },
@@ -373,7 +373,7 @@
     "diet": "Carnívoro",
     "lengthMeters": 1.2,
     "heightMeters": 0.35,
-    "weightKg": 3.0,
+    "weightKg": 3,
     "regionName": "Alemania y Francia",
     "latitude": 48.95,
     "longitude": 11.12,
@@ -391,7 +391,7 @@
       "El espécimen francés demostró que sus manos solo tenían dos dedos funcionales portadores de garras, no tres.",
       "Thomas Henry Huxley lo comparó con Archaeopteryx en 1868 para proponer por primera vez el parentesco entre dinosaurios y aves."
     ],
-    "paleoartPath": "/images/paleoart/compsognathus.webp",
+    "paleoartPath": "/images/paleoart/compsognathus.png",
     "silhouetteType": "raptor",
     "wikimediaQuery": "Compsognathus longipes fossil"
   },
@@ -424,7 +424,7 @@
       "Estudios de 2021 estiman que vivieron alrededor de 2,500 millones de T. rex a lo largo de ~2.5 millones de años.",
       "Un fémur de T. rex (MOR 1125) conservó tejido medular óseo femenino utilizado para producir cáscaras de huevo."
     ],
-    "paleoartPath": "/images/paleoart/tyrannosaurus-rex.webp",
+    "paleoartPath": "/images/paleoart/tyrannosaurus-rex.png",
     "silhouetteType": "theropod",
     "wikimediaQuery": "Tyrannosaurus rex Sue skeleton museum"
   },
@@ -437,7 +437,7 @@
     "epochLabel": "Cretácico Superior (75–71 Ma)",
     "clade": "Theropoda (Dromaeosauridae)",
     "diet": "Carnívoro",
-    "lengthMeters": 2.0,
+    "lengthMeters": 2,
     "heightMeters": 0.55,
     "weightKg": 18,
     "regionName": "Mongolia y China (Desierto de Gobi)",
@@ -457,7 +457,7 @@
       "Las alas emplumadas le ayudaban a mantener el equilibrio sobre una presa que forcejeaba mientras la picoteaba.",
       "Su hocico era largo, estrecho y ligeramente curvado hacia arriba, muy distinto al hocico corto de las películas."
     ],
-    "paleoartPath": "/images/paleoart/velociraptor.webp",
+    "paleoartPath": "/images/paleoart/velociraptor.png",
     "silhouetteType": "raptor",
     "wikimediaQuery": "Velociraptor mongoliensis skeleton fossil"
   },
@@ -490,7 +490,7 @@
       "Es un caso paradigmático de debate científico abierto entre las hipótesis de 'nadador sumergido' y 'vadeador de orillas'.",
       "Su vela dorsal medía cerca de 1.8 metros de altura y probablemente servía como señal visual imponente."
     ],
-    "paleoartPath": "/images/paleoart/spinosaurus.webp",
+    "paleoartPath": "/images/paleoart/spinosaurus.jpg",
     "silhouetteType": "spinosaur",
     "wikimediaQuery": "Spinosaurus aegyptiacus skeleton reconstruction"
   },
@@ -503,8 +503,8 @@
     "epochLabel": "Cretácico Superior (68–66 Ma)",
     "clade": "Ceratopsia (Ceratopsidae)",
     "diet": "Herbívoro",
-    "lengthMeters": 9.0,
-    "heightMeters": 3.0,
+    "lengthMeters": 9,
+    "heightMeters": 3,
     "weightKg": 9000,
     "regionName": "Norteamérica (Montana, Wyoming, Dakota del Sur)",
     "latitude": 47.6,
@@ -523,7 +523,7 @@
       "Es uno de los últimos dinosaurios no avianos registrados justo debajo de la capa de iridio del asteroide de hace 66 Ma.",
       "Sus impresiones de piel muestran grandes escamas poligonales con estructuras cónicas centrales parecidas a cerdas gruesas."
     ],
-    "paleoartPath": "/images/paleoart/triceratops.webp",
+    "paleoartPath": "/images/paleoart/triceratops.png",
     "silhouetteType": "ceratopsian",
     "wikimediaQuery": "Triceratops horridus skeleton museum"
   },
@@ -556,9 +556,9 @@
       "En 2023 se describió una laringe fosilizada de un pariente (Pinacosaurus) sugiriendo que los anquilosaurios producían vocalizaciones complejas parecidas a aves.",
       "Pese a ser tan famoso, nunca se ha encontrado un esqueleto 100% completo de Ankylosaurus magniventris."
     ],
-    "paleoartPath": "/images/paleoart/ankylosaurus.webp",
+    "paleoartPath": "/images/paleoart/ankylosaurus.png",
     "silhouetteType": "ankylosaur",
-    "wikimediaQuery": "Ankylosaurus skeleton skull museum"
+    "wikimediaQuery": "Ankylosaurus skull"
   },
   {
     "slug": "sinosauropteryx",
@@ -589,7 +589,7 @@
       "Un espécimen fósil conservó dos huevos sin poner dentro de su cuerpo, revelando que ponían huevos por pares.",
       "Su antifaz oscuro reducía el deslumbramiento solar y ayudaba al camuflaje en ambientes abiertos."
     ],
-    "paleoartPath": "/images/paleoart/sinosauropteryx.webp",
+    "paleoartPath": "/images/paleoart/sinosauropteryx.jpg",
     "silhouetteType": "raptor",
     "wikimediaQuery": "Sinosauropteryx prima fossil"
   },
@@ -606,7 +606,7 @@
     "heightMeters": 1.6,
     "weightKg": 1300,
     "regionName": "Canadá (Alberta)",
-    "latitude": 57.0,
+    "latitude": 57,
     "longitude": -111.5,
     "formation": "Areniscas de Clearwater (Fort McMurray)",
     "discoveryYear": 2011,
@@ -622,7 +622,7 @@
       "En su estómago se halló un 85% de hojas de helechos leptosporangiados junto con carbón vegetal de un incendio forestal reciente.",
       "Es posible observar las fundas de queratina intactas sobre los osteodermos óseos, mostrando que las espinas reales eran 25% más largas que el hueso."
     ],
-    "paleoartPath": "/images/paleoart/borealopelta.webp",
+    "paleoartPath": "/images/paleoart/borealopelta.png",
     "silhouetteType": "ankylosaur",
     "wikimediaQuery": "Borealopelta markmitchelli fossil Royal Tyrrell"
   },
@@ -635,8 +635,8 @@
     "epochLabel": "Cretácico Superior (101 Ma)",
     "clade": "Sauropoda (Titanosauria)",
     "diet": "Herbívoro",
-    "lengthMeters": 37.0,
-    "heightMeters": 8.0,
+    "lengthMeters": 37,
+    "heightMeters": 8,
     "weightKg": 62000,
     "regionName": "Argentina (Chubut, Patagonia)",
     "latitude": -43.51,
@@ -655,9 +655,9 @@
       "Un peón rural, Aurelio Hernández, avistó la punta del fémur gigante aflorando en la estancia La Flecha en Chubut.",
       "Su esqueleto completo montado en museos supera los 35 metros y obliga a adaptar salas enteras para exhibirlo."
     ],
-    "paleoartPath": "/images/paleoart/patagotitan.webp",
+    "paleoartPath": "/images/paleoart/patagotitan.png",
     "silhouetteType": "sauropod",
-    "wikimediaQuery": "Patagotitan mayorum skeleton museum"
+    "wikimediaQuery": "Patagotitan"
   },
   {
     "slug": "therizinosaurus",
@@ -668,7 +668,7 @@
     "epochLabel": "Cretácico Superior (70 Ma)",
     "clade": "Theropoda (Therizinosauria)",
     "diet": "Herbívoro",
-    "lengthMeters": 10.0,
+    "lengthMeters": 10,
     "heightMeters": 4.8,
     "weightKg": 5000,
     "regionName": "Mongolia (Desierto de Gobi)",
@@ -688,9 +688,9 @@
       "Sus brazos medían unos 2.5 metros de largo sin contar la extensión de las garras.",
       "Coexistió en la Formación Nemegt con el gran tiranosáurido asiático Tarbosaurus bataar."
     ],
-    "paleoartPath": "/images/paleoart/therizinosaurus.webp",
+    "paleoartPath": "/images/paleoart/therizinosaurus.jpg",
     "silhouetteType": "theropod",
-    "wikimediaQuery": "Therizinosaurus claws skeleton museum"
+    "wikimediaQuery": "Therizinosaurus"
   },
   {
     "slug": "parasaurolophus",
@@ -721,7 +721,7 @@
       "Su nombre de género significa 'cercano a Saurolophus', otro hadrosaurio con cresta mucho más corta.",
       "Las crías nacían prácticamente sin cresta; esta crecía de manera espectacular al acercarse la madurez."
     ],
-    "paleoartPath": "/images/paleoart/parasaurolophus.webp",
+    "paleoartPath": "/images/paleoart/parasaurolophus.png",
     "silhouetteType": "ornithopod",
     "wikimediaQuery": "Parasaurolophus skeleton museum"
   },
@@ -736,7 +736,7 @@
     "diet": "Carnívoro",
     "lengthMeters": 0.9,
     "heightMeters": 0.3,
-    "weightKg": 1.0,
+    "weightKg": 1,
     "regionName": "China (Liaoning)",
     "latitude": 41.3,
     "longitude": 120.4,
@@ -754,7 +754,7 @@
       "Fue el primer dinosaurio no aviano en el que se comprobó iridiscencia metálica en el plumaje.",
       "Su peso cercano a 1 kilogramo facilitaba el planeo entre copas de coníferas en el Cretácico Inferior."
     ],
-    "paleoartPath": "/images/paleoart/microraptor.webp",
+    "paleoartPath": "/images/paleoart/microraptor.png",
     "silhouetteType": "raptor",
     "wikimediaQuery": "Microraptor gui fossil"
   },
@@ -769,7 +769,7 @@
     "diet": "Herbívoro",
     "lengthMeters": 1.5,
     "heightMeters": 0.5,
-    "weightKg": 6.0,
+    "weightKg": 6,
     "regionName": "Argentina (Río Negro, Patagonia)",
     "latitude": -39.32,
     "longitude": -68.96,
@@ -787,8 +787,8 @@
       "Pesaba aproximadamente lo mismo que un gato doméstico grande (~4.5 a 7 kg) pese a estar acorazado.",
       "Su mandíbula inferior presentaba una cresta predentaria muy profunda inusual en otros tireóforos."
     ],
-    "paleoartPath": "/images/paleoart/jakapil.webp",
+    "paleoartPath": "/images/paleoart/jakapil.png",
     "silhouetteType": "ornithopod",
-    "wikimediaQuery": "Jakapil kaniukura fossil skeleton"
+    "wikimediaQuery": "Jakapil"
   }
 ]
