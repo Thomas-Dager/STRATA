@@ -11,7 +11,7 @@ import {
   UserCheck,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { useMuseumUI } from "@/components/layout/MuseumUIContext";
+import { AUTOSAVE_KEY, useMuseumUI } from "@/components/layout/MuseumUIContext";
 
 export function BackupModal() {
   const { profile, backupOpen, closeBackupModal, refreshProfile } = useMuseumUI();
@@ -42,7 +42,7 @@ export function BackupModal() {
         const d = (await res.json()) as { error?: string };
         throw new Error(d.error || "No se pudo guardar el nombre");
       }
-      await refreshProfile();
+      await refreshProfile({ forceOverwriteAutosave: true });
       router.refresh();
       setStatusMsg({ type: "ok", text: "Nombre del curador actualizado." });
     } catch (err) {
@@ -72,7 +72,7 @@ export function BackupModal() {
         const err = (await res.json()) as { error?: string };
         throw new Error(err.error || "Archivo de respaldo inválido");
       }
-      await refreshProfile();
+      await refreshProfile({ forceOverwriteAutosave: true });
       router.refresh();
       setStatusMsg({
         type: "ok",
@@ -98,7 +98,10 @@ export function BackupModal() {
     try {
       const res = await fetch("/api/profile/backup", { method: "DELETE" });
       if (!res.ok) throw new Error("Error reiniciando progreso");
-      await refreshProfile();
+      if (typeof window !== "undefined") {
+        window.localStorage.removeItem(AUTOSAVE_KEY);
+      }
+      await refreshProfile({ forceOverwriteAutosave: true });
       router.refresh();
       setConfirmReset(false);
       setStatusMsg({

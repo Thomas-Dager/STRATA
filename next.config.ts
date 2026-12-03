@@ -13,6 +13,13 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  outputFileTracingIncludes: {
+    "/*": [
+      "./prisma/template.db",
+      "./prisma/migrations/**/*",
+      "./node_modules/.prisma/client/**/*",
+    ],
+  },
 };
 
 export default nextConfig;
