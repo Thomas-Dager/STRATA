@@ -7,7 +7,7 @@ async function main() {
   console.log("🦴 Iniciando seed científico de STRATA...");
   const counts = await seedDatabase(prisma);
   console.log(
-    `✅ Seed completado: ${counts.periodCount} periodos, ${counts.eventCount} eventos, ${counts.dinoCount} dinosaurios, ${counts.pathCount} rutas, ${counts.lessonCount} lecciones.`
+    `✅ Seed completado: ${counts.periodCount} periodos, ${counts.eventCount} eventos, ${counts.dinoCount} dinosaurios (${counts.linkedDinoCount} vinculados a rutas), ${counts.pathCount} rutas, ${counts.lessonCount} lecciones.`
   );
 }
 

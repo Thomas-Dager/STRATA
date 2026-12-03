@@ -22,6 +22,7 @@ export function DinodexGalleryClient({
   const [species, setSpecies] = useState<DinosaurSummaryDTO[]>(initialSpecies);
   const [search, setSearch] = useState("");
   const [period, setPeriod] = useState(initialPeriod);
+  const [clade, setClade] = useState("all");
   const [diet, setDiet] = useState("all");
   const [mastery, setMastery] = useState("all");
   const [onlyRecent, setOnlyRecent] = useState(initialRecent);
@@ -30,8 +31,11 @@ export function DinodexGalleryClient({
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return species.filter((d) => {
+    const list = species.filter((d) => {
       if (period !== "all" && d.periodSlug !== period) return false;
+      if (clade !== "all" && !d.clade.toLowerCase().includes(clade.toLowerCase())) {
+        return false;
+      }
       if (diet !== "all" && !d.diet.toLowerCase().includes(diet.toLowerCase())) {
         return false;
       }
@@ -44,7 +48,12 @@ export function DinodexGalleryClient({
       }
       return true;
     });
-  }, [species, search, period, diet, mastery, onlyRecent, onlyFavorites]);
+
+    return [...list].sort((a, b) => {
+      if (b.masteryLevel !== a.masteryLevel) return b.masteryLevel - a.masteryLevel;
+      return a.name.localeCompare(b.name);
+    });
+  }, [species, search, period, clade, diet, mastery, onlyRecent, onlyFavorites]);
 
   const discoveredCount = species.filter((s) => s.masteryLevel >= 1).length;
 
@@ -85,6 +94,7 @@ export function DinodexGalleryClient({
   function clearFilters() {
     setSearch("");
     setPeriod("all");
+    setClade("all");
     setDiet("all");
     setMastery("all");
     setOnlyRecent(false);
@@ -117,13 +127,13 @@ export function DinodexGalleryClient({
       {/* Filters Bar */}
       <div className="museum-card p-4 space-y-3">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
-          <div className="md:col-span-4 relative">
+          <div className="md:col-span-3 relative">
             <Search className="w-4 h-4 text-[#9AA4B2] absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Buscar especie, clado o formación..."
+              placeholder="Buscar especie, clado o país..."
               aria-label="Buscar especies en el DinoDex"
               className="w-full pl-10 pr-3.5 py-2 rounded-xl bg-[#0B0D10] border border-[#252D3A] focus:border-[#D99B38] focus:outline-none text-sm text-[#F3EFE6]"
             />
@@ -145,6 +155,23 @@ export function DinodexGalleryClient({
 
           <div className="md:col-span-2">
             <select
+              value={clade}
+              onChange={(e) => setClade(e.target.value)}
+              aria-label="Filtrar por clado"
+              className="w-full px-3 py-2 rounded-xl bg-[#0B0D10] border border-[#252D3A] text-sm text-[#F3EFE6] focus:border-[#D99B38] focus:outline-none"
+            >
+              <option value="all">Todos los clados</option>
+              <option value="Theropoda">Theropoda</option>
+              <option value="Sauropod">Sauropoda</option>
+              <option value="Ceratopsia">Ceratopsia</option>
+              <option value="Ornithopoda">Ornithopoda</option>
+              <option value="Thyreophora">Thyreophora</option>
+              <option value="Paraves">Paraves / Raptores</option>
+            </select>
+          </div>
+
+          <div className="md:col-span-2">
+            <select
               value={diet}
               onChange={(e) => setDiet(e.target.value)}
               aria-label="Filtrar por dieta"
@@ -158,18 +185,18 @@ export function DinodexGalleryClient({
             </select>
           </div>
 
-          <div className="md:col-span-2">
+          <div className="md:col-span-1">
             <select
               value={mastery}
               onChange={(e) => setMastery(e.target.value)}
               aria-label="Filtrar por nivel de dominio"
-              className="w-full px-3 py-2 rounded-xl bg-[#0B0D10] border border-[#252D3A] text-sm text-[#F3EFE6] focus:border-[#D99B38] focus:outline-none"
+              className="w-full px-2.5 py-2 rounded-xl bg-[#0B0D10] border border-[#252D3A] text-sm text-[#F3EFE6] focus:border-[#D99B38] focus:outline-none"
             >
-              <option value="all">Todo dominio</option>
+              <option value="all">Nivel</option>
               <option value="0">0 · Sin excavar</option>
-              <option value="1">1 · Fósil parcial</option>
+              <option value="1">1 · Fósil</option>
               <option value="2">2 · Esqueleto</option>
-              <option value="3">3 · Reconstrucción</option>
+              <option value="3">3 · Completo</option>
             </select>
           </div>
 

@@ -74,7 +74,7 @@ export default async function PathsPage() {
                 </p>
 
                 <div className="flex flex-wrap gap-1.5 pt-1">
-                  {allSpecies.map((sp) => (
+                  {allSpecies.slice(0, 6).map((sp) => (
                     <span
                       key={sp.slug}
                       className="text-[11px] font-serif-editorial italic px-2 py-0.5 rounded-md bg-[#0E1218] border border-[#252D3A] text-[#9AA4B2]"
@@ -82,6 +82,11 @@ export default async function PathsPage() {
                       {sp.name}
                     </span>
                   ))}
+                  {allSpecies.length > 6 && (
+                    <span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-[#0E1218] border border-[#D99B38]/35 text-[#D99B38]">
+                      +{allSpecies.length - 6} especies más
+                    </span>
+                  )}
                 </div>
               </div>
 

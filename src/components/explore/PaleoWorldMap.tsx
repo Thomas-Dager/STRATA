@@ -6,7 +6,15 @@ import { geoGraticule10, geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import worldAtlas from "world-atlas/countries-110m.json";
-import { Compass, Globe, MapPin, ArrowRight, X, ExternalLink } from "lucide-react";
+import {
+  Compass,
+  Globe,
+  MapPin,
+  ArrowRight,
+  X,
+  ExternalLink,
+  Search,
+} from "lucide-react";
 import { MASTERY_LABELS } from "@/lib/gamification";
 import type { MasteryLevel, SilhouetteType } from "@/types/museum";
 
@@ -25,6 +33,15 @@ export interface FossilSiteDTO {
   clade: string;
   silhouetteType: SilhouetteType;
   masteryLevel: MasteryLevel;
+}
+
+interface SiteCluster {
+  id: string;
+  x: number;
+  y: number;
+  regionLabel: string;
+  periodColor: string;
+  sites: FossilSiteDTO[];
 }
 
 interface PaleoWorldMapProps {
@@ -81,15 +98,15 @@ export function PaleoWorldMap({
 }: PaleoWorldMapProps) {
   const [mode, setMode] = useState<"sites" | "drift">("sites");
   const [filterByActivePeriod, setFilterByActivePeriod] = useState(true);
-  const [selectedSite, setSelectedSite] = useState<FossilSiteDTO | null>(null);
-  const [hoveredSlug, setHoveredSlug] = useState<string | null>(null);
+  const [selectedClusterId, setSelectedClusterId] = useState<string | null>(null);
+  const [clusterSearch, setClusterSearch] = useState("");
+  const [hoveredClusterId, setHoveredClusterId] = useState<string | null>(null);
 
   const visibleSites = useMemo(() => {
     if (!filterByActivePeriod) return fossilSites;
     return fossilSites.filter((s) => s.periodSlug === activePeriodSlug);
   }, [fossilSites, filterByActivePeriod, activePeriodSlug]);
 
-  // Real Natural Earth vector cartography via d3-geo + world-atlas
   const cartography = useMemo(() => {
     const topology = worldAtlas as unknown as Topology<{
       countries: GeometryCollection;
@@ -117,29 +134,57 @@ export function PaleoWorldMap({
     return { projection, graticulePath, spherePath, countryPaths };
   }, []);
 
-  const plottedSites = useMemo(() => {
-    const seen = new Map<string, number>();
-    return visibleSites
-      .map((site) => {
-        const projected = cartography.projection([site.longitude, site.latitude]);
-        if (!projected) return null;
-        const [bx, by] = projected;
-        const bucket = `${Math.round(bx / 12)}:${Math.round(by / 12)}`;
-        const count = seen.get(bucket) ?? 0;
-        seen.set(bucket, count + 1);
-        const angle = count * 1.45;
-        const radius = count === 0 ? 0 : 11;
-        return {
-          site,
-          x: bx + Math.cos(angle) * radius,
-          y: by + Math.sin(angle) * radius,
-        };
-      })
-      .filter(
-        (item): item is { site: FossilSiteDTO; x: number; y: number } =>
-          item !== null
-      );
+  // Group sites into regional clusters so 1,100+ species stay readable on the map
+  const clusters = useMemo<SiteCluster[]>(() => {
+    const map = new Map<
+      string,
+      { sumX: number; sumY: number; sites: FossilSiteDTO[] }
+    >();
+
+    for (const site of visibleSites) {
+      const projected = cartography.projection([site.longitude, site.latitude]);
+      if (!projected) continue;
+      const [bx, by] = projected;
+      const key = `${Math.round(bx / 22)}:${Math.round(by / 22)}`;
+      const entry = map.get(key) ?? { sumX: 0, sumY: 0, sites: [] };
+      entry.sumX += bx;
+      entry.sumY += by;
+      entry.sites.push(site);
+      map.set(key, entry);
+    }
+
+    return Array.from(map.entries()).map(([id, data]) => {
+      const sortedSites = [...data.sites].sort((a, b) => {
+        if (b.masteryLevel !== a.masteryLevel) return b.masteryLevel - a.masteryLevel;
+        return a.name.localeCompare(b.name);
+      });
+      return {
+        id,
+        x: data.sumX / data.sites.length,
+        y: data.sumY / data.sites.length,
+        regionLabel: sortedSites[0]?.regionName ?? "Yacimiento",
+        periodColor: sortedSites[0]?.periodColor ?? "#D99B38",
+        sites: sortedSites,
+      };
+    });
   }, [visibleSites, cartography]);
+
+  const selectedCluster = useMemo(
+    () => clusters.find((c) => c.id === selectedClusterId) ?? null,
+    [clusters, selectedClusterId]
+  );
+
+  const filteredClusterSites = useMemo(() => {
+    if (!selectedCluster) return [];
+    const q = clusterSearch.trim().toLowerCase();
+    if (!q) return selectedCluster.sites;
+    return selectedCluster.sites.filter(
+      (s) =>
+        s.name.toLowerCase().includes(q) ||
+        s.clade.toLowerCase().includes(q) ||
+        s.regionName.toLowerCase().includes(q)
+    );
+  }, [selectedCluster, clusterSearch]);
 
   const activePaleoMap =
     PALEO_MAPS_META[activePeriodSlug] ?? PALEO_MAPS_META.triasico;
@@ -191,7 +236,8 @@ export function PaleoWorldMap({
               type="button"
               onClick={() => {
                 setFilterByActivePeriod((v) => !v);
-                setSelectedSite(null);
+                setSelectedClusterId(null);
+                setClusterSearch("");
               }}
               className={`px-3 py-2 rounded-xl border text-xs font-mono transition-colors ${
                 filterByActivePeriod
@@ -223,7 +269,6 @@ export function PaleoWorldMap({
 
               <rect width="1000" height="500" fill="#06080C" />
 
-              {/* Earth Sphere & Graticule */}
               <path
                 d={cartography.spherePath}
                 fill="url(#oceanSphere)"
@@ -238,7 +283,6 @@ export function PaleoWorldMap({
                 strokeDasharray="2 3"
               />
 
-              {/* Real Natural Earth Countries */}
               <g>
                 {cartography.countryPaths.map((c) => (
                   <path
@@ -251,86 +295,78 @@ export function PaleoWorldMap({
                 ))}
               </g>
 
-              {/* Fossil Site Pins */}
-              {plottedSites.map(({ site, x, y }) => {
-                const isSelected = selectedSite?.slug === site.slug;
-                const isHovered = hoveredSlug === site.slug;
+              {/* Clustered Fossil Region Markers */}
+              {clusters.map((cluster) => {
+                const isSelected = selectedClusterId === cluster.id;
+                const isHovered = hoveredClusterId === cluster.id;
+                const count = cluster.sites.length;
+                const r = count > 80 ? 13 : count > 15 ? 10.5 : count > 1 ? 8.5 : 5.5;
+
                 return (
                   <g
-                    key={site.slug}
-                    transform={`translate(${x}, ${y})`}
+                    key={cluster.id}
+                    transform={`translate(${cluster.x}, ${cluster.y})`}
                     className="cursor-pointer"
-                    onClick={() => setSelectedSite(site)}
-                    onMouseEnter={() => setHoveredSlug(site.slug)}
-                    onMouseLeave={() => setHoveredSlug(null)}
+                    onClick={() => {
+                      setSelectedClusterId(cluster.id);
+                      setClusterSearch("");
+                    }}
+                    onMouseEnter={() => setHoveredClusterId(cluster.id)}
+                    onMouseLeave={() => setHoveredClusterId(null)}
                     role="button"
                     tabIndex={0}
-                    aria-label={`Ver yacimiento de ${site.name} en ${site.regionName}`}
+                    aria-label={`${cluster.regionLabel}: ${count} especies`}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
-                        setSelectedSite(site);
+                        setSelectedClusterId(cluster.id);
+                        setClusterSearch("");
                       }
                     }}
                   >
                     <circle
-                      r={isSelected || isHovered ? 13 : 9}
-                      fill={site.periodColor}
+                      r={r + (isSelected || isHovered ? 6 : 4)}
+                      fill={cluster.periodColor}
                       opacity={isSelected ? 0.38 : isHovered ? 0.28 : 0.16}
                     />
                     <circle
-                      r={isSelected || isHovered ? 5.5 : 4}
-                      fill={site.periodColor}
+                      r={r}
+                      fill={cluster.periodColor}
                       stroke="#070A0F"
-                      strokeWidth="1.4"
+                      strokeWidth="1.5"
                     />
-                    {isHovered && !isSelected && (
-                      <g transform="translate(0, -14)">
-                        <rect
-                          x="-66"
-                          y="-20"
-                          width="132"
-                          height="18"
-                          rx="5"
-                          fill="#0B0D10"
-                          fillOpacity="0.92"
-                          stroke="#252D3A"
-                        />
-                        <text
-                          x="0"
-                          y="-8"
-                          textAnchor="middle"
-                          fill="#F3EFE6"
-                          fontSize="9.5"
-                          fontFamily="var(--font-sans)"
-                        >
-                          {site.name.split(" ")[0]}
-                        </text>
-                      </g>
+                    {count > 1 && (
+                      <text
+                        y="3.5"
+                        textAnchor="middle"
+                        fill="#070A0F"
+                        fontSize={count > 99 ? "8" : "9"}
+                        fontWeight="700"
+                        fontFamily="var(--font-mono)"
+                      >
+                        {count}
+                      </text>
                     )}
                   </g>
                 );
               })}
             </svg>
 
-            {/* Selected Fossil Site Popover */}
-            {selectedSite && (
-              <div className="sm:absolute sm:bottom-4 sm:right-4 sm:w-80 m-3 sm:m-0 p-4 rounded-xl bg-[#13171E]/95 border border-[#D99B38]/45 backdrop-blur-md shadow-2xl space-y-2.5">
+            {/* Cluster Species Drawer/Popover */}
+            {selectedCluster && (
+              <div className="sm:absolute sm:bottom-4 sm:right-4 sm:w-96 m-3 sm:m-0 p-4 rounded-xl bg-[#13171E]/95 border border-[#D99B38]/45 backdrop-blur-md shadow-2xl space-y-3">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <span
-                      className="text-[10px] font-mono uppercase tracking-wider"
-                      style={{ color: selectedSite.periodColor }}
-                    >
-                      {selectedSite.periodName} · {selectedSite.formation}
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#D99B38]">
+                      {selectedCluster.sites.length} especies registradas
                     </span>
-                    <h3 className="font-serif-editorial italic text-xl font-semibold text-[#F3EFE6]">
-                      {selectedSite.name}
+                    <h3 className="font-serif-editorial text-xl font-semibold text-[#F3EFE6]">
+                      {selectedCluster.regionLabel}
                     </h3>
                   </div>
                   <button
                     type="button"
-                    onClick={() => setSelectedSite(null)}
+                    onClick={() => setSelectedClusterId(null)}
                     aria-label="Cerrar tarjeta de yacimiento"
                     className="p-1 rounded text-[#9AA4B2] hover:text-[#F3EFE6]"
                   >
@@ -338,23 +374,48 @@ export function PaleoWorldMap({
                   </button>
                 </div>
 
-                <p className="text-xs text-[#9AA4B2]">
-                  {selectedSite.regionName} · {selectedSite.clade} (
-                  {MASTERY_LABELS[selectedSite.masteryLevel]})
-                </p>
+                {selectedCluster.sites.length > 6 && (
+                  <div className="relative">
+                    <Search className="w-3.5 h-3.5 text-[#9AA4B2] absolute left-2.5 top-1/2 -translate-y-1/2" />
+                    <input
+                      type="search"
+                      value={clusterSearch}
+                      onChange={(e) => setClusterSearch(e.target.value)}
+                      placeholder="Filtrar especie en esta región..."
+                      className="w-full pl-8 pr-3 py-1.5 rounded-lg bg-[#0B0D10] border border-[#252D3A] text-xs text-[#F3EFE6] focus:border-[#D99B38] focus:outline-none"
+                    />
+                  </div>
+                )}
 
-                <Link
-                  href={`/dinodex/${selectedSite.slug}`}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#D99B38] hover:underline"
-                >
-                  Abrir ficha en DinoDex
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
+                <div className="max-h-52 overflow-y-auto space-y-1.5 pr-1">
+                  {filteredClusterSites.slice(0, 40).map((site) => (
+                    <Link
+                      key={site.slug}
+                      href={`/dinodex/${site.slug}`}
+                      className="flex items-center justify-between gap-2 p-2 rounded-lg bg-[#0B0D10]/85 hover:bg-[#1A2029] border border-[#252D3A] transition-colors"
+                    >
+                      <div className="min-w-0">
+                        <p className="font-serif-editorial italic text-sm font-semibold text-[#F3EFE6] truncate">
+                          {site.name}
+                        </p>
+                        <p className="text-[10px] font-mono text-[#9AA4B2] truncate">
+                          {site.periodName} · {site.clade} ·{" "}
+                          {MASTERY_LABELS[site.masteryLevel]}
+                        </p>
+                      </div>
+                      <ArrowRight className="w-3.5 h-3.5 text-[#D99B38] shrink-0" />
+                    </Link>
+                  ))}
+                  {filteredClusterSites.length > 40 && (
+                    <p className="text-[10px] font-mono text-center text-[#9AA4B2] pt-1">
+                      Mostrando 40 de {filteredClusterSites.length} (usa el buscador)
+                    </p>
+                  )}
+                </div>
               </div>
             )}
           </>
         ) : (
-          /* Real Scientific Mollweide Paleogeographic Map */
           <div className="p-4 sm:p-6 space-y-4">
             <div className="relative rounded-xl overflow-hidden bg-[#05070A] border border-[#252D3A]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -387,11 +448,10 @@ export function PaleoWorldMap({
         )}
       </div>
 
-      {/* Footer legend */}
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[#9AA4B2]">
         <span>
           {mode === "sites"
-            ? `${visibleSites.length} yacimientos posicionados por coordenadas reales`
+            ? `${visibleSites.length} especies agrupadas en ${clusters.length} zonas fósiles`
             : `Reconstrucción paleogeográfica · ${activePeriodSlug.toUpperCase()}`}
         </span>
         <div className="flex items-center gap-3">

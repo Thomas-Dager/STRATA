@@ -32,6 +32,9 @@ type CreditsSpeciesMap = Record<
 >;
 
 const SPECIES_CREDITS = creditsData.species as CreditsSpeciesMap;
+const CREDITS_BY_PATH = new Map(
+  Object.values(SPECIES_CREDITS).map((entry) => [entry.paleoartPath, entry])
+);
 
 const CLADE_SILHOUETTE_FALLBACK: Record<SilhouetteType, string> = {
   theropod: "/images/silhouettes/tyrannosaurus-rex.svg",
@@ -45,9 +48,7 @@ const CLADE_SILHOUETTE_FALLBACK: Record<SilhouetteType, string> = {
 };
 
 function findCreditByPath(paleoartPath: string) {
-  return Object.values(SPECIES_CREDITS).find(
-    (entry) => entry.paleoartPath === paleoartPath
-  );
+  return CREDITS_BY_PATH.get(paleoartPath);
 }
 
 export function PaleoArtwork({

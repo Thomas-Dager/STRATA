@@ -83,7 +83,7 @@ export default async function PathDetailPage({
               </h2>
 
               <div className="flex flex-wrap items-center gap-2">
-                {lesson.linkedSpecies.map((sp) => (
+                {lesson.linkedSpecies.slice(0, 5).map((sp) => (
                   <div
                     key={sp.slug}
                     className="inline-flex items-center gap-1.5 text-xs px-2.5 py-0.5 rounded-full bg-[#0E1218] border border-[#252D3A]"
@@ -94,6 +94,11 @@ export default async function PathDetailPage({
                     <MasteryBadge level={sp.masteryLevel} compact />
                   </div>
                 ))}
+                {lesson.linkedSpecies.length > 5 && (
+                  <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[#0E1218] border border-[#D99B38]/35 text-[#D99B38]">
+                    +{lesson.linkedSpecies.length - 5} especies del clado
+                  </span>
+                )}
               </div>
             </div>
 

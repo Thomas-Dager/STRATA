@@ -91,82 +91,110 @@ export async function POST(request: Request) {
       newMastery: number;
     }[] = [];
 
-    await prisma.$transaction(async (tx) => {
-      await tx.userLessonProgress.upsert({
-        where: {
-          profileId_lessonId: {
-            profileId: profile.id,
-            lessonId: lesson.id,
-          },
-        },
-        update: {
-          completed: true,
-          bestScore: Math.max(previousBestScore, evaluation.scorePercent),
-          attempts: (existingLessonProgress?.attempts ?? 0) + 1,
-          completedAt: existingLessonProgress?.completedAt ?? new Date(),
-        },
-        create: {
-          profileId: profile.id,
-          lessonId: lesson.id,
-          completed: true,
-          bestScore: evaluation.scorePercent,
-          attempts: 1,
-          completedAt: new Date(),
-        },
-      });
-
-      await tx.userProfile.update({
-        where: { id: DEFAULT_PROFILE_ID },
-        data: {
-          xp: totalXp,
-          rankTitle,
-          currentStreak: streak.currentStreak,
-          longestStreak: streak.longestStreak,
-          lastActiveDate: streak.lastActiveDate,
-        },
-      });
-
-      for (const link of lesson.dinosaurs) {
-        const existingSpeciesProg = link.dinosaur.userProgress[0];
-        const prevMastery = clampMasteryLevel(
-          existingSpeciesProg?.masteryLevel ?? 0
-        );
-        const nextMastery = computeNextMasteryFromQuiz(
-          prevMastery,
-          link.targetMastery,
-          evaluation.scorePercent
-        );
-
-        await tx.userSpeciesProgress.upsert({
+    await prisma.$transaction(
+      async (tx) => {
+        await tx.userLessonProgress.upsert({
           where: {
-            profileId_dinosaurId: {
+            profileId_lessonId: {
               profileId: profile.id,
-              dinosaurId: link.dinosaur.id,
+              lessonId: lesson.id,
             },
           },
           update: {
-            masteryLevel: nextMastery,
-            unlockedAt: existingSpeciesProg?.unlockedAt ?? new Date(),
+            completed: true,
+            bestScore: Math.max(previousBestScore, evaluation.scorePercent),
+            attempts: (existingLessonProgress?.attempts ?? 0) + 1,
+            completedAt: existingLessonProgress?.completedAt ?? new Date(),
           },
           create: {
             profileId: profile.id,
-            dinosaurId: link.dinosaur.id,
-            masteryLevel: nextMastery,
-            isFavorite: false,
-            unlockedAt: new Date(),
+            lessonId: lesson.id,
+            completed: true,
+            bestScore: evaluation.scorePercent,
+            attempts: 1,
+            completedAt: new Date(),
           },
         });
 
-        unlockedSpecies.push({
-          slug: link.dinosaur.slug,
-          name: link.dinosaur.name,
-          periodName: link.dinosaur.period.name,
-          periodColor: link.dinosaur.period.colorHex,
-          previousMastery: prevMastery,
-          newMastery: nextMastery,
+        await tx.userProfile.update({
+          where: { id: DEFAULT_PROFILE_ID },
+          data: {
+            xp: totalXp,
+            rankTitle,
+            currentStreak: streak.currentStreak,
+            longestStreak: streak.longestStreak,
+            lastActiveDate: streak.lastActiveDate,
+          },
         });
-      }
-    });
+
+        const now = new Date();
+        const toCreate: {
+          profileId: string;
+          dinosaurId: string;
+          masteryLevel: number;
+          isFavorite: boolean;
+          unlockedAt: Date;
+        }[] = [];
+        const toUpdate: { id: string; masteryLevel: number; unlockedAt: Date }[] = [];
+
+        for (const link of lesson.dinosaurs) {
+          const existingSpeciesProg = link.dinosaur.userProgress[0];
+          const prevMastery = clampMasteryLevel(
+            existingSpeciesProg?.masteryLevel ?? 0
+          );
+          const nextMastery = computeNextMasteryFromQuiz(
+            prevMastery,
+            link.targetMastery,
+            evaluation.scorePercent
+          );
+
+          if (!existingSpeciesProg) {
+            toCreate.push({
+              profileId: profile.id,
+              dinosaurId: link.dinosaur.id,
+              masteryLevel: nextMastery,
+              isFavorite: false,
+              unlockedAt: now,
+            });
+          } else if (nextMastery > prevMastery) {
+            toUpdate.push({
+              id: existingSpeciesProg.id,
+              masteryLevel: nextMastery,
+              unlockedAt: existingSpeciesProg.unlockedAt ?? now,
+            });
+          }
+
+          unlockedSpecies.push({
+            slug: link.dinosaur.slug,
+            name: link.dinosaur.name,
+            periodName: link.dinosaur.period.name,
+            periodColor: link.dinosaur.period.colorHex,
+            previousMastery: prevMastery,
+            newMastery: nextMastery,
+          });
+        }
+
+        if (toCreate.length > 0) {
+          await tx.userSpeciesProgress.createMany({ data: toCreate });
+        }
+
+        for (const upd of toUpdate) {
+          await tx.userSpeciesProgress.update({
+            where: { id: upd.id },
+            data: {
+              masteryLevel: upd.masteryLevel,
+              unlockedAt: upd.unlockedAt,
+            },
+          });
+        }
+      },
+      { timeout: 25000 }
+    );
+
+    unlockedSpecies.sort(
+      (a, b) =>
+        b.newMastery - b.previousMastery - (a.newMastery - a.previousMastery)
+    );
 
     return NextResponse.json({
       ok: true,

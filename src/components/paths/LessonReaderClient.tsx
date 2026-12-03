@@ -211,9 +211,9 @@ export function LessonReaderClient({ lesson }: { lesson: LessonDTO }) {
 
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <span className="text-xs font-mono text-[#9AA4B2]">
-            Especímenes de este capítulo:
+            Especímenes de este capítulo ({lesson.linkedDinosaurs.length}):
           </span>
-          {lesson.linkedDinosaurs.map((d) => (
+          {lesson.linkedDinosaurs.slice(0, 6).map((d) => (
             <Link
               key={d.slug}
               href={`/dinodex/${d.slug}`}
@@ -222,6 +222,11 @@ export function LessonReaderClient({ lesson }: { lesson: LessonDTO }) {
               {d.name}
             </Link>
           ))}
+          {lesson.linkedDinosaurs.length > 6 && (
+            <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[#0E1218] border border-[#D99B38]/35 text-[#D99B38]">
+              +{lesson.linkedDinosaurs.length - 6} especies del clado
+            </span>
+          )}
         </div>
       </header>
 

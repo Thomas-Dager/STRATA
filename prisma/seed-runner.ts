@@ -10,7 +10,127 @@ const INITIAL_UNLOCKED_SLUGS = new Set([
   "tyrannosaurus-rex",
 ]);
 
+interface DinoInput {
+  slug: string;
+  name: string;
+  meaning: string;
+  pronunciation: string;
+  periodSlug: string;
+  epochLabel: string;
+  clade: string;
+  diet: string;
+  lengthMeters: number;
+  heightMeters: number;
+  weightKg: number;
+  regionName: string;
+  latitude: number;
+  longitude: number;
+  formation: string;
+  discoveryYear: number;
+  isRecentDiscovery: boolean;
+  summary: string;
+  paleobiology: string;
+  modernScience: string;
+  mythTitle: string;
+  mythText: string;
+  scienceRealityText: string;
+  curiousFacts: string[];
+  paleoartPath: string;
+  silhouetteType: string;
+  wikimediaQuery: string;
+}
+
+function classifyLessonSlugsForDinosaur(dino: DinoInput): string[] {
+  const clade = dino.clade.toLowerCase();
+  const region = dino.regionName.toLowerCase();
+  const sil = dino.silhouetteType.toLowerCase();
+  const p = dino.periodSlug;
+
+  if (p === "triasico") {
+    if (sil === "sauropod" || clade.includes("sauropod")) {
+      return ["gigantes-bajo-el-golpe-triasico"];
+    }
+    if (sil === "theropod" || sil === "raptor" || clade.includes("theropod")) {
+      return ["ingenieria-de-huesos-huecos"];
+    }
+    return ["cenizas-de-siberia-y-carniano"];
+  }
+
+  if (p === "jurasico") {
+    if (sil === "sauropod" || clade.includes("sauropod")) {
+      return ["ingenieria-del-gigantismo-sauropodo"];
+    }
+    if (sil === "stegosaur" || sil === "ankylosaur" || sil === "ornithopod" || clade.includes("thyreophor") || clade.includes("ornithisch") || clade.includes("ornithopod")) {
+      return ["escudos-placas-y-colas-letales"];
+    }
+    return ["cazadores-del-jurasico-y-antiguo-sur"];
+  }
+
+  // Cretácico: distribuir por clado y región en las 9 lecciones temáticas del Cretácico + Métodos
+  if (sil === "spinosaur" || clade.includes("spinosaur")) {
+    return ["revolucion-floral-y-monstruos-de-africa"];
+  }
+  if (clade.includes("oviraptor") || clade.includes("ornithomim")) {
+    return ["aves-dinosaurios-que-heredaron-la-tierra"];
+  }
+  if (clade.includes("troodont") || clade.includes("paraves") || clade.includes("alvarezsaur")) {
+    return ["cuatro-alas-y-lagunas-de-solnhofen"];
+  }
+  if (sil === "raptor" || clade.includes("dromaeosaur") || clade.includes("therizinosaur")) {
+    return ["verdadero-rostro-raptores-y-therizinosaurus"];
+  }
+  if (sil === "ceratopsian" || clade.includes("ceratops")) {
+    return ["hell-creek-rey-triceratops-ankylosaurus"];
+  }
+  if (clade.includes("tyrannosaur")) {
+    return ["hell-creek-rey-triceratops-ankylosaurus", "relojes-atomicos-y-anillos-de-hueso"];
+  }
+  if (sil === "ankylosaur" || clade.includes("ankylosaur") || clade.includes("nodosaur") || clade.includes("thyreophor")) {
+    return clade.includes("nodosaur")
+      ? ["momias-3d-y-coros-del-cretacico"]
+      : ["hell-creek-rey-triceratops-ankylosaurus"];
+  }
+  if (sil === "sauropod" || clade.includes("sauropod") || clade.includes("titanosaur")) {
+    return ["gondwana-patagonia-titanes-y-carnotaurus"];
+  }
+  if (sil === "ornithopod" || clade.includes("hadrosaur") || clade.includes("ornithopod") || clade.includes("pachycephalosaur") || clade.includes("ornithisch")) {
+    return ["momias-3d-y-coros-del-cretacico"];
+  }
+  if (
+    region.includes("argentina") ||
+    region.includes("brasil") ||
+    region.includes("chile") ||
+    region.includes("australia") ||
+    region.includes("india") ||
+    region.includes("madagascar") ||
+    region.includes("antártida")
+  ) {
+    return ["gondwana-patagonia-titanes-y-carnotaurus"];
+  }
+  if (
+    region.includes("áfrica") ||
+    region.includes("níger") ||
+    region.includes("reino unido") ||
+    region.includes("españa") ||
+    region.includes("francia") ||
+    region.includes("rumania") ||
+    region.includes("europa")
+  ) {
+    return ["revolucion-floral-y-monstruos-de-africa"];
+  }
+  if (region.includes("china") || region.includes("mongolia") || region.includes("asia")) {
+    return ["colores-reales-sinosauropteryx"];
+  }
+  if (region.includes("norteamérica") || region.includes("canadá") || region.includes("méxico")) {
+    return ["chicxulub-minuto-a-minuto-tanis"];
+  }
+
+  return ["auditoria-definitiva-mitos-paleontologicos"];
+}
+
 export async function seedDatabase(prisma: PrismaClient) {
+  const dinosaurs = dinosaursData as DinoInput[];
+
   // 1. Perfil único local (no sobrescribe si ya existe)
   const profile = await prisma.userProfile.upsert({
     where: { id: "default-user" },
@@ -79,50 +199,41 @@ export async function seedDatabase(prisma: PrismaClient) {
     });
   }
 
-  // 4. Dinosaurios (24 especies) + progreso inicial sin sobrescribir progreso existente
-  const dinoMap = new Map<string, string>();
-  for (const dino of dinosaursData) {
-    const periodId = periodMap.get(dino.periodSlug);
-    if (!periodId) {
+  // 4. Dinosaurios en lote transaccional rápido + progreso inicial sin sobrescribir existente
+  const existingDinos = await prisma.dinosaur.findMany({
+    select: { id: true, slug: true },
+  });
+  const existingDinoBySlug = new Map(existingDinos.map((d) => [d.slug, d.id]));
+
+  const existingProgressRows = await prisma.userSpeciesProgress.findMany({
+    where: { profileId: profile.id },
+    select: { dinosaurId: true },
+  });
+  const hasProgressSet = new Set(existingProgressRows.map((r) => r.dinosaurId));
+
+  const toCreateDinos: DinoInput[] = [];
+  const toUpdateDinos: { id: string; data: DinoInput }[] = [];
+
+  for (const dino of dinosaurs) {
+    if (!periodMap.has(dino.periodSlug)) {
       throw new Error(`Period not found for dinosaur ${dino.slug}: ${dino.periodSlug}`);
     }
+    const existingId = existingDinoBySlug.get(dino.slug);
+    if (existingId) {
+      toUpdateDinos.push({ id: existingId, data: dino });
+    } else {
+      toCreateDinos.push(dino);
+    }
+  }
 
-    const savedDino = await prisma.dinosaur.upsert({
-      where: { slug: dino.slug },
-      update: {
-        name: dino.name,
-        meaning: dino.meaning,
-        pronunciation: dino.pronunciation,
-        periodId,
-        epochLabel: dino.epochLabel,
-        clade: dino.clade,
-        diet: dino.diet,
-        lengthMeters: dino.lengthMeters,
-        heightMeters: dino.heightMeters,
-        weightKg: dino.weightKg,
-        regionName: dino.regionName,
-        latitude: dino.latitude,
-        longitude: dino.longitude,
-        formation: dino.formation,
-        discoveryYear: dino.discoveryYear,
-        isRecentDiscovery: dino.isRecentDiscovery,
-        summary: dino.summary,
-        paleobiology: dino.paleobiology,
-        modernScience: dino.modernScience,
-        mythTitle: dino.mythTitle,
-        mythText: dino.mythText,
-        scienceRealityText: dino.scienceRealityText,
-        curiousFactsJson: JSON.stringify(dino.curiousFacts),
-        paleoartPath: dino.paleoartPath,
-        silhouetteType: dino.silhouetteType,
-        wikimediaQuery: dino.wikimediaQuery,
-      },
-      create: {
+  if (toCreateDinos.length > 0) {
+    await prisma.dinosaur.createMany({
+      data: toCreateDinos.map((dino) => ({
         slug: dino.slug,
         name: dino.name,
         meaning: dino.meaning,
         pronunciation: dino.pronunciation,
-        periodId,
+        periodId: periodMap.get(dino.periodSlug)!,
         epochLabel: dino.epochLabel,
         clade: dino.clade,
         diet: dino.diet,
@@ -145,34 +256,75 @@ export async function seedDatabase(prisma: PrismaClient) {
         paleoartPath: dino.paleoartPath,
         silhouetteType: dino.silhouetteType,
         wikimediaQuery: dino.wikimediaQuery,
-      },
+      })),
     });
-    dinoMap.set(savedDino.slug, savedDino.id);
-
-    const existingProgress = await prisma.userSpeciesProgress.findUnique({
-      where: {
-        profileId_dinosaurId: {
-          profileId: profile.id,
-          dinosaurId: savedDino.id,
-        },
-      },
-    });
-
-    if (!existingProgress) {
-      const initialLevel = INITIAL_UNLOCKED_SLUGS.has(savedDino.slug) ? 1 : 0;
-      await prisma.userSpeciesProgress.create({
-        data: {
-          profileId: profile.id,
-          dinosaurId: savedDino.id,
-          masteryLevel: initialLevel,
-          isFavorite: false,
-          unlockedAt: initialLevel > 0 ? new Date() : null,
-        },
-      });
-    }
   }
 
-  // 5. Rutas de expedición, lecciones y vínculos LessonDinosaur
+  // Batch updates in chunks of 100 inside $transaction
+  for (let i = 0; i < toUpdateDinos.length; i += 100) {
+    const chunk = toUpdateDinos.slice(i, i + 100);
+    await prisma.$transaction(
+      chunk.map(({ id, data: dino }) =>
+        prisma.dinosaur.update({
+          where: { id },
+          data: {
+            name: dino.name,
+            meaning: dino.meaning,
+            pronunciation: dino.pronunciation,
+            periodId: periodMap.get(dino.periodSlug)!,
+            epochLabel: dino.epochLabel,
+            clade: dino.clade,
+            diet: dino.diet,
+            lengthMeters: dino.lengthMeters,
+            heightMeters: dino.heightMeters,
+            weightKg: dino.weightKg,
+            regionName: dino.regionName,
+            latitude: dino.latitude,
+            longitude: dino.longitude,
+            formation: dino.formation,
+            discoveryYear: dino.discoveryYear,
+            isRecentDiscovery: dino.isRecentDiscovery,
+            summary: dino.summary,
+            paleobiology: dino.paleobiology,
+            modernScience: dino.modernScience,
+            mythTitle: dino.mythTitle,
+            mythText: dino.mythText,
+            scienceRealityText: dino.scienceRealityText,
+            curiousFactsJson: JSON.stringify(dino.curiousFacts),
+            paleoartPath: dino.paleoartPath,
+            silhouetteType: dino.silhouetteType,
+            wikimediaQuery: dino.wikimediaQuery,
+          },
+        })
+      )
+    );
+  }
+
+  const allDinosInDb = await prisma.dinosaur.findMany({
+    select: { id: true, slug: true },
+  });
+  const dinoMap = new Map(allDinosInDb.map((d) => [d.slug, d.id]));
+
+  const missingProgressData = allDinosInDb
+    .filter((d) => !hasProgressSet.has(d.id))
+    .map((d) => {
+      const initialLevel = INITIAL_UNLOCKED_SLUGS.has(d.slug) ? 1 : 0;
+      return {
+        profileId: profile.id,
+        dinosaurId: d.id,
+        masteryLevel: initialLevel,
+        isFavorite: false,
+        unlockedAt: initialLevel > 0 ? new Date() : null,
+      };
+    });
+
+  if (missingProgressData.length > 0) {
+    await prisma.userSpeciesProgress.createMany({
+      data: missingProgressData,
+    });
+  }
+
+  // 5. Rutas de expedición, lecciones y vínculos LessonDinosaur (100% del catálogo impactado)
   const validPathSlugs = pathsData.map((p) => p.slug);
   const validLessonSlugs = pathsData.flatMap((p) =>
     p.lessons.map((l) => l.slug)
@@ -183,6 +335,14 @@ export async function seedDatabase(prisma: PrismaClient) {
   await prisma.learningPath.deleteMany({
     where: { slug: { notIn: validPathSlugs } },
   });
+
+  const lessonIdBySlug = new Map<string, string>();
+  const linkPairSet = new Set<string>();
+  const allLessonLinks: {
+    lessonId: string;
+    dinosaurId: string;
+    targetMastery: number;
+  }[] = [];
 
   for (const pathItem of pathsData) {
     const savedPath = await prisma.learningPath.upsert({
@@ -229,40 +389,71 @@ export async function seedDatabase(prisma: PrismaClient) {
           quizJson: JSON.stringify(lesson.questions),
         },
       });
+      lessonIdBySlug.set(savedLesson.slug, savedLesson.id);
 
       for (const link of lesson.dinosaurs) {
         const dinosaurId = dinoMap.get(link.slug);
         if (!dinosaurId) {
           throw new Error(`Dinosaur not found for lesson ${lesson.slug}: ${link.slug}`);
         }
-        await prisma.lessonDinosaur.upsert({
-          where: {
-            lessonId_dinosaurId: {
-              lessonId: savedLesson.id,
-              dinosaurId,
-            },
-          },
-          update: {
-            targetMastery: link.targetMastery,
-          },
-          create: {
+        const key = `${savedLesson.id}:${dinosaurId}`;
+        if (!linkPairSet.has(key)) {
+          linkPairSet.add(key);
+          allLessonLinks.push({
             lessonId: savedLesson.id,
             dinosaurId,
             targetMastery: link.targetMastery,
-          },
+          });
+        }
+      }
+    }
+  }
+
+  // Auto-link every dinosaur in the catalog to its thematic/chronological lesson(s)
+  for (const dino of dinosaurs) {
+    const dinosaurId = dinoMap.get(dino.slug);
+    if (!dinosaurId) continue;
+
+    const targetLessonSlugs = classifyLessonSlugsForDinosaur(dino);
+    for (const lSlug of targetLessonSlugs) {
+      const lessonId = lessonIdBySlug.get(lSlug);
+      if (!lessonId) continue;
+      const key = `${lessonId}:${dinosaurId}`;
+      if (!linkPairSet.has(key)) {
+        linkPairSet.add(key);
+        allLessonLinks.push({
+          lessonId,
+          dinosaurId,
+          targetMastery: lSlug.startsWith("relojes-") || lSlug.startsWith("sincrotron-") || lSlug.startsWith("auditoria-") ? 3 : 2,
         });
       }
     }
   }
 
-  const [periodCount, eventCount, dinoCount, pathCount, lessonCount] =
+  // Rebuild LessonDinosaur links cleanly in one batch
+  await prisma.lessonDinosaur.deleteMany({});
+  if (allLessonLinks.length > 0) {
+    await prisma.lessonDinosaur.createMany({
+      data: allLessonLinks,
+    });
+  }
+
+  const [periodCount, eventCount, dinoCount, pathCount, lessonCount, linkedDinoGroups] =
     await Promise.all([
       prisma.period.count(),
       prisma.geologicalEvent.count(),
       prisma.dinosaur.count(),
       prisma.learningPath.count(),
       prisma.lesson.count(),
+      prisma.lessonDinosaur.groupBy({ by: ["dinosaurId"] }),
     ]);
 
-  return { periodCount, eventCount, dinoCount, pathCount, lessonCount };
+  return {
+    periodCount,
+    eventCount,
+    dinoCount,
+    pathCount,
+    lessonCount,
+    linkedDinoCount: linkedDinoGroups.length,
+  };
 }

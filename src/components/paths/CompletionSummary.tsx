@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -46,6 +46,11 @@ export function CompletionSummary({
   pathSlug: string;
   onRetry: () => void;
 }) {
+  const [showAllSpecies, setShowAllSpecies] = useState(false);
+  const visibleSpecies = showAllSpecies
+    ? result.unlockedSpecies
+    : result.unlockedSpecies.slice(0, 8);
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 12 }}
@@ -90,12 +95,25 @@ export function CompletionSummary({
         {/* Unlocked / Upgraded DinoDex Species */}
         {result.unlockedSpecies.length > 0 && (
           <div className="space-y-3 pt-2">
-            <h3 className="text-xs font-mono uppercase tracking-wider text-[#9AA4B2] flex items-center gap-1.5">
-              <Bone className="w-4 h-4 text-[#D99B38]" />
-              Especímenes actualizados en tu Museo DinoDex
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {result.unlockedSpecies.map((sp) => (
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xs font-mono uppercase tracking-wider text-[#9AA4B2] flex items-center gap-1.5">
+                <Bone className="w-4 h-4 text-[#D99B38]" />
+                {result.unlockedSpecies.length} especímenes impactados en tu Museo DinoDex
+              </h3>
+              {result.unlockedSpecies.length > 8 && (
+                <button
+                  type="button"
+                  onClick={() => setShowAllSpecies((v) => !v)}
+                  className="text-xs font-mono text-[#D99B38] hover:underline"
+                >
+                  {showAllSpecies
+                    ? "Mostrar resumen (8)"
+                    : `Ver los ${result.unlockedSpecies.length} especímenes`}
+                </button>
+              )}
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-96 overflow-y-auto pr-1">
+              {visibleSpecies.map((sp) => (
                 <Link
                   key={sp.slug}
                   href={`/dinodex/${sp.slug}`}
