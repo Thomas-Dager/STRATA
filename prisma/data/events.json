@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "extincion-permico-triasico",
+    "title": "La Gran Mortandad (Extinción Pérmico-Triásico)",
+    "mya": 251.9,
+    "category": "extinction",
+    "impactLevel": 5,
+    "periodSlug": "triasico",
+    "summary": "El evento de extinción más severo de la historia terrestre eliminó cerca del 81% de las especies marinas y el 70% de los vertebrados terrestres, reiniciando los ecosistemas.",
+    "scientificDetail": "Desencadenado por el vulcanismo masivo de las Trampas Siberianas, liberó enormes cantidades de CO2, metano y gases ácidos, provocando calentamiento extremo, acidificación oceánica y anoxia.",
+    "modernEvidence": "Registros geoquímicos de isótopos de carbono y mercurio en estratos de China e Italia confirman pulsos volcánicos sincronizados y recuperación biótica prolongada durante millones de años."
+  },
+  {
+    "slug": "episodio-pluvial-carniano",
+    "title": "Episodio Pluvial Carniano",
+    "mya": 234.0,
+    "category": "climate",
+    "impactLevel": 4,
+    "periodSlug": "triasico",
+    "summary": "Un periodo de casi dos millones de años de lluvias torrenciales e intensa humedad que transformó la aridez de Pangea e impulsó la expansión de los dinosaurios.",
+    "scientificDetail": "Asociado a erupciones de la provincia ígnea de Wrangellia, el ciclo hidrológico se intensificó drásticamente, favoreciendo bosques de coníferas modernas y la radiación inicial de dinosaurios.",
+    "modernEvidence": "Paleosuelos húmedos, resinas fósiles (ámbar temprano) y análisis de huellas en los Dolomitas y Sudamérica muestran un salto abrupto en abundancia de dinosaurios inmediatamente después."
+  },
+  {
+    "slug": "primeros-dinosaurios-ischigualasto",
+    "title": "Emergencia de los primeros dinosaurios en Gondwana",
+    "mya": 231.4,
+    "category": "evolution",
+    "impactLevel": 5,
+    "periodSlug": "triasico",
+    "summary": "En la cuenca de Ischigualasto (actual Argentina) y Santa Maria (Brasil) coexistieron algunos de los dinosaurios más antiguos conocidos junto a herrerasáuridos basales.",
+    "scientificDetail": "Especies como Eoraptor y Herrerasaurus mostraban postura bípeda erecta, articulación perforada de la cadera y agilidad superior, aunque aún representaban menos del 10% de la fauna local.",
+    "modernEvidence": "Dataciones radiométricas U-Pb de alta precisión en cenizas volcánicas de Ischigualasto fijaron estas faunas entre 231.4 y 225.9 Ma."
+  },
+  {
+    "slug": "extincion-triasico-jurasico",
+    "title": "Extinción Triásico-Jurásico y liberación de nichos",
+    "mya": 201.4,
+    "category": "extinction",
+    "impactLevel": 5,
+    "periodSlug": "jurasico",
+    "summary": "El colapso de grandes pseudosuquios (parientes de los cocodrilos) permitió a los dinosaurios convertirse en los vertebrados terrestres dominantes del planeta.",
+    "scientificDetail": "La ruptura inicial de Pangea generó la Provincia Magmática del Atlántico Central (CAMP), liberando gases de efecto invernadero que desestabilizaron cadenas tróficas terrestres y marinas.",
+    "modernEvidence": "Estudios osteohistológicos y huellas fósiles muestran que muchos dinosaurios ya poseían tasas metabólicas elevadas y posible proto-plumaje aislante para tolerar cambios climáticos rápidos."
+  },
+  {
+    "slug": "gigantismo-sauropodos",
+    "title": "Radiación y gigantismo de los saurópodos",
+    "mya": 165.0,
+    "category": "evolution",
+    "impactLevel": 4,
+    "periodSlug": "jurasico",
+    "summary": "Los dinosaurios de cuello largo desarrollaron arquitecturas esqueléticas neumatizadas capaces de superar las 30–50 toneladas en tierra firme.",
+    "scientificDetail": "Sacos aéreos similares a los de las aves aligeraron sus vértebras cervicales y dorsales, mientras que la ausencia de masticación oral permitió ingerir grandes volúmenes de vegetación rápidamente.",
+    "modernEvidence": "Tomografías computarizadas de vértebras de Diplodocus y Brachiosaurus revelan cavidades neumáticas extensas que reducían la masa corporal manteniendo resistencia estructural."
+  },
+  {
+    "slug": "origen-plumas-vuelo-archaeopteryx",
+    "title": "Origen de las plumas penáceas y el vuelo terópodo",
+    "mya": 150.0,
+    "category": "evolution",
+    "impactLevel": 5,
+    "periodSlug": "jurasico",
+    "summary": "Los manirraptores emplumados exploraron el dosel y el planeo, culminando en formas icónicas como Archaeopteryx en los archipiélagos tropicales de Solnhofen.",
+    "scientificDetail": "Las plumas surgieron mucho antes del vuelo para termorregulación y exhibición; luego fueron exaptadas para generar sustentación aerodinámica con rémiges asimétricas.",
+    "modernEvidence": "Análisis con luz ultravioleta y espectroscopía de rayos X en especímenes de Archaeopteryx y parientes chinos como Anchiornis revelaron melanosomas negros/blancos y plumas en cuatro extremidades."
+  },
+  {
+    "slug": "explosion-angiospermas",
+    "title": "Revolución Terrestre del Cretácico: las flores",
+    "mya": 125.0,
+    "category": "evolution",
+    "impactLevel": 4,
+    "periodSlug": "cretacico",
+    "summary": "La rápida diversificación de las angiospermas (plantas con flor) transformó el paisaje vegetal, coevolucionando con polinizadores y nuevos herbívoros especializados.",
+    "scientificDetail": "A diferencia de coníferas de crecimiento lento, las angiospermas colonizaban suelos alterados con rapidez, alimentando a ornitópodos hadrosaurios y ceratópsidos con baterías dentales.",
+    "modernEvidence": "Polen fósil, ámbar de Myanmar y coprolitos con restos de angiospermas confirman la transición ecológica entre el Cretácico Inferior y Superior."
+  },
+  {
+    "slug": "aislamiento-gondwana-titanosaurios",
+    "title": "Aislamiento de Gondwana y titanosaurios colosales",
+    "mya": 98.0,
+    "category": "geology",
+    "impactLevel": 4,
+    "periodSlug": "cretacico",
+    "summary": "La separación definitiva de Sudamérica y África creó laboratorios evolutivos únicos donde prosperaron los animales terrestres más pesados de la historia.",
+    "scientificDetail": "En la Patagonia surgieron titanosaurios como Patagotitan junto a megaterópodos carcarodontosáuridos y linajes relictos de tireóforos pequeños como Jakapil.",
+    "modernEvidence": "Excavaciones recientes en las formaciones Cerro Barcino y Candeleros han multiplicado los hallazgos de esqueletos articulados y huevos fósiles coloniales."
+  },
+  {
+    "slug": "impacto-chicxulub-kpg",
+    "title": "El asteroide de Chicxulub (Límite K–Pg)",
+    "mya": 66.0,
+    "category": "extinction",
+    "impactLevel": 5,
+    "periodSlug": "cretacico",
+    "summary": "Un asteroide de ~10–12 km impactó en la actual península de Yucatán, desencadenando incendios globales, oscuridad por aerosoles y la extinción de los dinosaurios no avianos.",
+    "scientificDetail": "La eyección de azufre y polvo bloqueó la fotosíntesis durante meses o años, colapsando las redes tróficas tanto terrestres como oceánicas (ammonites, mosasaurios, pterosaurios).",
+    "modernEvidence": "El yacimiento de Tanis (Dakota del Norte) conserva peces con esférulas de impacto en sus branquias depositados minutos u horas tras el choque, además de una anomalía global de iridio."
+  },
+  {
+    "slug": "supervivencia-dinosaurios-avianos",
+    "title": "Supervivencia y radiación de las aves modernas",
+    "mya": 65.5,
+    "category": "evolution",
+    "impactLevel": 5,
+    "periodSlug": "cretacico",
+    "summary": "No todos los dinosaurios desaparecieron: un grupo de terópodos manirraptores con pico desdentado sobrevivió al invierno de impacto y dio origen a más de 10,000 especies de aves.",
+    "scientificDetail": "Su tamaño corporal reducido, dieta basada en semillas resistentes tras el colapso vegetal y capacidad de vuelo les permitieron superar la crisis K-Pg.",
+    "modernEvidence": "Fósiles como Asteriornis maastrichtensis (66.7 Ma) y análisis genómicos filogenéticos prueban que los dinosaurios siguen vivos hoy en cada ave."
+  }
+]

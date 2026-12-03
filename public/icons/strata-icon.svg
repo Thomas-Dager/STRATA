@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0B0D10"/>
+  <rect x="6" y="6" width="116" height="116" rx="22" stroke="#252D3A" stroke-width="3"/>
+  <!-- Ammonite / Geological Strata Spiral -->
+  <path
+    d="M68 64 C68 58 62 54 57 56 C49 59 47 70 53 76 C62 86 78 82 84 70 C92 53 81 33 62 32 C38 31 22 52 25 75 C29 101 57 113 82 103 C97 97 106 83 108 66"
+    stroke="#D99B38"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M32 96 L96 96"
+    stroke="#2FA889"
+    stroke-width="4"
+    stroke-linecap="round"
+    opacity="0.85"
+  />
+  <circle cx="64" cy="63" r="4.5" fill="#F3EFE6"/>
+</svg>

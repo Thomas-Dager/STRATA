@@ -1,0 +1,185 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model UserProfile {
+  id                String   @id @default("default-user")
+  displayName       String   @default("Curador")
+  xp                Int      @default(0)
+  rankTitle         String   @default("Aprendiz de Campo")
+  currentStreak     Int      @default(0)
+  longestStreak     Int      @default(0)
+  lastActiveDate    String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  speciesProgress   UserSpeciesProgress[]
+  lessonProgress    UserLessonProgress[]
+  chatMessages      PaleontologistMessage[]
+}
+
+model Period {
+  id                String   @id @default(cuid())
+  slug              String   @unique
+  name              String
+  startMya          Float
+  endMya            Float
+  colorHex          String
+  summary           String
+  climateSummary    String
+  oxygenPercent     Float
+  co2Ppm            Int
+  geographySummary  String
+  order             Int
+
+  dinosaurs         Dinosaur[]
+  events            GeologicalEvent[]
+}
+
+model GeologicalEvent {
+  id                String   @id @default(cuid())
+  slug              String   @unique
+  title             String
+  mya               Float
+  category          String
+  impactLevel       Int
+  summary           String
+  scientificDetail  String
+  modernEvidence    String
+  periodId          String
+  period            Period   @relation(fields: [periodId], references: [id])
+}
+
+model Dinosaur {
+  id                  String   @id @default(cuid())
+  slug                String   @unique
+  name                String
+  meaning             String
+  pronunciation       String
+  periodId            String
+  period              Period   @relation(fields: [periodId], references: [id])
+  epochLabel          String
+  clade               String
+  diet                String
+  lengthMeters        Float
+  heightMeters        Float
+  weightKg            Float
+  regionName          String
+  latitude            Float
+  longitude           Float
+  formation           String
+  discoveryYear       Int
+  isRecentDiscovery   Boolean  @default(false)
+  summary             String
+  paleobiology        String
+  modernScience       String
+  mythTitle           String
+  mythText            String
+  scienceRealityText  String
+  curiousFactsJson    String
+  paleoartPath        String
+  silhouetteType      String
+  wikimediaQuery      String
+
+  userProgress        UserSpeciesProgress[]
+  lessonLinks         LessonDinosaur[]
+}
+
+model UserSpeciesProgress {
+  id              String   @id @default(cuid())
+  profileId       String
+  dinosaurId      String
+  masteryLevel    Int      @default(0)
+  isFavorite      Boolean  @default(false)
+  unlockedAt      DateTime?
+  updatedAt       DateTime @updatedAt
+
+  profile         UserProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  dinosaur        Dinosaur    @relation(fields: [dinosaurId], references: [id], onDelete: Cascade)
+
+  @@unique([profileId, dinosaurId])
+}
+
+model LearningPath {
+  id              String   @id @default(cuid())
+  slug            String   @unique
+  title           String
+  subtitle        String
+  description     String
+  difficulty      String
+  estimatedMins   Int
+  accentColor     String
+  order           Int
+
+  lessons         Lesson[]
+}
+
+model Lesson {
+  id              String   @id @default(cuid())
+  pathId          String
+  slug            String   @unique
+  title           String
+  order           Int
+  xpReward        Int      @default(100)
+  contentJson     String
+  quizJson        String
+
+  path            LearningPath @relation(fields: [pathId], references: [id], onDelete: Cascade)
+  dinosaurs       LessonDinosaur[]
+  userProgress    UserLessonProgress[]
+}
+
+model LessonDinosaur {
+  lessonId        String
+  dinosaurId      String
+  targetMastery   Int      @default(1)
+
+  lesson          Lesson   @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  dinosaur        Dinosaur @relation(fields: [dinosaurId], references: [id], onDelete: Cascade)
+
+  @@id([lessonId, dinosaurId])
+}
+
+model UserLessonProgress {
+  id              String   @id @default(cuid())
+  profileId       String
+  lessonId        String
+  completed       Boolean  @default(false)
+  bestScore       Int      @default(0)
+  attempts        Int      @default(0)
+  completedAt     DateTime?
+
+  profile         UserProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  lesson          Lesson      @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([profileId, lessonId])
+}
+
+model MediaCache {
+  id              String   @id @default(cuid())
+  cacheKey        String   @unique
+  imageUrl        String
+  thumbUrl        String
+  title           String
+  author          String
+  license         String
+  sourceUrl       String
+  fetchedAt       DateTime @default(now())
+}
+
+model PaleontologistMessage {
+  id              String   @id @default(cuid())
+  profileId       String
+  contextType     String
+  contextSlug     String?
+  role            String
+  content         String
+  createdAt       DateTime @default(now())
+
+  profile         UserProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+}

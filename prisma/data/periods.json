@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "triasico",
+    "name": "Triásico",
+    "startMya": 251.9,
+    "endMya": 201.4,
+    "colorHex": "#C85A3B",
+    "summary": "El amanecer de la Era Mesozoica tras la mayor extinción masiva de la Tierra. Un mundo dominado inicialmente por sinápsidos y pseudosuquios donde los primeros dinosaurios emergieron como depredadores y omnívoros ágiles.",
+    "climateSummary": "Clima cálido y fuertemente estacional (megamonzones), con interiores continentales áridos y sin casquetes polares permanentes.",
+    "oxygenPercent": 16.0,
+    "co2Ppm": 1750,
+    "geographySummary": "Todos los continentes formaban el supercontinente Pangea, rodeado por el vasto océano Panthalassa y el mar interior de Tetis al este.",
+    "order": 1
+  },
+  {
+    "slug": "jurasico",
+    "name": "Jurásico",
+    "startMya": 201.4,
+    "endMya": 145.0,
+    "colorHex": "#2FA889",
+    "summary": "La edad dorada del gigantismo terrestre y la diversificación de los dinosaurios. Tras la extinción Triásico-Jurásico, los saurópodos alcanzaron proporciones colosales, los estegosaurios evolucionaron placas defensivas y surgieron las primeras aves.",
+    "climateSummary": "Clima cálido y húmedo globalmente, con bosques de coníferas, cícadas y helechos cubriendo latitudes altas antes desérticas.",
+    "oxygenPercent": 19.5,
+    "co2Ppm": 1950,
+    "geographySummary": "Pangea comenzó a fracturarse en dos grandes masas: Laurasia al norte y Gondwana al sur, abriendo el océano Atlántico central.",
+    "order": 2
+  },
+  {
+    "slug": "cretacico",
+    "name": "Cretácico",
+    "startMya": 145.0,
+    "endMya": 66.0,
+    "colorHex": "#D99B38",
+    "summary": "El capítulo final y más diverso de los dinosaurios no avianos. Aparecieron las plantas con flores (angiospermas), los ceratópsidos, los tiranosáuridos avanzados, enormes titanosaurios en el sur y dinosaurios emplumados complejos.",
+    "climateSummary": "Efecto invernadero pronunciado con niveles del mar muy elevados y mares someros interiores, seguido de un ligero enfriamiento hacia el Maastrichtiense.",
+    "oxygenPercent": 23.0,
+    "co2Ppm": 1200,
+    "geographySummary": "Los continentes se separaron hacia configuraciones modernas, aislando faunas en Sudamérica, África, Norteamérica (Laramidia/Appalachia) y Asia.",
+    "order": 3
+  }
+]
